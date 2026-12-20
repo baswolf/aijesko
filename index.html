@@ -16,11 +16,16 @@
     #aijesko-portal .kicker { margin: 0; color: #9a4d2e; letter-spacing: .14em; text-transform: uppercase; font-size: 12px; font-weight: 700; }
     #aijesko-portal h1, #aijesko-portal h2, #aijesko-portal h3 { font-family: Georgia, serif; font-weight: 560; margin: 0; }
     #aijesko-portal h1 { font-size: 48px; margin-top: 6px; }
+    #aijesko-portal .site-header { background: #1c2430; color: #f8f8f8; }
+    #aijesko-portal .site-header .wrap { padding-top: 34px; padding-bottom: 30px; }
     #aijesko-portal .brand { display: flex; flex-direction: column; align-items: flex-start; gap: 0; }
+    #aijesko-portal .site-header .kicker { color: #e3b49f; margin-bottom: 14px; }
     /* Wordmark slot: drop Bas's wordmark image here later (swap or hide the text h1 below). */
     #aijesko-portal .wordmark-slot { display: block; }
-    #aijesko-portal .wordmark-slot img { display: block; height: auto; max-height: 96px; max-width: 100%; }
-    #aijesko-portal .tagline { margin: 6px 0 12px; font-family: Georgia, serif; font-style: italic; font-size: 22px; color: #0f5f59; letter-spacing: .01em; }
+    #aijesko-portal .wordmark { margin: 0; line-height: 0; }
+    #aijesko-portal .wordmark-slot img { display: block; width: 440px; max-width: 100%; height: auto; }
+    #aijesko-portal .tagline { margin: 14px 0 0; font-family: Georgia, serif; font-style: italic; font-size: 22px; color: #f3efe6; letter-spacing: .01em; }
+    #aijesko-portal .sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
     #aijesko-portal .lede { color: #5e675f; max-width: 62ch; line-height: 1.5; }
     #aijesko-portal .toolbar, #aijesko-portal .tabs, #aijesko-portal .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0; }
     #aijesko-portal button, #aijesko-portal input, #aijesko-portal select, #aijesko-portal textarea { font: inherit; }
@@ -42,7 +47,9 @@
       #aijesko-portal .wrap { padding: 16px 14px 36px; }
       #aijesko-portal .grid { grid-template-columns: 1fr; }
       #aijesko-portal h1 { font-size: 32px; }
-      #aijesko-portal .tagline { font-size: 18px; }
+      #aijesko-portal .tagline { font-size: 18px; margin-top: 10px; }
+      #aijesko-portal .wordmark-slot img { width: 280px; }
+      #aijesko-portal .site-header .wrap { padding-top: 24px; padding-bottom: 22px; }
       #aijesko-portal .lede { margin: 8px 0 0; font-size: 15px; }
       #aijesko-portal .toolbar, #aijesko-portal .tabs { margin: 10px 0; }
       #aijesko-portal .card { padding: 16px; }
@@ -51,14 +58,18 @@
 </head>
 <body>
   <div id="aijesko-portal">
+    <div class="site-header">
+      <div class="wrap">
+        <header class="brand">
+          <p class="kicker">aijesko.com</p>
+          <h1 class="wordmark">
+            <span class="wordmark-slot" id="aj-wordmark"><img src="aijesko-header.png" alt="aijesko" width="2353" height="765" /></span>
+          </h1>
+          <p class="tagline">the peak in AI performance</p>
+        </header>
+      </div>
+    </div>
     <div class="wrap">
-      <p class="kicker">aijesko.com</p>
-      <header class="brand">
-        <!-- Wordmark placeholder: insert <img src="wordmark.png" alt="aijesko"> here when Bas sends the logo. -->
-        <div class="wordmark-slot" id="aj-wordmark"></div>
-        <h1>aijesko</h1>
-        <p class="tagline">the peak in AI performance</p>
-      </header>
       <p class="lede">The #1 AI for coding, research, writing, photos, video, and data, with a live streak for how long each pick has stayed on top.</p>
       <div class="toolbar">
         <input class="search" id="aj-search" placeholder="Search platforms" aria-label="Search platforms" />
