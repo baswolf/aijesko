@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>aijesko — the peak in AI performance</title>
+  <meta name="description" content="aijesko — the peak in AI performance. See the #1 AI for coding, research, writing, photos, video, and data, with a live streak counter." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f5f59'/><text x='16' y='21' text-anchor='middle' fill='white' font-size='12' font-family='sans-serif'>aj</text></svg>" />
+  <style>
+    html, body { margin: 0; padding: 0; background: #f3efe6; }
+    body { min-height: 100vh; }
+    #aijesko-portal { all: initial; display: block; font-family: "Segoe UI", sans-serif; color: #1c2430; background: #f3efe6; }
+    #aijesko-portal * { box-sizing: border-box; }
+    #aijesko-portal a { color: #0f5f59; }
+    #aijesko-portal .wrap { max-width: 1120px; margin: 0 auto; padding: 28px 18px 48px; }
+    #aijesko-portal .kicker { margin: 0; color: #9a4d2e; letter-spacing: .14em; text-transform: uppercase; font-size: 12px; font-weight: 700; }
+    #aijesko-portal h1, #aijesko-portal h2, #aijesko-portal h3 { font-family: Georgia, serif; font-weight: 560; margin: 0; }
+    #aijesko-portal h1 { font-size: 48px; margin-top: 6px; }
+    #aijesko-portal .brand { display: flex; flex-direction: column; align-items: flex-start; gap: 0; }
+    /* Wordmark slot: drop Bas's wordmark image here later (swap or hide the text h1 below). */
+    #aijesko-portal .wordmark-slot { display: block; }
+    #aijesko-portal .wordmark-slot img { display: block; height: auto; max-height: 96px; max-width: 100%; }
+    #aijesko-portal .tagline { margin: 6px 0 12px; font-family: Georgia, serif; font-style: italic; font-size: 22px; color: #0f5f59; letter-spacing: .01em; }
+    #aijesko-portal .lede { color: #5e675f; max-width: 62ch; line-height: 1.5; }
+    #aijesko-portal .toolbar, #aijesko-portal .tabs, #aijesko-portal .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0; }
+    #aijesko-portal button, #aijesko-portal input, #aijesko-portal select, #aijesko-portal textarea { font: inherit; }
+    #aijesko-portal button { cursor: pointer; border-radius: 999px; border: 1px solid #ddd4c4; background: #fffdf8; padding: 8px 12px; }
+    #aijesko-portal button[aria-pressed="true"], #aijesko-portal .primary { background: #0f5f59; color: white; border-color: #0f5f59; }
+    #aijesko-portal .search { flex: 1; min-width: 220px; border: 1px solid #ddd4c4; border-radius: 999px; padding: 10px 14px; background: white; }
+    #aijesko-portal .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    #aijesko-portal .card { background: #fffdf8; border: 1px solid #ddd4c4; border-radius: 22px; padding: 18px; display: flex; flex-direction: column; gap: 8px; }
+    #aijesko-portal .muted { color: #5e675f; }
+    #aijesko-portal .streak { margin-top: 4px; background: #e5f2f0; border-radius: 16px; padding: 12px; display: flex; flex-direction: column; gap: 2px; }
+    #aijesko-portal .streak strong { color: #0f5f59; font-size: 22px; }
+    #aijesko-portal .prompt { white-space: pre-wrap; background: #f7f4ee; border-radius: 14px; padding: 12px; line-height: 1.5; }
+    #aijesko-portal .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+    #aijesko-portal label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #5e675f; }
+    #aijesko-portal input, #aijesko-portal textarea, #aijesko-portal select { border: 1px solid #ddd4c4; border-radius: 12px; padding: 8px 10px; }
+    #aijesko-portal .hidden { display: none; }
+    #aijesko-portal .note { background: #f8ebe4; color: #9a4d2e; border-radius: 14px; padding: 10px 12px; }
+    @media (max-width: 860px) {
+      #aijesko-portal .wrap { padding: 16px 14px 36px; }
+      #aijesko-portal .grid { grid-template-columns: 1fr; }
+      #aijesko-portal h1 { font-size: 32px; }
+      #aijesko-portal .tagline { font-size: 18px; }
+      #aijesko-portal .lede { margin: 8px 0 0; font-size: 15px; }
+      #aijesko-portal .toolbar, #aijesko-portal .tabs { margin: 10px 0; }
+      #aijesko-portal .card { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div id="aijesko-portal">
+    <div class="wrap">
+      <p class="kicker">aijesko.com</p>
+      <header class="brand">
+        <!-- Wordmark placeholder: insert <img src="wordmark.png" alt="aijesko"> here when Bas sends the logo. -->
+        <div class="wordmark-slot" id="aj-wordmark"></div>
+        <h1>aijesko</h1>
+        <p class="tagline">the peak in AI performance</p>
+      </header>
+      <p class="lede">The #1 AI for coding, research, writing, photos, video, and data, with a live streak for how long each pick has stayed on top.</p>
+      <div class="toolbar">
+        <input class="search" id="aj-search" placeholder="Search platforms" aria-label="Search platforms" />
+        <button data-tier="all" aria-pressed="true">All tiers</button>
+        <button data-tier="free" aria-pressed="false">Free tier available</button>
+        <button data-tier="team" aria-pressed="false">Team / Enterprise</button>
+        <button data-tier="opensource" aria-pressed="false">Open-source / API</button>
+        <button class="primary" id="aj-refresh">Refresh now</button>
+      </div>
+      <div class="tabs" id="aj-tabs"></div>
+      <section id="aj-grid" class="grid"></section>
+      <section id="aj-detail" class="hidden"></section>
+      <p class="muted" id="aj-status">Loading today’s picks…</p>
+      <div class="note hidden" id="aj-fallback"></div>
+      <section style="margin-top:28px">
+        <p class="kicker">Prompt to try</p>
+        <div id="aj-prompt"></div>
+      </section>
+      <section style="margin-top:28px">
+        <p class="kicker">Live updates</p>
+        <div id="aj-news" class="grid"></div>
+      </section>
+    </div>
+  </div>
+  <script>
+    const DATA = {"brand":{"name":"aijesko","domain":"aijesko.com","tagline":"The best AI for the work you do most."},"departments":[{"id":"coding","name":"Coding","builtin":true,"sortOrder":1},{"id":"research","name":"Research","builtin":true,"sortOrder":2},{"id":"writing","name":"Writing","builtin":true,"sortOrder":3},{"id":"photos","name":"Photos","builtin":true,"sortOrder":4},{"id":"video","name":"Video","builtin":true,"sortOrder":5},{"id":"data","name":"Data & Analysis","builtin":true,"sortOrder":6},{"id":"leadership","name":"Leadership/Ops","builtin":true,"sortOrder":7}],"categories":[{"id":"coding","name":"Coding","shortName":"Coding","summary":"Editor assistants and repo-aware agents for software work.","streakStartedOn":"2026-12-07","benchmarks":[{"label":"SWE-bench","url":"https://www.swebench.com/","note":"Real GitHub issue resolution."},{"label":"LiveBench","url":"https://livebench.ai/","note":"Coding and reasoning tasks."},{"label":"Arena","url":"https://arena.ai/","note":"Human preference rankings."}],"platforms":[{"id":"cursor","name":"Cursor","vendor":"Anysphere","models":["Frontier coding models"],"strengths":"Repo-aware edits and multi-file agent work inside the editor.","reason":"Best daily driver for changing a real codebase, not just completing a line.","useCases":["Feature work","Refactors with tests","Explaining a module"],"tiers":["free","team","enterprise"],"privacy":"Use business privacy mode and keep secrets out of prompts.","url":"https://cursor.com/","rank":1,"keywords":["cursor","anysphere"]},{"id":"github-copilot","name":"GitHub Copilot","vendor":"GitHub","models":["Copilot models"],"strengths":"Inline completion and pull-request help inside GitHub.","reason":"Strongest fit when the team already lives in GitHub.","useCases":["Completion","PR summaries","Test scaffolding"],"tiers":["free","team","enterprise"],"privacy":"Prefer Business or Enterprise controls for company repositories.","url":"https://github.com/features/copilot","rank":2,"keywords":["github copilot","copilot"]},{"id":"claude-code","name":"Claude Code","vendor":"Anthropic","models":["Claude"],"strengths":"Terminal agent that plans, edits, and returns a reviewable diff.","reason":"Excellent for multi-step fixes that need a careful diff.","useCases":["Bug fixes","Codebase questions","Migrations"],"tiers":["team","enterprise"],"privacy":"Review every diff and limit repository access.","url":"https://www.anthropic.com/claude-code","rank":3,"keywords":["claude code"]},{"id":"openai-codex","name":"OpenAI Codex","vendor":"OpenAI","models":["Codex"],"strengths":"Agentic coding for planned edits and verification.","reason":"Useful when a task needs planning across a project.","useCases":["Implementation tasks","Review prep","Spikes"],"tiers":["team","enterprise"],"privacy":"Use the company workspace and approved repositories only.","url":"https://openai.com/codex/","rank":4,"keywords":["openai codex","codex"]},{"id":"windsurf","name":"Windsurf","vendor":"Windsurf","models":["Cascade"],"strengths":"Editor agent with codebase context.","reason":"A capable alternative editor agent for guided changes.","useCases":["Feature edits","Local refactors"],"tiers":["free","team","enterprise"],"privacy":"Check team retention controls before sharing private code.","url":"https://windsurf.com/","rank":5,"keywords":["windsurf","codeium"]}]},{"id":"research","name":"Research","shortName":"Research","summary":"Source-finding, literature review, and briefings grounded in documents.","streakStartedOn":"2026-12-04","benchmarks":[{"label":"Artificial Analysis","url":"https://artificialanalysis.ai/","note":"Model quality and price."},{"label":"Arena","url":"https://arena.ai/","note":"Preference rankings for research-style answers."},{"label":"LiveBench","url":"https://livebench.ai/","note":"Reasoning checks."}],"platforms":[{"id":"perplexity","name":"Perplexity","vendor":"Perplexity","models":["Sonar"],"strengths":"Fast answers with cited sources for a first research pass.","reason":"Best starting point when the question needs current sources and citations.","useCases":["Market scans","Cited briefs","Follow-up questions"],"tiers":["free","team","enterprise"],"privacy":"Use the enterprise workspace before researching confidential plans.","url":"https://www.perplexity.ai/","rank":1,"keywords":["perplexity","sonar"]},{"id":"notebooklm","name":"NotebookLM","vendor":"Google","models":["Gemini"],"strengths":"Answers that stay tied to the documents you upload.","reason":"Best when the source set is already known and must stay grounded.","useCases":["Research packets","Onboarding briefs","Policy FAQs"],"tiers":["free","team"],"privacy":"Upload only approved source material.","url":"https://notebooklm.google.com/","rank":2,"keywords":["notebooklm","notebook lm"]},{"id":"elicit","name":"Elicit","vendor":"Elicit","models":["Elicit"],"strengths":"Literature search and paper extraction for structured reviews.","reason":"Strong for academic and technical paper reviews.","useCases":["Literature reviews","Evidence tables"],"tiers":["free","team"],"privacy":"Check retention before uploading unpublished research.","url":"https://elicit.com/","rank":3,"keywords":["elicit"]},{"id":"consensus","name":"Consensus","vendor":"Consensus","models":["Consensus"],"strengths":"Search across research papers with study-level findings.","reason":"Useful when the question should be answered from published studies.","useCases":["Evidence checks","Claim review"],"tiers":["free","team"],"privacy":"Treat outputs as a reading list, then open the papers.","url":"https://consensus.app/","rank":4,"keywords":["consensus.app","consensus ai"]},{"id":"gemini-research","name":"Gemini","vendor":"Google","models":["Gemini"],"strengths":"Long-context research across Workspace files.","reason":"Convenient when source files already live in Google Workspace.","useCases":["Multi-doc briefs","Workspace research"],"tiers":["free","team","enterprise"],"privacy":"Prefer paid Workspace controls for company files.","url":"https://gemini.google.com/","rank":5,"keywords":["gemini deep research","google gemini"]}]},{"id":"writing","name":"Writing","shortName":"Writing","summary":"Drafting, editing, summaries, and internal documents.","streakStartedOn":"2026-12-01","benchmarks":[{"label":"Arena","url":"https://arena.ai/","note":"Live preference rankings for chat models."},{"label":"Artificial Analysis","url":"https://artificialanalysis.ai/","note":"Quality, speed, and price."},{"label":"G2 writing assistants","url":"https://www.g2.com/categories/ai-writing-assistant","note":"Buyer reviews."}],"platforms":[{"id":"claude","name":"Claude","vendor":"Anthropic","models":["Claude Sonnet","Claude Opus"],"strengths":"Careful long-form drafting and summaries that keep caveats intact.","reason":"Best for careful internal writing where tone and caveats matter.","useCases":["Memos","Document critique","Internal comms"],"tiers":["free","team","enterprise"],"privacy":"Use Team or Enterprise before pasting confidential drafts.","url":"https://claude.ai/","rank":1,"keywords":["claude"]},{"id":"chatgpt","name":"ChatGPT","vendor":"OpenAI","models":["GPT"],"strengths":"Fast general drafting, rewriting, and structured summaries.","reason":"The fastest general writing assistant for everyday drafts.","useCases":["First drafts","Meeting recaps","Rewrites"],"tiers":["free","team","enterprise"],"privacy":"Use a Team or Enterprise workspace for company content.","url":"https://chatgpt.com/","rank":2,"keywords":["chatgpt"]},{"id":"gemini-writing","name":"Gemini","vendor":"Google","models":["Gemini"],"strengths":"Long context and a tight fit with Google Docs and Gmail.","reason":"Best when the draft already lives in Google Workspace.","useCases":["Workspace drafts","Long summaries"],"tiers":["free","team","enterprise"],"privacy":"Prefer paid Workspace controls for company files.","url":"https://gemini.google.com/","rank":3,"keywords":["gemini"]},{"id":"writer","name":"Writer","vendor":"Writer","models":["Palmyra"],"strengths":"Governed writing with brand voice and terminology controls.","reason":"Best when brand and approval rules have to be enforced.","useCases":["On-brand copy","Regulated comms"],"tiers":["enterprise"],"privacy":"Confirm data residency with IT before a wide rollout.","url":"https://writer.com/","rank":4,"keywords":["writer.com","palmyra"]},{"id":"copilot-m365","name":"Microsoft 365 Copilot","vendor":"Microsoft","models":["Microsoft 365 Copilot"],"strengths":"Drafting inside Word, Outlook, and Teams.","reason":"Best when the document already lives in Microsoft 365.","useCases":["Email follow-ups","Word drafts"],"tiers":["enterprise"],"privacy":"Respects existing Microsoft 365 permissions.","url":"https://www.microsoft.com/microsoft-365/copilot","rank":5,"keywords":["microsoft 365 copilot","microsoft copilot"]}]},{"id":"photos","name":"Photos","shortName":"Photos","summary":"Image generation, concept art, and photo editing.","streakStartedOn":"2026-12-09","benchmarks":[{"label":"Artificial Analysis images","url":"https://artificialanalysis.ai/image/models","note":"Image model comparisons."},{"label":"Arena","url":"https://arena.ai/","note":"Preference votes where available."},{"label":"G2 image generators","url":"https://www.g2.com/categories/ai-image-generators","note":"Buyer reviews."}],"platforms":[{"id":"midjourney","name":"Midjourney","vendor":"Midjourney","models":["Midjourney"],"strengths":"Distinctive concept art, mood boards, and editorial imagery.","reason":"Best image quality when the look of the picture matters most.","useCases":["Mood boards","Concept art","Campaign looks"],"tiers":["team"],"privacy":"Use a plan with stealth for unreleased brand work.","url":"https://www.midjourney.com/","rank":1,"keywords":["midjourney"]},{"id":"firefly","name":"Adobe Firefly","vendor":"Adobe","models":["Firefly"],"strengths":"Commercially oriented generation and editing with content credentials.","reason":"Best company default when commercial terms matter more than style.","useCases":["Brand imagery","Photo cleanup"],"tiers":["free","team","enterprise"],"privacy":"Adobe's own Firefly models are the safer commercial default.","url":"https://firefly.adobe.com/","rank":2,"keywords":["firefly","adobe firefly"]},{"id":"gpt-image","name":"ChatGPT image generation","vendor":"OpenAI","models":["GPT Image"],"strengths":"Conversational image generation that follows a written brief.","reason":"Best when the image needs to follow a precise written instruction.","useCases":["Quick visual drafts","Brief-driven images"],"tiers":["free","team","enterprise"],"privacy":"Use the company workspace for confidential product photos.","url":"https://chatgpt.com/","rank":3,"keywords":["gpt image","chatgpt image"]},{"id":"ideogram","name":"Ideogram","vendor":"Ideogram","models":["Ideogram"],"strengths":"Stronger typography and poster layouts than most image models.","reason":"Best when the image has to carry readable text.","useCases":["Event graphics","Social tiles"],"tiers":["free","team"],"privacy":"Check whether generations are public on the current plan.","url":"https://ideogram.ai/","rank":4,"keywords":["ideogram"]},{"id":"flux","name":"FLUX","vendor":"Black Forest Labs","models":["FLUX"],"strengths":"Open-weight and API image models teams can host or call.","reason":"Best open option for an internal image pipeline.","useCases":["API prototypes","Self-hosted generation"],"tiers":["opensource","team"],"privacy":"Self-hosting keeps prompts inside the company boundary.","url":"https://blackforestlabs.ai/","rank":5,"keywords":["flux","black forest"]}]},{"id":"video","name":"Video","shortName":"Video","summary":"Clip generation, editing, captions, and training video.","streakStartedOn":"2026-12-11","benchmarks":[{"label":"Artificial Analysis video","url":"https://artificialanalysis.ai/video/leaderboard/text-to-video","note":"Text-to-video leaderboard."},{"label":"G2 video generators","url":"https://www.g2.com/categories/ai-video-generators","note":"Buyer reviews."},{"label":"Arena","url":"https://arena.ai/","note":"Preference rankings for multimodal models."}],"platforms":[{"id":"runway","name":"Runway","vendor":"Runway","models":["Gen","Aleph"],"strengths":"A dedicated studio for shot generation, editing, and camera control.","reason":"Best all-around video studio for generating and revising shots.","useCases":["Concept clips","B-roll","Shot revisions"],"tiers":["team","enterprise"],"privacy":"Keep unreleased footage in the team workspace.","url":"https://runwayml.com/","rank":1,"keywords":["runway"]},{"id":"veo","name":"Google Veo","vendor":"Google","models":["Veo"],"strengths":"Cinematic clip generation inside Google's AI products.","reason":"Best cinematic clips when the team already uses Google AI.","useCases":["Campaign clips","Storyboard tests"],"tiers":["team","enterprise"],"privacy":"Review output rights before publishing generated footage.","url":"https://deepmind.google/models/veo/","rank":2,"keywords":["veo","google veo"]},{"id":"descript","name":"Descript","vendor":"Descript","models":["Descript AI"],"strengths":"Edit video by editing the transcript, with captions and cleanup.","reason":"Best for editing recorded interviews and training videos.","useCases":["Interview edits","Captions"],"tiers":["free","team","enterprise"],"privacy":"Recordings often contain employee or customer voices.","url":"https://www.descript.com/","rank":3,"keywords":["descript"]},{"id":"synthesia","name":"Synthesia","vendor":"Synthesia","models":["Synthesia avatars"],"strengths":"Avatar-led training and announcement videos.","reason":"Best for repeatable training videos without a film crew.","useCases":["Training","Localized explainers"],"tiers":["team","enterprise"],"privacy":"Custom avatars need consent and an enterprise agreement.","url":"https://www.synthesia.io/","rank":4,"keywords":["synthesia"]},{"id":"heygen","name":"HeyGen","vendor":"HeyGen","models":["HeyGen avatars"],"strengths":"Fast avatar and translation workflows for short videos.","reason":"Best for quick localized talking-head clips.","useCases":["Localized clips","Enablement"],"tiers":["free","team","enterprise"],"privacy":"Confirm likeness rights before uploading footage.","url":"https://www.heygen.com/","rank":5,"keywords":["heygen"]}]},{"id":"data","name":"Data & Analysis","shortName":"Data","summary":"Spreadsheet analysis, charts, SQL help, and decision support from tables.","streakStartedOn":"2026-12-06","benchmarks":[{"label":"Artificial Analysis","url":"https://artificialanalysis.ai/","note":"Model quality for analysis work."},{"label":"LiveBench","url":"https://livebench.ai/","note":"Reasoning and data tasks."},{"label":"Arena","url":"https://arena.ai/","note":"Preference rankings for analytical answers."}],"platforms":[{"id":"chatgpt-data","name":"ChatGPT","vendor":"OpenAI","models":["GPT"],"strengths":"Upload a table, ask for patterns, charts, and a plain-language readout.","reason":"Best everyday analyst for spreadsheets, charts, and a clear readout.","useCases":["CSV analysis","Chart drafts","Metric explanations"],"tiers":["free","team","enterprise"],"privacy":"Use the company workspace before uploading customer or finance data.","url":"https://chatgpt.com/","rank":1,"keywords":["chatgpt","advanced data analysis"]},{"id":"julius","name":"Julius","vendor":"Julius AI","models":["Julius"],"strengths":"Spreadsheet and notebook-style analysis aimed at business tables.","reason":"Strong specialist when the job is a workbook, not a chat.","useCases":["Workbook analysis","Forecast sketches"],"tiers":["free","team"],"privacy":"Confirm where uploaded workbooks are stored.","url":"https://julius.ai/","rank":2,"keywords":["julius ai","julius"]},{"id":"hex","name":"Hex","vendor":"Hex","models":["Hex Magic"],"strengths":"Notebook analysis with SQL, Python, and AI help for data teams.","reason":"Best when analysts already work in notebooks and SQL.","useCases":["SQL exploration","Shared analyses"],"tiers":["team","enterprise"],"privacy":"Keep warehouse credentials in the company Hex workspace.","url":"https://hex.tech/","rank":3,"keywords":["hex.tech","hex magic"]},{"id":"powerbi-copilot","name":"Power BI Copilot","vendor":"Microsoft","models":["Microsoft Copilot"],"strengths":"Ask questions of governed Power BI models and draft report pages.","reason":"Best when the trusted numbers already live in Power BI.","useCases":["Report drafts","Metric questions"],"tiers":["enterprise"],"privacy":"Answers follow the Power BI permissions of the signed-in user.","url":"https://www.microsoft.com/power-platform/products/power-bi","rank":4,"keywords":["power bi","powerbi"]},{"id":"tableau-ai","name":"Tableau AI","vendor":"Salesforce","models":["Tableau Agent"],"strengths":"Guided analysis and explanations inside Tableau dashboards.","reason":"Best when the team already reviews Tableau dashboards.","useCases":["Dashboard questions","Visual explanations"],"tiers":["enterprise"],"privacy":"Use the company Tableau site and existing data permissions.","url":"https://www.tableau.com/","rank":5,"keywords":["tableau"]}]}],"prompts":[{"id":"coding-1","departmentId":"coding","title":"Explain a module before changing it","platform":"Cursor","timeSaved":"30 min","body":"Explain how [project] handles [topic]. Name the entry points, the data that moves through them, and the tests that protect the behavior. Then list the smallest safe change. Do not edit files yet."},{"id":"coding-2","departmentId":"coding","title":"Write a review checklist for a pull request","platform":"GitHub Copilot","timeSaved":"15 min","body":"Review this change for [project] with a focus on [topic]. Check correctness, edge cases, security, and missing tests. Return must-fix, should-fix, and notes."},{"id":"coding-3","departmentId":"coding","title":"Draft tests for an existing function","platform":"Cursor","timeSaved":"25 min","body":"Write tests for the [topic] behavior in [project]. Cover the happy path, empty input, invalid input, and one regression we would regret."},{"id":"coding-4","departmentId":"coding","title":"Translate a stack trace into next steps","platform":"Claude Code","timeSaved":"15 min","body":"Here is a failure from [project] related to [topic]. Explain the stack trace in plain language, name the most likely cause, and give the next three places to inspect."},{"id":"research-1","departmentId":"research","title":"Build a cited first brief","platform":"Perplexity","timeSaved":"25 min","body":"Research [topic] for [audience]. Give a short answer, then 5 cited findings, then what is still uncertain. Separate sourced claims from your interpretation."},{"id":"research-2","departmentId":"research","title":"Compare options from source documents","platform":"NotebookLM","timeSaved":"20 min","body":"Using only the uploaded sources, compare the options for [topic]. Write the comparison for [audience] and say when the sources disagree."},{"id":"research-3","departmentId":"research","title":"Turn papers into an evidence table","platform":"Elicit","timeSaved":"30 min","body":"From the papers on [topic], build an evidence table for [audience]: claim, source, method, and limitation. Do not upgrade a weak finding into a conclusion."},{"id":"research-4","departmentId":"research","title":"List what we still do not know","platform":"Perplexity","timeSaved":"15 min","body":"We are researching [topic] for [project]. List the decisions this research must support, the facts we have, and the questions that are still open."},{"id":"writing-1","departmentId":"writing","title":"Turn a messy thread into a decision brief","platform":"Claude","timeSaved":"25 min","body":"Read the notes on [topic] and write a one-page decision brief for [audience]. Include the decision needed, options, recommendation, risks, and open questions."},{"id":"writing-2","departmentId":"writing","title":"Rewrite an internal update","platform":"ChatGPT","timeSaved":"15 min","body":"Rewrite this internal update about [project] for [audience]. Lead with the outcome and end with the one action you need from the reader."},{"id":"writing-3","departmentId":"writing","title":"Pressure-test a draft","platform":"Claude","timeSaved":"15 min","body":"Review this draft about [topic] as a skeptical [audience] reader. List unclear claims, missing context, and sentences that could be misread."},{"id":"writing-4","departmentId":"writing","title":"Summarize a long document","platform":"Gemini","timeSaved":"20 min","body":"Summarize the material on [topic] for [audience]. Give a 5-bullet summary, then what changed, what is uncertain, and what the reader should do next."},{"id":"photos-1","departmentId":"photos","title":"Write an image brief a model can follow","platform":"Midjourney","timeSaved":"15 min","body":"Turn this request into a precise image brief for [project]: subject, setting, lighting, camera angle, and what must not appear. Audience: [audience]."},{"id":"photos-2","departmentId":"photos","title":"Plan a mood board","platform":"Midjourney","timeSaved":"20 min","body":"Propose a mood-board direction for [project] aimed at [audience]. Describe 6 frames: composition, palette, materials, and mood."},{"id":"photos-3","departmentId":"photos","title":"Check an image for brand and accuracy","platform":"Adobe Firefly","timeSaved":"10 min","body":"Review this image concept for [project] as if [audience] will see it. Flag inaccurate product details, unreadable text, and accessibility issues."},{"id":"photos-4","departmentId":"photos","title":"Draft alt text","platform":"ChatGPT","timeSaved":"10 min","body":"Write alt text and a usage note for an image about [topic] used in [project]. The alt text should serve [audience]."},{"id":"video-1","departmentId":"video","title":"Turn a brief into a shot list","platform":"Runway","timeSaved":"25 min","body":"Convert this brief for [project] into a shot list for [audience]. For each shot: purpose, duration, camera, and whether it should be filmed or generated."},{"id":"video-2","departmentId":"video","title":"Edit an interview from the transcript","platform":"Descript","timeSaved":"30 min","body":"From this transcript about [topic], propose a 90-second cut for [audience]. List the lines to keep and any claim that needs a fact check for [project]."},{"id":"video-3","departmentId":"video","title":"Write a training-video script","platform":"Synthesia","timeSaved":"25 min","body":"Write a 2-minute training script on [topic] for [audience], tied to [project]. Use short spoken sentences and a closing action."},{"id":"video-4","departmentId":"video","title":"Storyboard a generated clip","platform":"Google Veo","timeSaved":"20 min","body":"Write a generation prompt and a 4-beat storyboard for a short clip about [topic] for [project]. Audience: [audience]."},{"id":"data-1","departmentId":"data","title":"Read a spreadsheet like an analyst","platform":"ChatGPT","timeSaved":"25 min","body":"Analyze the table for [project] with a focus on [topic]. Tell [audience] what moved, what looks unusual, and which conclusion the data cannot support."},{"id":"data-2","departmentId":"data","title":"Draft the chart and the caveat","platform":"Julius","timeSaved":"20 min","body":"Propose the one chart that best explains [topic] for [audience]. Name the fields, the comparison, and the caveat that should sit under the chart."},{"id":"data-3","departmentId":"data","title":"Write a SQL question before the query","platform":"Hex","timeSaved":"15 min","body":"Turn this business question about [topic] on [project] into a precise analysis plan for [audience]: grain, filters, metric definition, and the check that the result is complete."},{"id":"data-4","departmentId":"data","title":"Explain a metric movement","platform":"Power BI Copilot","timeSaved":"15 min","body":"Explain the movement in [topic] for [audience]. Separate what the numbers show from possible causes, and list the cuts we should inspect next for [project]."},{"id":"leadership-1","departmentId":"leadership","title":"Prepare a weekly operating brief","platform":"Claude","timeSaved":"25 min","body":"Write a weekly operating brief for [audience] covering [project]. Include progress, risks, decisions needed, and where [topic] needs attention."},{"id":"leadership-2","departmentId":"leadership","title":"Compare options before a decision meeting","platform":"ChatGPT","timeSaved":"20 min","body":"Compare the options for [topic] on [project] for [audience]. Use option, upside, downside, effort, and what would have to be true."},{"id":"leadership-3","departmentId":"leadership","title":"Prepare questions for a vendor review","platform":"Claude","timeSaved":"15 min","body":"We are reviewing an AI vendor for [topic] related to [project]. Draft questions [audience] should ask about retention, training use, admin controls, export, and exit."},{"id":"leadership-4","departmentId":"leadership","title":"Write a rollout note for a new AI tool","platform":"Writer","timeSaved":"20 min","body":"Draft an internal rollout note for [project] aimed at [audience]. Cover the approved use for [topic], what not to paste into the tool, and how we will judge the pilot."}],"exportedLeaders":[{"categoryId":"coding","platformId":"cursor","name":"Cursor","maker":"Anysphere","reason":"Best daily driver for changing a real codebase, not just completing a line.","url":"https://cursor.com/","streakCount":14,"startedOn":"2026-12-07","previousLeaderName":null,"updatedOn":"2026-12-20"},{"categoryId":"research","platformId":"perplexity","name":"Perplexity","maker":"Perplexity","reason":"Best starting point when the question needs current sources and citations.","url":"https://www.perplexity.ai/","streakCount":17,"startedOn":"2026-12-04","previousLeaderName":null,"updatedOn":"2026-12-20"},{"categoryId":"writing","platformId":"chatgpt","name":"ChatGPT","maker":"OpenAI","reason":"The fastest general writing assistant for everyday drafts.","url":"https://chatgpt.com/","streakCount":1,"startedOn":"2026-12-20","previousLeaderName":"Claude","updatedOn":"2026-12-20"},{"categoryId":"photos","platformId":"midjourney","name":"Midjourney","maker":"Midjourney","reason":"Best image quality when the look of the picture matters most.","url":"https://www.midjourney.com/","streakCount":12,"startedOn":"2026-12-09","previousLeaderName":null,"updatedOn":"2026-12-20"},{"categoryId":"video","platformId":"runway","name":"Runway","maker":"Runway","reason":"Best all-around video studio for generating and revising shots.","url":"https://runwayml.com/","streakCount":10,"startedOn":"2026-12-11","previousLeaderName":null,"updatedOn":"2026-12-20"},{"categoryId":"data","platformId":"chatgpt-data","name":"ChatGPT","maker":"OpenAI","reason":"Best everyday analyst for spreadsheets, charts, and a clear readout.","url":"https://chatgpt.com/","streakCount":15,"startedOn":"2026-12-06","previousLeaderName":null,"updatedOn":"2026-12-20"}],"exportedOrder":{"coding":["cursor","github-copilot","claude-code","openai-codex","windsurf"],"research":["perplexity","notebooklm","elicit","consensus","gemini-research"],"writing":["chatgpt","claude","gemini-writing","writer","copilot-m365"],"photos":["midjourney","firefly","gpt-image","ideogram","flux"],"video":["runway","veo","descript","synthesia","heygen"],"data":["chatgpt-data","julius","hex","powerbi-copilot","tableau-ai"]}};
+    const FALLBACK_NEWS = [
+      { title: "OpenRouter publishes the current public model catalog", source: "Saved snapshot", url: "https://openrouter.ai/models" },
+      { title: "Artificial Analysis model comparisons", source: "Saved snapshot", url: "https://artificialanalysis.ai/" },
+      { title: "Arena preference rankings", source: "Saved snapshot", url: "https://arena.ai/" }
+    ];
+    const state = { query: "", tier: "all", view: "overview", models: [], news: FALLBACK_NEWS, modelCount: 0, live: false };
+
+    function today() { return new Date().toISOString().slice(0, 10); }
+    function daysBetween(a, b) { return Math.round((Date.parse(b + "T00:00:00Z") - Date.parse(a + "T00:00:00Z")) / 86400000); }
+    function inclusive(a, b) { return Math.max(1, daysBetween(a, b) + 1); }
+
+    function mentions(text, platform) {
+      const hay = text.toLowerCase();
+      return platform.keywords.some((keyword) => hay.includes(keyword.toLowerCase()));
+    }
+
+    function rankedCategories() {
+      return DATA.categories.map((category) => {
+        const order = (DATA.exportedOrder && DATA.exportedOrder[category.id]) || [];
+        const platforms = category.platforms.map((platform) => {
+          const exportedRank = order.indexOf(platform.id);
+          const curated = category.platforms.length - platform.rank + 1;
+          const newsHits = state.news.filter((item) => mentions(item.title + " " + (item.summary || ""), platform)).length;
+          const modelHit = state.models.some((model) => mentions(model, platform)) ? 1 : 0;
+          const score = exportedRank >= 0 ? (order.length - exportedRank) * 10 : curated * 10 + newsHits * 3 + modelHit;
+          return { ...platform, score };
+        }).sort((a, b) => b.score - a.score || a.rank - b.rank);
+        return { ...category, platforms };
+      });
+    }
+
+    function loadStreaks() {
+      try { return JSON.parse(localStorage.getItem("aijesko-streaks") || "{}"); }
+      catch { return {}; }
+    }
+    function saveStreaks(value) { localStorage.setItem("aijesko-streaks", JSON.stringify(value)); }
+
+    function syncStreaks(categories) {
+      const stored = loadStreaks();
+      const day = today();
+      const next = {};
+      for (const category of categories) {
+        const leader = category.platforms[0];
+        const prev = stored[category.id];
+        const exported = (DATA.exportedLeaders || []).find((item) => item.categoryId === category.id);
+        if (!prev && exported && exported.platformId === leader.id) {
+          next[category.id] = { id: leader.id, name: leader.name, streak: exported.streakCount, startedOn: exported.startedOn, previous: exported.previousLeaderName, updatedOn: day };
+        } else if (!prev) {
+          next[category.id] = { id: leader.id, name: leader.name, streak: inclusive(category.streakStartedOn, day), startedOn: category.streakStartedOn, previous: null, updatedOn: day };
+        } else if (prev.updatedOn === day && prev.id === leader.id) {
+          next[category.id] = prev;
+        } else if (prev.id === leader.id) {
+          next[category.id] = { ...prev, streak: prev.streak + Math.max(1, daysBetween(prev.updatedOn, day)), updatedOn: day };
+        } else {
+          next[category.id] = { id: leader.id, name: leader.name, streak: 1, startedOn: day, previous: prev.name, updatedOn: day };
+        }
+      }
+      saveStreaks(next);
+      return next;
+    }
+
+    function matches(platform) {
+      if (state.tier === "team" && !platform.tiers.includes("team") && !platform.tiers.includes("enterprise")) return false;
+      if (state.tier !== "all" && state.tier !== "team" && !platform.tiers.includes(state.tier)) return false;
+      if (!state.query) return true;
+      const hay = [platform.name, platform.vendor, platform.strengths, platform.reason, platform.models.join(" ")].join(" ").toLowerCase();
+      return hay.includes(state.query);
+    }
+
+    function render() {
+      const categories = rankedCategories();
+      const streaks = syncStreaks(categories);
+      const grid = document.getElementById("aj-grid");
+      const detail = document.getElementById("aj-detail");
+      grid.innerHTML = "";
+      detail.classList.add("hidden");
+      grid.classList.remove("hidden");
+      for (const category of categories) {
+        const visible = category.platforms.some(matches) || (state.query && category.name.toLowerCase().includes(state.query));
+        if (!visible) continue;
+        if (state.view !== "overview" && state.view !== category.id) continue;
+        const official = category.platforms[0];
+        const leader = category.platforms.find(matches) || official;
+        const streak = streaks[category.id];
+        const filtered = leader.id !== official.id;
+        const card = document.createElement("article");
+        card.className = "card";
+        card.innerHTML = '<p class="kicker">' + category.name + '</p>'
+          + '<p class="kicker">' + (filtered ? "Best match for this filter" : "#1 Best AI") + '</p>'
+          + '<h2>' + leader.name + '</h2>'
+          + '<p class="muted">' + leader.vendor + '</p>'
+          + '<p>' + leader.reason + '</p>'
+          + (filtered
+            ? '<div class="streak"><strong>#1 remains ' + official.name + '</strong><span>' + streak.streak + '-day streak</span><span class="muted">' + streak.streak + (streak.streak === 1 ? ' day' : ' days') + ' in a row at #1</span></div>'
+            : '<div class="streak"><strong>' + streak.streak + '-day streak</strong><span>' + streak.streak + (streak.streak === 1 ? ' day' : ' days') + ' in a row at #1</span><span class="muted">Since ' + streak.startedOn + '</span>'
+              + (streak.previous ? '<span class="muted">Replaced ' + streak.previous + '</span>' : '')
+              + '</div>')
+          + '<div class="actions"><a href="' + leader.url + '" target="_blank" rel="noreferrer">Open ' + leader.name + '</a>'
+          + '<button data-open="' + category.id + '">Runner-ups</button></div>';
+        grid.appendChild(card);
+      }
+      if (state.view !== "overview") {
+        const category = categories.find((item) => item.id === state.view);
+        if (category) {
+          grid.classList.add("hidden");
+          detail.classList.remove("hidden");
+          detail.innerHTML = "<h2>" + category.name + "</h2><p class='lede'>" + category.summary + "</p>"
+            + category.platforms.filter(matches).map((platform) => "<article class='card' style='margin-top:10px'><h3>#" + (category.platforms.indexOf(platform) + 1) + " " + platform.name + "</h3><p class='muted'>" + platform.vendor + "</p><p>" + platform.strengths + "</p><p class='muted'>" + platform.privacy + "</p><a href='" + platform.url + "' target='_blank' rel='noreferrer'>Open platform</a></article>").join("");
+        }
+      }
+      renderPrompt();
+      renderNews();
+      document.getElementById("aj-status").textContent = (state.live ? "Live refresh" : "Saved snapshot")
+        + " · " + (state.modelCount || state.models.length) + " models · " + state.news.length + " updates";
+    }
+
+    function renderPrompt() {
+      const day = today();
+      const prompts = DATA.prompts.filter((prompt) => prompt.departmentId !== "leadership");
+      const prompt = prompts[Math.abs(hash(day)) % prompts.length];
+      const keys = [...new Set([...prompt.body.matchAll(/\[([^\]]+)\]/g)].map((match) => match[1]))];
+      const root = document.getElementById("aj-prompt");
+      root.innerHTML = "<article class='card'><p class='kicker'>" + prompt.departmentId + " · " + prompt.timeSaved + " · " + prompt.platform + "</p><h3>" + prompt.title + "</h3><div class='fields'>"
+        + keys.map((key) => "<label>" + key + "<input data-key='" + key + "' placeholder='Your " + key + "'></label>").join("")
+        + "</div><p class='prompt' id='aj-prompt-body'></p><button class='primary' id='aj-copy'>Copy Prompt</button></article>";
+      const fill = () => {
+        let text = prompt.body;
+        root.querySelectorAll("input[data-key]").forEach((input) => {
+          if (input.value.trim()) text = text.split("[" + input.dataset.key + "]").join(input.value.trim());
+        });
+        root.querySelector("#aj-prompt-body").textContent = text;
+      };
+      root.querySelectorAll("input[data-key]").forEach((input) => input.addEventListener("input", fill));
+      root.querySelector("#aj-copy").addEventListener("click", async () => {
+        await navigator.clipboard.writeText(root.querySelector("#aj-prompt-body").textContent);
+        root.querySelector("#aj-copy").textContent = "Copied";
+      });
+      fill();
+    }
+
+    function renderNews() {
+      const root = document.getElementById("aj-news");
+      root.innerHTML = state.news.slice(0, 6).map((item) => "<article class='card'><p class='muted'>" + item.source + "</p><h3><a href='" + item.url + "' target='_blank' rel='noreferrer'>" + item.title + "</a></h3></article>").join("");
+    }
+
+    function hash(value) {
+      let h = 0;
+      for (const char of value) h = (h + char.charCodeAt(0) * 17) % 997;
+      return h;
+    }
+
+    async function refresh() {
+      const fallback = document.getElementById("aj-fallback");
+      const button = document.getElementById("aj-refresh");
+      fallback.classList.add("hidden");
+      button.textContent = "Refreshing…";
+      button.disabled = true;
+      await new Promise((resolve) => setTimeout(resolve, 400));
+      let liveModels = false;
+      try {
+        const response = await fetch("https://openrouter.ai/api/v1/models");
+        if (!response.ok) throw new Error("OpenRouter unavailable");
+        const payload = await response.json();
+        const models = Array.isArray(payload.data) ? payload.data : [];
+        state.modelCount = models.length;
+        state.models = models.slice().sort((a, b) => (b.created || 0) - (a.created || 0)).slice(0, 30).map((model) => (model.name || model.id || ""));
+        liveModels = true;
+      } catch {
+        state.models = [];
+      }
+      // Public RSS feeds do not allow browser reads from another site, so the embed keeps the saved news snapshot.
+      state.news = FALLBACK_NEWS;
+      state.live = liveModels;
+      if (!liveModels) {
+        fallback.textContent = "Live model refresh was unavailable, so aijesko kept the saved snapshot.";
+        fallback.classList.remove("hidden");
+      } else {
+        fallback.textContent = "OpenRouter refreshed live. Public news feeds stay on the saved snapshot in this standalone page.";
+        fallback.classList.remove("hidden");
+      }
+      button.textContent = "Refresh now";
+      button.disabled = false;
+      render();
+    }
+
+    document.getElementById("aj-search").addEventListener("input", (event) => {
+      state.query = event.target.value.trim().toLowerCase();
+      render();
+    });
+    document.querySelectorAll("#aijesko-portal [data-tier]").forEach((button) => {
+      button.addEventListener("click", () => {
+        state.tier = button.dataset.tier;
+        document.querySelectorAll("#aijesko-portal [data-tier]").forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+        render();
+      });
+    });
+    document.getElementById("aj-refresh").addEventListener("click", () => { refresh(); });
+    document.getElementById("aj-tabs").innerHTML = ["overview", ...DATA.categories.map((category) => category.id)]
+      .map((id) => "<button data-view='" + id + "'>" + (id === "overview" ? "Today" : DATA.categories.find((category) => category.id === id).name) + "</button>")
+      .join("");
+    document.getElementById("aj-tabs").addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-view]");
+      if (!button) return;
+      state.view = button.dataset.view;
+      render();
+    });
+    document.getElementById("aj-grid").addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-open]");
+      if (!button) return;
+      state.view = button.dataset.open;
+      render();
+    });
+    render();
+    refresh();
+  </script>
+</body>
+</html>
