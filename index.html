@@ -53,7 +53,39 @@
     #aijesko-portal .source-cat li { line-height: 1.4; }
     #aijesko-portal .source-cat li .muted { font-size: 13px; }
     #aijesko-portal .sources .sources-foot { margin: 16px 0 0; font-size: 13px; }
+    #aijesko-portal .card-updated { margin-top: auto; padding-top: 6px; text-align: right; font-size: 12px; color: #8a8275; }
+    #aijesko-portal .search-status { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: -4px 0 14px; padding: 8px 14px; border-radius: 999px; background: #e5f2f0; color: #0f5f59; font-size: 14px; }
+    #aijesko-portal .search-status button { padding: 4px 10px; font-size: 13px; }
+    #aijesko-portal .empty { margin: 8px 0; padding: 14px 16px; border: 1px dashed #ddd4c4; border-radius: 16px; color: #5e675f; background: rgba(255, 253, 248, 0.5); }
+    #aijesko-portal .section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; }
+    #aijesko-portal .section-head h2 { font-size: 28px; margin-top: 4px; }
+    #aijesko-portal .prompt-card h3 { font-size: 20px; }
+    #aijesko-portal .prompt-card .prompt { font-size: 14px; flex: 1; }
+    #aijesko-portal .prompt-card .actions { margin-top: 4px; }
+    #aijesko-portal .newsletter { margin-top: 32px; background: #1c2430; color: #f3efe6; border-radius: 22px; padding: 24px 22px; }
+    #aijesko-portal .newsletter h2 { font-size: 28px; margin: 4px 0 8px; color: #f8f8f8; }
+    #aijesko-portal .newsletter .kicker { color: #e3b49f; }
+    #aijesko-portal .newsletter p { line-height: 1.55; }
+    #aijesko-portal .newsletter .nl-lede { margin: 0 0 14px; color: #d9d4c8; max-width: 70ch; }
+    #aijesko-portal .nl-form { display: flex; flex-wrap: wrap; gap: 8px; }
+    #aijesko-portal .nl-form input { flex: 1; min-width: 220px; border-radius: 999px; border: 1px solid #3a4556; background: #fffdf8; color: #1c2430; padding: 10px 14px; }
+    #aijesko-portal .nl-form button { background: #0f5f59; border-color: #0f5f59; color: #fff; padding: 10px 18px; }
+    #aijesko-portal .nl-status { margin: 10px 0 0; font-size: 14px; color: #f3efe6; }
+    #aijesko-portal .nl-fine { margin: 8px 0 0; font-size: 12px; color: #a9a396; }
+    #aijesko-portal .nl-recs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
+    #aijesko-portal .nl-rec { background: #fffdf8; color: #1c2430; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 6px; }
+    #aijesko-portal .nl-rec h3 { font-size: 20px; }
+    #aijesko-portal .nl-rec p { margin: 0; }
+    #aijesko-portal .nl-rec a { color: #0f5f59; }
+    #aijesko-portal .sources .last-updated { margin: 4px 0 10px; font-weight: 600; color: #1c2430; }
+    #aijesko-portal .feed-status { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; padding: 0; list-style: none; }
+    #aijesko-portal .feed-status li { font-size: 12px; border-radius: 999px; padding: 3px 10px; border: 1px solid #ddd4c4; background: #fffdf8; color: #5e675f; }
+    #aijesko-portal .feed-status li.live { background: #e5f2f0; border-color: #c5dfdb; color: #0f5f59; }
+    #aijesko-portal .feed-status li.cached { background: #f8ebe4; border-color: #ecd3c6; color: #9a4d2e; }
     @media (max-width: 860px) {
+      #aijesko-portal .nl-recs { grid-template-columns: 1fr; }
+      #aijesko-portal .section-head h2 { font-size: 24px; }
+      #aijesko-portal .newsletter h2 { font-size: 24px; }
       #aijesko-portal .sources { padding: 18px 16px; }
       #aijesko-portal .sources h2 { font-size: 24px; }
       #aijesko-portal .sources-grid { grid-template-columns: 1fr; }
@@ -85,29 +117,70 @@
     <div class="wrap">
       <p class="lede">The #1 AI for coding, research, writing, photos, video, and data, with a live streak for how long each pick has stayed on top.</p>
       <div class="toolbar">
-        <input class="search" id="aj-search" placeholder="Search platforms" aria-label="Search platforms" />
+        <input class="search" id="aj-search" type="search" placeholder="Search AI tools, categories, prompts, updates..." aria-label="Search AI tools, categories, prompts, updates" />
         <button data-tier="all" aria-pressed="true">All tiers</button>
         <button data-tier="free" aria-pressed="false">Free tier available</button>
         <button data-tier="team" aria-pressed="false">Team / Enterprise</button>
         <button data-tier="opensource" aria-pressed="false">Open-source / API</button>
         <button class="primary" id="aj-refresh">Refresh now</button>
       </div>
+      <div class="search-status hidden" id="aj-search-status" role="status" aria-live="polite"></div>
       <div class="tabs" id="aj-tabs"></div>
       <section id="aj-grid" class="grid"></section>
       <section id="aj-detail" class="hidden"></section>
       <p class="muted" id="aj-status">Loading today’s picks…</p>
       <div class="note hidden" id="aj-fallback"></div>
-      <section style="margin-top:28px">
-        <p class="kicker">Prompt to try</p>
-        <div id="aj-prompt"></div>
+      <section style="margin-top:32px" id="aj-prompts-section" aria-labelledby="aj-prompts-title">
+        <div class="section-head">
+          <div>
+            <p class="kicker">Ready-to-use prompts</p>
+            <h2 id="aj-prompts-title">Prompts</h2>
+          </div>
+        </div>
+        <div class="tabs" id="aj-prompt-tabs" aria-label="Prompt categories"></div>
+        <div id="aj-prompts" class="grid"></div>
+        <p class="empty hidden" id="aj-prompts-empty">No prompts match your search.</p>
       </section>
       <section style="margin-top:28px">
         <p class="kicker">Live updates</p>
         <div id="aj-news" class="grid"></div>
+        <p class="empty hidden" id="aj-news-empty">No live updates match your search.</p>
+      </section>
+      <section class="newsletter" id="aj-newsletter" aria-labelledby="aj-newsletter-title">
+        <p class="kicker">Stay current</p>
+        <h2 id="aj-newsletter-title">Daily AI Newsletter</h2>
+        <p class="nl-lede">Get a short daily note from aijesko with the day’s #1 picks, streak changes, and the AI headlines worth knowing.</p>
+        <form class="nl-form" id="aj-nl-form" novalidate>
+          <label class="sr-only" for="aj-nl-email">Email address</label>
+          <input id="aj-nl-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
+          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true" />
+          <button class="primary" type="submit">Subscribe</button>
+        </form>
+        <p class="nl-status hidden" id="aj-nl-status" role="status" aria-live="polite"></p>
+        <p class="nl-fine" id="aj-nl-fine"></p>
+        <p class="kicker" style="margin-top:22px">Recommended daily AI newsletters</p>
+        <div class="nl-recs" id="aj-nl-recs">
+          <article class="nl-rec" data-search="the code newsletter codenewsletter superhuman code ai coding developers">
+            <p class="kicker">Newsletter</p>
+            <h3>The Code</h3>
+            <p class="muted">A 5-minute daily read on coding faster with AI, for developers and technical leaders.</p>
+            <p><a href="https://codenewsletter.ai/" target="_blank" rel="noreferrer">Subscribe to The Code</a></p>
+            <p class="muted">Email: <a href="mailto:superhumancode@news.codenewsletter.ai">superhumancode@news.codenewsletter.ai</a></p>
+          </article>
+          <article class="nl-rec" data-search="superhuman ai newsletter superhuman daily ai news tools tutorials">
+            <p class="kicker">Newsletter</p>
+            <h3>Superhuman AI</h3>
+            <p class="muted">Top AI news, tools, and tutorials in about 3 minutes a day.</p>
+            <p><a href="https://www.superhuman.ai/" target="_blank" rel="noreferrer">Subscribe to Superhuman AI</a></p>
+            <p class="muted">Email: <a href="mailto:superhuman@mail.joinsuperhuman.ai">superhuman@mail.joinsuperhuman.ai</a></p>
+          </article>
+        </div>
       </section>
       <section class="sources" id="aj-sources" aria-labelledby="aj-sources-title">
         <p class="kicker">How picks are determined</p>
         <h2 id="aj-sources-title">Sources &amp; Methodology</h2>
+        <p class="last-updated" id="aj-last-updated">Last updated: loading…</p>
+        <ul class="feed-status" id="aj-feed-status" aria-label="Status of sources on the latest daily update"></ul>
         <p>Each category’s #1 pick is a curated ranking informed by independent public benchmarks and buyer reviews: SWE-bench, LiveBench, Arena, Artificial Analysis, and G2. It is paired with live checks of the public model catalog from <a href="https://openrouter.ai/models" target="_blank" rel="noreferrer">OpenRouter</a>.</p>
         <p>Those external leaderboards are not scraped live in your browser, so the rankings change only when aijesko’s saved snapshot is refreshed. The streak counter tracks how many days in a row each #1 pick has held the top spot.</p>
         <div class="sources-grid" id="aj-sources-grid"></div>
@@ -122,7 +195,7 @@
       { title: "Artificial Analysis model comparisons", source: "Saved snapshot", url: "https://artificialanalysis.ai/" },
       { title: "Arena preference rankings", source: "Saved snapshot", url: "https://arena.ai/" }
     ];
-    const state = { query: "", tier: "all", view: "overview", models: [], news: FALLBACK_NEWS, modelCount: 0, live: false };
+    const state = { query: "", tier: "all", view: "overview", models: [], news: FALLBACK_NEWS, modelCount: 0, live: false, promptCategory: "all" };
 
     function today() { return new Date().toISOString().slice(0, 10); }
     function daysBetween(a, b) { return Math.round((Date.parse(b + "T00:00:00Z") - Date.parse(a + "T00:00:00Z")) / 86400000); }
@@ -155,6 +228,17 @@
     function saveStreaks(value) { localStorage.setItem("aijesko-streaks", JSON.stringify(value)); }
 
     function syncStreaks(categories) {
+      if (daily && Array.isArray(daily.categories) && daily.categories.length) {
+        const fromDaily = {};
+        for (const category of categories) {
+          const d = dailyCategory(category.id);
+          const leader = category.platforms[0];
+          if (d && d.leaderId === leader.id) {
+            fromDaily[category.id] = { id: leader.id, name: leader.name, streak: d.streakCount, startedOn: d.startedOn, previous: d.previousLeader, updatedOn: d.lastUpdated };
+          }
+        }
+        if (Object.keys(fromDaily).length === categories.length) return fromDaily;
+      }
       const stored = loadStreaks();
       const day = today();
       const next = {};
@@ -178,12 +262,28 @@
       return next;
     }
 
+    function categoryText(category) {
+      return [category.name, category.summary, ...(category.benchmarks || []).flatMap((b) => [b.label, b.note])].join(" ");
+    }
+    function platformText(platform) {
+      return [platform.name, platform.vendor, platform.strengths, platform.reason, (platform.models || []).join(" "), (platform.useCases || []).join(" ")].join(" ");
+    }
+    function categoryMatchesSearch(category) {
+      if (!q()) return true;
+      return textHas([categoryText(category)]) || category.platforms.some((p) => textHas([platformText(p)]));
+    }
+
+    function matchesTier(platform) {
+      if (state.tier === "team" && !platform.tiers.includes("team") && !platform.tiers.includes("enterprise")) return false;
+      if (state.tier !== "all" && state.tier !== "team" && !platform.tiers.includes(state.tier)) return false;
+      return true;
+    }
+
     function matches(platform) {
       if (state.tier === "team" && !platform.tiers.includes("team") && !platform.tiers.includes("enterprise")) return false;
       if (state.tier !== "all" && state.tier !== "team" && !platform.tiers.includes(state.tier)) return false;
       if (!state.query) return true;
-      const hay = [platform.name, platform.vendor, platform.strengths, platform.reason, platform.models.join(" ")].join(" ").toLowerCase();
-      return hay.includes(state.query);
+      return textHas([platformText(platform)]);
     }
 
     function render() {
@@ -194,12 +294,15 @@
       grid.innerHTML = "";
       detail.classList.add("hidden");
       grid.classList.remove("hidden");
+      let shownCategories = 0;
       for (const category of categories) {
-        const visible = category.platforms.some(matches) || (state.query && category.name.toLowerCase().includes(state.query));
+        const visible = category.platforms.some(matchesTier) && (q() ? categoryMatchesSearch(category) : category.platforms.some(matches));
         if (!visible) continue;
         if (state.view !== "overview" && state.view !== category.id) continue;
+        shownCategories += 1;
         const official = category.platforms[0];
-        const leader = category.platforms.find(matches) || official;
+        const queryHit = q() ? category.platforms.find((p) => matchesTier(p) && textHas([platformText(p)])) : null;
+        const leader = queryHit || category.platforms.find(matches) || official;
         const streak = streaks[category.id];
         const filtered = leader.id !== official.id;
         const card = document.createElement("article");
@@ -216,7 +319,19 @@
               + '</div>')
           + '<div class="actions"><a href="' + leader.url + '" target="_blank" rel="noreferrer">Open ' + leader.name + '</a>'
           + '<button data-open="' + category.id + '">Runner-ups</button></div>';
+        const dc = dailyCategory(category.id);
+        card.innerHTML += '<p class="card-updated">Updated ' + esc(dc ? dc.lastUpdatedLabel : "with the saved snapshot") + '</p>';
         grid.appendChild(card);
+      }
+      const oldEmpty = document.getElementById("aj-grid-empty");
+      if (oldEmpty) oldEmpty.remove();
+      if (shownCategories === 0 && state.view === "overview") {
+        const note = document.createElement("p");
+        note.className = "empty";
+        note.id = "aj-grid-empty";
+        note.style.gridColumn = "1 / -1";
+        note.textContent = q() ? "No AI categories or tools match your search." : "No tools match this filter.";
+        grid.appendChild(note);
       }
       if (state.view !== "overview") {
         const category = categories.find((item) => item.id === state.view);
@@ -227,34 +342,164 @@
             + category.platforms.filter(matches).map((platform) => "<article class='card' style='margin-top:10px'><h3>#" + (category.platforms.indexOf(platform) + 1) + " " + platform.name + "</h3><p class='muted'>" + platform.vendor + "</p><p>" + platform.strengths + "</p><p class='muted'>" + platform.privacy + "</p><a href='" + platform.url + "' target='_blank' rel='noreferrer'>Open platform</a></article>").join("");
         }
       }
-      renderPrompt();
-      renderNews();
-      document.getElementById("aj-status").textContent = (state.live ? "Live refresh" : "Saved snapshot")
-        + " · " + (state.modelCount || state.models.length) + " models · " + state.news.length + " updates";
+      const promptCount = renderPrompts();
+      const newsCount = renderNews();
+      renderNewsletters();
+      renderSearchStatus({
+        categories: shownCategories,
+        prompts: promptCount,
+        news: newsCount,
+        newsletters: NEWSLETTER_CARDS.filter(newsletterMatches).length
+      });
+      document.getElementById("aj-status").textContent = (state.live ? "Live refresh" : "Daily snapshot")
+        + " · " + (state.modelCount || state.models.length) + " models · " + state.news.length + " updates"
+        + (daily && daily.lastUpdatedMt ? " · Updated " + daily.lastUpdatedMt : "");
     }
 
-    function renderPrompt() {
-      const day = today();
-      const prompts = DATA.prompts.filter((prompt) => prompt.departmentId !== "leadership");
-      const prompt = prompts[Math.abs(hash(day)) % prompts.length];
-      const keys = [...new Set([...prompt.body.matchAll(/\[([^\]]+)\]/g)].map((match) => match[1]))];
-      const root = document.getElementById("aj-prompt");
-      root.innerHTML = "<article class='card'><p class='kicker'>" + prompt.departmentId + " · " + prompt.timeSaved + " · " + prompt.platform + "</p><h3>" + prompt.title + "</h3><div class='fields'>"
-        + keys.map((key) => "<label>" + key + "<input data-key='" + key + "' placeholder='Your " + key + "'></label>").join("")
-        + "</div><p class='prompt' id='aj-prompt-body'></p><button class='primary' id='aj-copy'>Copy Prompt</button></article>";
-      const fill = () => {
-        let text = prompt.body;
-        root.querySelectorAll("input[data-key]").forEach((input) => {
-          if (input.value.trim()) text = text.split("[" + input.dataset.key + "]").join(input.value.trim());
-        });
-        root.querySelector("#aj-prompt-body").textContent = text;
-      };
-      root.querySelectorAll("input[data-key]").forEach((input) => input.addEventListener("input", fill));
-      root.querySelector("#aj-copy").addEventListener("click", async () => {
-        await navigator.clipboard.writeText(root.querySelector("#aj-prompt-body").textContent);
-        root.querySelector("#aj-copy").textContent = "Copied";
+    // ----- aijesko v2 additions -----
+    // Newsletter sign-ups: set NEWSLETTER_ENDPOINT to a free form endpoint (Formspree, Buttondown embed,
+    // or a Google Apps Script web app) that accepts a POST with an "email" field. Leave empty until then;
+    // the form will say plainly that sign-ups are not connected yet and will not pretend to store anything.
+    const NEWSLETTER_ENDPOINT = "";
+
+    const PROMPT_CATEGORIES = [
+      { id: "productivity", name: "Productivity" },
+      { id: "creativity", name: "Creativity" },
+      { id: "finances", name: "Finances" },
+      { id: "fun", name: "Fun" }
+    ];
+    const PROMPTS = [
+      { category: "productivity", title: "Plan my week in 10 minutes", description: "Turn a messy task list into a realistic weekly plan.",
+        body: "Here is everything I need to get done this week:\n[task list]\n\nMy fixed commitments are: [meetings and deadlines]\nI can realistically focus for about [hours] hours.\n\nSort the tasks by impact and urgency, then build a day-by-day plan with time blocks. Flag anything I should delegate, delay, or drop, and end with my top 3 priorities for Monday." },
+      { category: "productivity", title: "Summarize a long email thread", description: "Get the decisions, owners, and open questions fast.",
+        body: "Summarize the email thread below for [my role].\n\nGive me:\n1. A 2-sentence summary\n2. Decisions already made\n3. Action items with owner and due date (if stated)\n4. Open questions that still need an answer\n5. A short draft reply I could send\n\nThread:\n[paste email thread]" },
+      { category: "productivity", title: "Turn meeting notes into action items", description: "Convert rough notes into a clean follow-up.",
+        body: "Turn these rough meeting notes into a clear follow-up for [team or audience].\n\nInclude: key decisions, action items (owner + due date), risks or blockers, and the next meeting's agenda. Keep it under 250 words and use bullet points.\n\nNotes:\n[paste meeting notes]" },
+      { category: "creativity", title: "Brainstorm 20 fresh ideas", description: "Break out of obvious ideas with a range of directions.",
+        body: "I'm working on [project or problem] for [audience]. Brainstorm 20 ideas.\n\nMake the first 5 safe and practical, the next 10 more surprising, and the last 5 bold or unusual. For each idea, add one sentence on why it could work. Then pick the 3 strongest and explain how to test each one cheaply." },
+      { category: "creativity", title: "Write a short story opening", description: "Draft an engaging first page in a chosen style.",
+        body: "Write the opening page (about 300 words) of a short story.\n\nGenre: [genre]\nMain character: [character]\nSetting: [place and time]\nTone: [tone, e.g. wry, suspenseful, warm]\n\nStart in the middle of a moment, use vivid sensory detail, and end the page with a question that makes the reader want to continue." },
+      { category: "creativity", title: "Create an image-generation brief", description: "Turn a rough idea into a detailed visual prompt.",
+        body: "Turn this idea into a detailed image-generation prompt: [rough idea]\n\nDescribe the subject, setting, composition, lighting, color palette, camera angle or lens, art style, and mood. Give me 3 variations: one photorealistic, one illustrated, and one bold/graphic. Keep each under 80 words." },
+      { category: "finances", title: "Build a monthly budget", description: "Organize income and spending into a simple budget.",
+        body: "Help me build a monthly budget.\n\nMonthly take-home income: [income]\nFixed bills: [rent, utilities, insurance, etc.]\nTypical variable spending: [groceries, gas, dining, subscriptions]\nSavings goals: [goals]\n\nCreate a budget table using a simple framework (for example needs / wants / savings), point out spending that looks high, and suggest 3 realistic changes. Note that this is general education, not personal financial advice." },
+      { category: "finances", title: "Explain a financial concept simply", description: "Understand money topics in plain language.",
+        body: "Explain [financial concept, e.g. compound interest, Roth IRA, credit score] in plain language for a [beginner / teen / small business owner].\n\nUse a simple real-life example with numbers, list common mistakes people make, and finish with 3 questions I should ask before making a decision. Keep it general and educational, not personal financial advice." },
+      { category: "finances", title: "Compare a big purchase", description: "Weigh options by total cost, not just sticker price.",
+        body: "Help me compare options for buying [item, e.g. a car, laptop, appliance].\n\nOptions:\n[option A with price and details]\n[option B with price and details]\n[option C with price and details]\n\nWhat matters most to me: [priorities and budget]\n\nCompare total cost of ownership, pros and cons, and hidden costs. Put it in a table and recommend which fits my priorities best, and why." },
+      { category: "fun", title: "Plan a themed game night", description: "Get a ready-made evening of games, snacks, and challenges.",
+        body: "Plan a game night for [number] people, ages [age range].\n\nTheme: [theme]\nTime available: [hours]\nSupplies on hand: [supplies]\n\nSuggest 4 games or activities in order (warm-up to finale), simple rules for any game we might not know, a snack and drink menu, and one funny challenge or prize idea." },
+      { category: "fun", title: "Create a trivia quiz", description: "Make a custom quiz for friends, family, or a party.",
+        body: "Create a trivia quiz with [number] questions about [topic].\n\nDifficulty: [easy / medium / hard / mixed]\nAudience: [who is playing]\n\nInclude multiple-choice and a few open-ended questions, put the answers at the end, and add one bonus lightning round." },
+      { category: "fun", title: "Write a funny poem or song", description: "Make a personalized poem, roast, or song parody.",
+        body: "Write a [funny poem / song parody / light-hearted roast] about [person or occasion].\n\nDetails to include: [inside jokes, hobbies, quirks]\nStyle: [limerick, rap, country song, etc.]\nLength: [short / medium]\n\nKeep it good-natured and fun, and make it rhyme." }
+    ];
+
+    let daily = null; // contents of data.json written by the daily GitHub Action
+
+    function esc(value) {
+      return String(value == null ? "" : value).replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+    }
+    function q() { return state.query.trim().toLowerCase(); }
+    function textHas(parts) {
+      const query = q();
+      if (!query) return true;
+      return parts.filter(Boolean).join(" ").toLowerCase().includes(query);
+    }
+    function plural(n, word) { return n + " " + word + (n === 1 ? "" : "s"); }
+
+    function dailyCategory(id) {
+      return daily && Array.isArray(daily.categories) ? daily.categories.find((c) => c.id === id) : null;
+    }
+
+    async function loadDaily() {
+      try {
+        const response = await fetch("data.json?v=" + Date.now(), { cache: "no-store" });
+        if (!response.ok) throw new Error("data.json HTTP " + response.status);
+        daily = await response.json();
+      } catch {
+        daily = null;
+      }
+      if (daily && Array.isArray(daily.news) && daily.news.length) state.news = daily.news;
+      if (daily && daily.openrouter && daily.openrouter.modelCount && !state.live) state.modelCount = daily.openrouter.modelCount;
+      renderSources();
+      renderDailyMeta();
+      render();
+    }
+
+    function renderDailyMeta() {
+      const last = document.getElementById("aj-last-updated");
+      const feeds = document.getElementById("aj-feed-status");
+      if (!last || !feeds) return;
+      if (!daily) {
+        last.textContent = "Last updated: daily update file unavailable right now.";
+        feeds.innerHTML = "";
+        return;
+      }
+      last.textContent = "Last updated: " + (daily.lastUpdatedMt || daily.lastUpdatedIso || "unknown");
+      feeds.innerHTML = (daily.sourceStatuses || []).map((s) => {
+        const live = s.status === "live";
+        const label = live ? "Live" : (s.reachable ? "Reachable · curated snapshot" : "Cached snapshot");
+        return "<li class='" + (live ? "live" : "cached") + "' title='" + esc(s.detail || "") + "'>" + esc(s.name) + ": " + label + "</li>";
+      }).join("");
+    }
+
+    function promptMatches(prompt) {
+      if (state.promptCategory !== "all" && prompt.category !== state.promptCategory) return false;
+      const cat = PROMPT_CATEGORIES.find((c) => c.id === prompt.category);
+      return textHas([prompt.title, prompt.description, prompt.body, cat ? cat.name : prompt.category]);
+    }
+
+    function renderPromptTabs() {
+      const root = document.getElementById("aj-prompt-tabs");
+      root.innerHTML = [{ id: "all", name: "All" }, ...PROMPT_CATEGORIES].map((c) =>
+        "<button data-prompt-cat='" + c.id + "' aria-pressed='" + (state.promptCategory === c.id) + "'>" + c.name + "</button>").join("");
+    }
+
+    function renderPrompts() {
+      const root = document.getElementById("aj-prompts");
+      const empty = document.getElementById("aj-prompts-empty");
+      const list = PROMPTS.filter(promptMatches);
+      root.innerHTML = list.map((prompt) => {
+        const index = PROMPTS.indexOf(prompt);
+        const cat = PROMPT_CATEGORIES.find((c) => c.id === prompt.category);
+        return "<article class='card prompt-card'><p class='kicker'>" + esc(cat ? cat.name : prompt.category) + "</p>"
+          + "<h3>" + esc(prompt.title) + "</h3><p class='muted'>" + esc(prompt.description) + "</p>"
+          + "<p class='prompt'>" + esc(prompt.body) + "</p>"
+          + "<div class='actions'><button class='primary' data-copy-prompt='" + index + "'>Copy Prompt</button></div></article>";
+      }).join("");
+      empty.classList.toggle("hidden", list.length > 0);
+      return list.length;
+    }
+
+    function newsMatches(item) {
+      return textHas([item.title, item.source, item.summary, item.dateLabel]);
+    }
+
+    const NEWSLETTER_CARDS = [
+      { name: "The Code", text: "the code newsletter codenewsletter superhuman code ai coding developers daily" },
+      { name: "Superhuman AI", text: "superhuman ai newsletter superhuman daily ai news tools tutorials" }
+    ];
+
+    function newsletterMatches(item) {
+      return textHas([item.name, item.text]) || textHas(["newsletter", "daily ai newsletter", "subscribe"]);
+    }
+
+    function renderNewsletters() {
+      document.querySelectorAll("#aj-nl-recs .nl-rec").forEach((card, i) => {
+        card.classList.toggle("hidden", !newsletterMatches(NEWSLETTER_CARDS[i]));
       });
-      fill();
+    }
+
+    function renderSearchStatus(counts) {
+      const bar = document.getElementById("aj-search-status");
+      if (!q()) { bar.classList.add("hidden"); bar.innerHTML = ""; return; }
+      bar.classList.remove("hidden");
+      const cats = counts.categories + (counts.categories === 1 ? " category" : " categories");
+      bar.innerHTML = "<span>Found " + cats + " · " + plural(counts.prompts, "prompt")
+        + " · " + plural(counts.news, "update")
+        + " · " + plural(counts.newsletters, "newsletter") + "</span>"
+        + "<button id='aj-clear-search'>Clear</button>";
     }
 
     function renderSources() {
@@ -270,7 +515,10 @@
 
     function renderNews() {
       const root = document.getElementById("aj-news");
-      root.innerHTML = state.news.slice(0, 6).map((item) => "<article class='card'><p class='muted'>" + item.source + "</p><h3><a href='" + item.url + "' target='_blank' rel='noreferrer'>" + item.title + "</a></h3></article>").join("");
+      const items = state.news.slice(0, 6).filter(newsMatches);
+      root.innerHTML = items.map((item) => "<article class='card'><p class='muted'>" + esc(item.source) + (item.dateLabel ? " · " + esc(item.dateLabel) : "") + "</p><h3><a href='" + esc(item.url) + "' target='_blank' rel='noreferrer'>" + esc(item.title) + "</a></h3></article>").join("");
+      document.getElementById("aj-news-empty").classList.toggle("hidden", items.length > 0);
+      return items.length;
     }
 
     function hash(value) {
@@ -299,13 +547,13 @@
         state.models = [];
       }
       // Public RSS feeds do not allow browser reads from another site, so the embed keeps the saved news snapshot.
-      state.news = FALLBACK_NEWS;
+      state.news = (daily && Array.isArray(daily.news) && daily.news.length) ? daily.news : FALLBACK_NEWS;
       state.live = liveModels;
       if (!liveModels) {
         fallback.textContent = "Live model refresh was unavailable, so aijesko kept the saved snapshot.";
         fallback.classList.remove("hidden");
       } else {
-        fallback.textContent = "OpenRouter refreshed live. Public news feeds stay on the saved snapshot in this standalone page.";
+        fallback.textContent = "OpenRouter refreshed live. Headlines come from the daily update" + (daily && daily.lastUpdatedMt ? " (" + daily.lastUpdatedMt + ")" : "") + ".";
         fallback.classList.remove("hidden");
       }
       button.textContent = "Refresh now";
@@ -340,7 +588,74 @@
       state.view = button.dataset.open;
       render();
     });
+    document.getElementById("aj-prompt-tabs").addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-prompt-cat]");
+      if (!button) return;
+      state.promptCategory = button.dataset.promptCat;
+      renderPromptTabs();
+      render();
+    });
+    document.getElementById("aj-prompts").addEventListener("click", async (event) => {
+      const button = event.target.closest("button[data-copy-prompt]");
+      if (!button) return;
+      const prompt = PROMPTS[Number(button.dataset.copyPrompt)];
+      try {
+        await navigator.clipboard.writeText(prompt.body);
+      } catch {
+        const area = document.createElement("textarea");
+        area.value = prompt.body;
+        document.body.appendChild(area);
+        area.select();
+        document.execCommand("copy");
+        area.remove();
+      }
+      button.textContent = "Copied!";
+      setTimeout(() => { button.textContent = "Copy Prompt"; }, 1800);
+    });
+    document.getElementById("aj-search-status").addEventListener("click", (event) => {
+      if (!event.target.closest("#aj-clear-search")) return;
+      state.query = "";
+      document.getElementById("aj-search").value = "";
+      render();
+    });
+    document.getElementById("aj-nl-form").addEventListener("submit", async (event) => {
+      event.preventDefault();
+      const form = event.target;
+      const email = document.getElementById("aj-nl-email").value.trim();
+      const status = document.getElementById("aj-nl-status");
+      status.classList.remove("hidden");
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        status.textContent = "Please enter a valid email address.";
+        return;
+      }
+      if (form.elements._gotcha && form.elements._gotcha.value) return;
+      if (!NEWSLETTER_ENDPOINT) {
+        status.textContent = "Newsletter sign-ups aren’t connected yet, so your email was not saved or sent. In the meantime, try the recommended newsletters below.";
+        return;
+      }
+      status.textContent = "Subscribing…";
+      try {
+        const response = await fetch(NEWSLETTER_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          body: JSON.stringify({ email: email })
+        });
+        if (!response.ok) throw new Error("HTTP " + response.status);
+        status.textContent = "Thanks! You’re subscribed to the aijesko Daily AI Newsletter.";
+        form.reset();
+      } catch {
+        status.textContent = "Sorry, the sign-up didn’t go through. Please try again in a moment.";
+      }
+    });
+    document.getElementById("aj-nl-fine").textContent = NEWSLETTER_ENDPOINT
+      ? "We’ll only use your email for the daily newsletter."
+      : "Sign-ups open soon. The recommended newsletters below are free to subscribe to directly.";
+
+    renderPromptTabs();
+    renderSources();
+    renderDailyMeta();
     render();
+    loadDaily();
     refresh();
   </script>
 </body>

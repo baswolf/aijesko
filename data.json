@@ -1,0 +1,356 @@
+{
+  "lastUpdatedIso": "2026-12-21T14:19:23Z",
+  "lastUpdatedMt": "Dec 21, 2026 · 7:19 AM MT",
+  "streakDate": "2026-12-21",
+  "categories": [
+    {
+      "id": "coding",
+      "name": "Coding",
+      "leaderId": "cursor",
+      "leaderName": "Cursor",
+      "leaderVendor": "Anysphere",
+      "streakCount": 15,
+      "startedOn": "2026-12-07",
+      "previousLeader": null,
+      "leaderChangedToday": false,
+      "lastUpdated": "2026-12-21",
+      "lastUpdatedLabel": "Dec 21, 2026"
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "leaderId": "perplexity",
+      "leaderName": "Perplexity",
+      "leaderVendor": "Perplexity",
+      "streakCount": 18,
+      "startedOn": "2026-12-04",
+      "previousLeader": null,
+      "leaderChangedToday": false,
+      "lastUpdated": "2026-12-21",
+      "lastUpdatedLabel": "Dec 21, 2026"
+    },
+    {
+      "id": "writing",
+      "name": "Writing",
+      "leaderId": "chatgpt",
+      "leaderName": "ChatGPT",
+      "leaderVendor": "OpenAI",
+      "streakCount": 2,
+      "startedOn": "2026-12-20",
+      "previousLeader": "Claude",
+      "leaderChangedToday": false,
+      "lastUpdated": "2026-12-21",
+      "lastUpdatedLabel": "Dec 21, 2026"
+    },
+    {
+      "id": "photos",
+      "name": "Photos",
+      "leaderId": "midjourney",
+      "leaderName": "Midjourney",
+      "leaderVendor": "Midjourney",
+      "streakCount": 13,
+      "startedOn": "2026-12-09",
+      "previousLeader": null,
+      "leaderChangedToday": false,
+      "lastUpdated": "2026-12-21",
+      "lastUpdatedLabel": "Dec 21, 2026"
+    },
+    {
+      "id": "video",
+      "name": "Video",
+      "leaderId": "runway",
+      "leaderName": "Runway",
+      "leaderVendor": "Runway",
+      "streakCount": 11,
+      "startedOn": "2026-12-11",
+      "previousLeader": null,
+      "leaderChangedToday": false,
+      "lastUpdated": "2026-12-21",
+      "lastUpdatedLabel": "Dec 21, 2026"
+    },
+    {
+      "id": "data",
+      "name": "Data & Analysis",
+      "leaderId": "chatgpt-data",
+      "leaderName": "ChatGPT",
+      "leaderVendor": "OpenAI",
+      "streakCount": 16,
+      "startedOn": "2026-12-06",
+      "previousLeader": null,
+      "leaderChangedToday": false,
+      "lastUpdated": "2026-12-21",
+      "lastUpdatedLabel": "Dec 21, 2026"
+    }
+  ],
+  "openrouter": {
+    "modelCount": 482,
+    "providerCount": 67,
+    "newestModels": [
+      {
+        "id": "prime-intellect/intellect-4",
+        "name": "Prime Intellect: INTELLECT-4",
+        "created": "2026-12-19"
+      },
+      {
+        "id": "prime-intellect/intellect-4:free",
+        "name": "Prime Intellect: INTELLECT-4 (free)",
+        "created": "2026-12-19"
+      },
+      {
+        "id": "meta/muse-glimmer-1.5",
+        "name": "Meta: Muse Glimmer 1.5",
+        "created": "2026-12-18"
+      },
+      {
+        "id": "~google/gemini-helium-latest",
+        "name": "Google: Gemini Helium Latest",
+        "created": "2026-12-18"
+      },
+      {
+        "id": "google/gemini-helium",
+        "name": "Google: Gemini Helium",
+        "created": "2026-12-18"
+      },
+      {
+        "id": "google/gemini-helium:batch",
+        "name": "Google: Gemini Helium (batch)",
+        "created": "2026-12-18"
+      },
+      {
+        "id": "mistralai/mistral-5-flash",
+        "name": "Mistral: Mistral 5 Flash",
+        "created": "2026-12-17"
+      },
+      {
+        "id": "mistralai/mistral-5-nano",
+        "name": "Mistral: Mistral 5 Nano",
+        "created": "2026-12-17"
+      },
+      {
+        "id": "nex-agi/nex-ic",
+        "name": "Nex AGI: Nex-IC",
+        "created": "2026-12-17"
+      },
+      {
+        "id": "google/lyria-4",
+        "name": "Google: Lyria 4",
+        "created": "2026-12-15"
+      }
+    ],
+    "topProviders": [
+      {
+        "provider": "openai",
+        "models": 92
+      },
+      {
+        "provider": "google",
+        "models": 55
+      },
+      {
+        "provider": "qwen",
+        "models": 48
+      },
+      {
+        "provider": "anthropic",
+        "models": 34
+      },
+      {
+        "provider": "mistralai",
+        "models": 21
+      },
+      {
+        "provider": "deepseek",
+        "models": 21
+      },
+      {
+        "provider": "z-ai",
+        "models": 21
+      },
+      {
+        "provider": "meta",
+        "models": 10
+      },
+      {
+        "provider": "nvidia",
+        "models": 10
+      },
+      {
+        "provider": "x-ai",
+        "models": 9
+      }
+    ]
+  },
+  "benchmarks": {
+    "swebench": {
+      "board": "Verified",
+      "entries": 180,
+      "top": [
+        {
+          "name": "Sonar Foundation Agent + Claude 4.5 Opus",
+          "model": "Claude 4.5 Opus",
+          "resolved": 79.2
+        },
+        {
+          "name": "live-SWE-agent + Claude 4.5 Opus medium (20251101)",
+          "model": "Claude 4.5 Opus",
+          "resolved": 79.2
+        },
+        {
+          "name": "TRAE + Doubao-Seed-Code",
+          "model": "Doubao-Seed-Code",
+          "resolved": 78.8
+        },
+        {
+          "name": "live-SWE-agent + Gemini 3 Pro Preview (2025-11-18)",
+          "model": "Gemini 3 Pro Preview",
+          "resolved": 77.4
+        },
+        {
+          "name": "EPAM AI/Run Developer Agent v20250719 + Claude 4 Sonnet",
+          "model": "Claude 4 Sonnet",
+          "resolved": 76.8
+        }
+      ]
+    }
+  },
+  "news": [
+    {
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/voyager",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21, 2026"
+    },
+    {
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21, 2026"
+    },
+    {
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "date": "2026-12-20",
+      "dateLabel": "Dec 20, 2026"
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "date": "2026-12-20",
+      "dateLabel": "Dec 20, 2026"
+    },
+    {
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "date": "2026-12-17",
+      "dateLabel": "Dec 17, 2026"
+    },
+    {
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "source": "Google DeepMind",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "date": "2026-12-16",
+      "dateLabel": "Dec 16, 2026"
+    }
+  ],
+  "sourceStatuses": [
+    {
+      "id": "openrouter",
+      "name": "OpenRouter model catalog",
+      "url": "https://openrouter.ai/api/v1/models",
+      "status": "live",
+      "checkedAt": "2026-12-21T14:19:23Z",
+      "httpStatus": 200,
+      "detail": "482 models from 67 providers"
+    },
+    {
+      "id": "swebench",
+      "name": "SWE-bench",
+      "url": "https://www.swebench.com/",
+      "checkedAt": "2026-12-21T14:19:23Z",
+      "httpStatus": 200,
+      "status": "live",
+      "detail": "Parsed Verified leaderboard (180 entries); top: Sonar Foundation Agent + Claude 4.5 Opus"
+    },
+    {
+      "id": "livebench",
+      "name": "LiveBench",
+      "url": "https://livebench.ai/",
+      "checkedAt": "2026-12-21T14:19:23Z",
+      "httpStatus": 200,
+      "status": "cached",
+      "reachable": true,
+      "detail": "Reachable (HTTP 200); page loads, but scores are rendered by JavaScript and no public data file was found. Rankings keep aijesko's curated snapshot."
+    },
+    {
+      "id": "arena",
+      "name": "Arena",
+      "url": "https://arena.ai/",
+      "checkedAt": "2026-12-21T14:19:23Z",
+      "httpStatus": 200,
+      "status": "cached",
+      "reachable": true,
+      "detail": "Reachable (HTTP 200); page loads, but leaderboard data pages block automated requests and no public data file was found. Rankings keep aijesko's curated snapshot."
+    },
+    {
+      "id": "artificialanalysis",
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/",
+      "checkedAt": "2026-12-21T14:19:23Z",
+      "httpStatus": 200,
+      "status": "cached",
+      "reachable": true,
+      "detail": "Reachable (HTTP 200); page loads, but scores are embedded in page scripts without a stable public data file. Rankings keep aijesko's curated snapshot."
+    },
+    {
+      "id": "rss:OpenAI News",
+      "name": "OpenAI News RSS",
+      "url": "https://openai.com/news/rss.xml",
+      "checkedAt": "2026-12-21T14:19:23Z",
+      "httpStatus": 200,
+      "status": "live",
+      "detail": "1484 items; newest: Introducing OpenAI Voyager"
+    },
+    {
+      "id": "rss:Google DeepMind",
+      "name": "Google DeepMind RSS",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "checkedAt": "2026-12-21T14:19:23Z",
+      "httpStatus": 200,
+      "status": "live",
+      "detail": "100 items; newest: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live"
+    },
+    {
+      "id": "rss:Hugging Face Blog",
+      "name": "Hugging Face Blog RSS",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "checkedAt": "2026-12-21T14:19:23Z",
+      "httpStatus": 200,
+      "status": "live",
+      "detail": "100 items; newest: Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+    },
+    {
+      "id": "rss:TechCrunch AI",
+      "name": "TechCrunch AI RSS",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "checkedAt": "2026-12-21T14:19:23Z",
+      "httpStatus": 200,
+      "status": "live",
+      "detail": "20 items; newest: In India, astrology apps have overtaken dating apps, with a boost from AI"
+    },
+    {
+      "id": "rss:The Verge AI",
+      "name": "The Verge AI RSS",
+      "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "checkedAt": "2026-12-21T14:19:23Z",
+      "httpStatus": 200,
+      "status": "live",
+      "detail": "10 items; newest: Instinct is the first AI agent given access to Amazon listings"
+    }
+  ],
+  "notes": "Rankings are curated by aijesko from public benchmarks and reviews. The daily job refreshes live signals (OpenRouter catalog, reachable sources, news headlines), timestamps, and streak counters."
+}
