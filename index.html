@@ -25,7 +25,6 @@
     #aijesko-portal .wordmark { margin: 0; line-height: 0; }
     #aijesko-portal .wordmark-slot img { display: block; width: 440px; max-width: 100%; height: auto; }
     #aijesko-portal .tagline { margin: 14px 0 0; font-family: Georgia, serif; font-style: italic; font-size: 22px; color: #f3efe6; letter-spacing: .01em; }
-    #aijesko-portal .sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
     #aijesko-portal .lede { color: #5e675f; max-width: 62ch; line-height: 1.5; }
     #aijesko-portal .toolbar, #aijesko-portal .tabs, #aijesko-portal .actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 16px 0; }
     #aijesko-portal button, #aijesko-portal input, #aijesko-portal select, #aijesko-portal textarea { font: inherit; }
@@ -66,17 +65,16 @@
     #aijesko-portal .newsletter h2 { font-size: 28px; margin: 4px 0 8px; color: #f8f8f8; }
     #aijesko-portal .newsletter .kicker { color: #e3b49f; }
     #aijesko-portal .newsletter p { line-height: 1.55; }
-    #aijesko-portal .newsletter .nl-lede { margin: 0 0 14px; color: #d9d4c8; max-width: 70ch; }
-    #aijesko-portal .nl-form { display: flex; flex-wrap: wrap; gap: 8px; }
-    #aijesko-portal .nl-form input { flex: 1; min-width: 220px; border-radius: 999px; border: 1px solid #3a4556; background: #fffdf8; color: #1c2430; padding: 10px 14px; }
-    #aijesko-portal .nl-form button { background: #0f5f59; border-color: #0f5f59; color: #fff; padding: 10px 18px; }
-    #aijesko-portal .nl-status { margin: 10px 0 0; font-size: 14px; color: #f3efe6; }
-    #aijesko-portal .nl-fine { margin: 8px 0 0; font-size: 12px; color: #a9a396; }
+    #aijesko-portal .newsletter .nl-lede { margin: 0; color: #d9d4c8; max-width: 70ch; }
     #aijesko-portal .nl-recs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 18px; }
     #aijesko-portal .nl-rec { background: #fffdf8; color: #1c2430; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 6px; }
     #aijesko-portal .nl-rec h3 { font-size: 20px; }
     #aijesko-portal .nl-rec p { margin: 0; }
     #aijesko-portal .nl-rec a { color: #0f5f59; }
+    #aijesko-portal .nl-rec .nl-desc { flex: 1; }
+    #aijesko-portal .nl-rec .nl-cta { display: inline-block; align-self: flex-start; margin-top: 6px; background: #0f5f59; color: #fff; text-decoration: none; border-radius: 999px; padding: 8px 14px; font-size: 14px; font-weight: 600; }
+    #aijesko-portal .nl-rec .nl-cta:hover, #aijesko-portal .nl-rec .nl-cta:focus-visible { background: #0b4a45; }
+    #aijesko-portal .nl-rec .nl-email { font-size: 13px; }
     #aijesko-portal .sources .last-updated { margin: 4px 0 10px; font-weight: 600; color: #1c2430; }
     #aijesko-portal .feed-status { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; padding: 0; list-style: none; }
     #aijesko-portal .feed-status li { font-size: 12px; border-radius: 999px; padding: 3px 10px; border: 1px solid #ddd4c4; background: #fffdf8; color: #5e675f; }
@@ -147,38 +145,29 @@
         <p class="empty hidden" id="aj-news-empty">No live updates match your search.</p>
       </section>
       <section class="newsletter" id="aj-newsletter" aria-labelledby="aj-newsletter-title">
-        <p class="kicker">Stay current</p>
-        <h2 id="aj-newsletter-title">Daily AI Newsletter</h2>
-        <p class="nl-lede">Get a short daily note from aijesko with the day’s #1 picks, streak changes, and the AI headlines worth knowing.</p>
-        <form class="nl-form" id="aj-nl-form" novalidate>
-          <label class="sr-only" for="aj-nl-email">Email address</label>
-          <input id="aj-nl-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required />
-          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true" />
-          <button class="primary" type="submit">Subscribe</button>
-        </form>
-        <p class="nl-status hidden" id="aj-nl-status" role="status" aria-live="polite"></p>
-        <p class="nl-fine" id="aj-nl-fine"></p>
-        <p class="kicker" style="margin-top:22px">Recommended daily AI newsletters</p>
+        <p class="kicker">Free newsletters</p>
+        <h2 id="aj-newsletter-title">AI Newsletters Worth Reading</h2>
+        <p class="nl-lede">Stay current on AI, coding, and cybersecurity with these free newsletters.</p>
         <div class="nl-recs" id="aj-nl-recs">
           <article class="nl-rec" data-search="the code newsletter codenewsletter superhuman code ai coding developers">
-            <p class="kicker">Newsletter</p>
+            <p class="kicker">Daily newsletter</p>
             <h3>The Code</h3>
-            <p class="muted">A 5-minute daily read on coding faster with AI, for developers and technical leaders.</p>
-            <p><a href="https://codenewsletter.ai/" target="_blank" rel="noreferrer">Subscribe to The Code</a></p>
-            <p class="muted">Email: <a href="mailto:superhumancode@news.codenewsletter.ai">superhumancode@news.codenewsletter.ai</a></p>
+            <p class="muted nl-desc">A 5-minute daily read on coding faster with AI, for developers and technical leaders.</p>
+            <a class="nl-cta" href="https://codenewsletter.ai/" target="_blank" rel="noreferrer">Subscribe to The Code</a>
+            <p class="muted nl-email">Email: <a href="mailto:superhumancode@news.codenewsletter.ai">superhumancode@news.codenewsletter.ai</a></p>
           </article>
           <article class="nl-rec" data-search="superhuman ai newsletter superhuman daily ai news tools tutorials">
-            <p class="kicker">Newsletter</p>
+            <p class="kicker">Daily newsletter</p>
             <h3>Superhuman AI</h3>
-            <p class="muted">Top AI news, tools, and tutorials in about 3 minutes a day.</p>
-            <p><a href="https://www.superhuman.ai/" target="_blank" rel="noreferrer">Subscribe to Superhuman AI</a></p>
-            <p class="muted">Email: <a href="mailto:superhuman@mail.joinsuperhuman.ai">superhuman@mail.joinsuperhuman.ai</a></p>
+            <p class="muted nl-desc">Top AI news, tools, and tutorials in about 3 minutes a day.</p>
+            <a class="nl-cta" href="https://www.superhuman.ai/" target="_blank" rel="noreferrer">Subscribe to Superhuman AI</a>
+            <p class="muted nl-email">Email: <a href="mailto:superhuman@mail.joinsuperhuman.ai">superhuman@mail.joinsuperhuman.ai</a></p>
           </article>
           <article class="nl-rec" data-search="the code cybersecurity newsletter infosec cyber security weekly">
-            <p class="kicker">Newsletter</p>
+            <p class="kicker">Weekly newsletter</p>
             <h3>The Code Cybersecurity</h3>
-            <p class="muted">The biggest breakthroughs and news in cybersecurity and InfoSec, in a 5-minute weekly update.</p>
-            <p><a href="https://thecode-cybersecurity.beehiiv.com/" target="_blank" rel="noreferrer">Subscribe to The Code Cybersecurity</a></p>
+            <p class="muted nl-desc">The biggest breakthroughs and news in cybersecurity and InfoSec, in a 5-minute weekly update.</p>
+            <a class="nl-cta" href="https://thecode-cybersecurity.beehiiv.com/" target="_blank" rel="noreferrer">Subscribe to The Code Cybersecurity</a>
           </article>
         </div>
       </section>
@@ -363,11 +352,6 @@
     }
 
     // ----- aijesko v2 additions -----
-    // Newsletter sign-ups: set NEWSLETTER_ENDPOINT to a free form endpoint (Formspree, Buttondown embed,
-    // or a Google Apps Script web app) that accepts a POST with an "email" field. Leave empty until then;
-    // the form will say plainly that sign-ups are not connected yet and will not pretend to store anything.
-    const NEWSLETTER_ENDPOINT = "";
-
     const PROMPT_CATEGORIES = [
       { id: "productivity", name: "Productivity" },
       { id: "creativity", name: "Creativity" },
@@ -489,7 +473,7 @@
     ];
 
     function newsletterMatches(item) {
-      return textHas([item.name, item.text]) || textHas(["newsletter", "daily ai newsletter", "subscribe"]);
+      return textHas([item.name, item.text]) || textHas(["newsletter", "newsletters", "ai newsletters", "subscribe"]);
     }
 
     function renderNewsletters() {
@@ -625,39 +609,6 @@
       document.getElementById("aj-search").value = "";
       render();
     });
-    document.getElementById("aj-nl-form").addEventListener("submit", async (event) => {
-      event.preventDefault();
-      const form = event.target;
-      const email = document.getElementById("aj-nl-email").value.trim();
-      const status = document.getElementById("aj-nl-status");
-      status.classList.remove("hidden");
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        status.textContent = "Please enter a valid email address.";
-        return;
-      }
-      if (form.elements._gotcha && form.elements._gotcha.value) return;
-      if (!NEWSLETTER_ENDPOINT) {
-        status.textContent = "Newsletter sign-ups aren’t connected yet, so your email was not saved or sent. In the meantime, try the recommended newsletters below.";
-        return;
-      }
-      status.textContent = "Subscribing…";
-      try {
-        const response = await fetch(NEWSLETTER_ENDPOINT, {
-          method: "POST",
-          headers: { "Content-Type": "application/json", "Accept": "application/json" },
-          body: JSON.stringify({ email: email })
-        });
-        if (!response.ok) throw new Error("HTTP " + response.status);
-        status.textContent = "Thanks! You’re subscribed to the aijesko Daily AI Newsletter.";
-        form.reset();
-      } catch {
-        status.textContent = "Sorry, the sign-up didn’t go through. Please try again in a moment.";
-      }
-    });
-    document.getElementById("aj-nl-fine").textContent = NEWSLETTER_ENDPOINT
-      ? "We’ll only use your email for the daily newsletter."
-      : "Sign-ups open soon. The recommended newsletters below are free to subscribe to directly.";
-
     renderPromptTabs();
     renderSources();
     renderDailyMeta();
