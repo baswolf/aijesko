@@ -43,7 +43,20 @@
     #aijesko-portal input, #aijesko-portal textarea, #aijesko-portal select { border: 1px solid #ddd4c4; border-radius: 12px; padding: 8px 10px; }
     #aijesko-portal .hidden { display: none; }
     #aijesko-portal .note { background: #f8ebe4; color: #9a4d2e; border-radius: 14px; padding: 10px 12px; }
+    #aijesko-portal .sources { margin-top: 32px; background: rgba(255, 253, 248, 0.55); border: 1px solid #ddd4c4; border-radius: 22px; padding: 22px 22px 20px; }
+    #aijesko-portal .sources h2 { font-size: 28px; margin: 6px 0 10px; color: #1c2430; }
+    #aijesko-portal .sources > p { margin: 0 0 10px; line-height: 1.55; color: #3d4742; max-width: 88ch; }
+    #aijesko-portal .sources a { color: #0f5f59; text-decoration: underline; text-underline-offset: 2px; }
+    #aijesko-portal .sources-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 16px; }
+    #aijesko-portal .source-cat { background: #fffdf8; border: 1px solid #e6dfd1; border-radius: 16px; padding: 14px 16px; }
+    #aijesko-portal .source-cat ul { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+    #aijesko-portal .source-cat li { line-height: 1.4; }
+    #aijesko-portal .source-cat li .muted { font-size: 13px; }
+    #aijesko-portal .sources .sources-foot { margin: 16px 0 0; font-size: 13px; }
     @media (max-width: 860px) {
+      #aijesko-portal .sources { padding: 18px 16px; }
+      #aijesko-portal .sources h2 { font-size: 24px; }
+      #aijesko-portal .sources-grid { grid-template-columns: 1fr; }
       #aijesko-portal .wrap { padding: 16px 14px 36px; }
       #aijesko-portal .grid { grid-template-columns: 1fr; }
       #aijesko-portal h1 { font-size: 32px; }
@@ -91,6 +104,14 @@
       <section style="margin-top:28px">
         <p class="kicker">Live updates</p>
         <div id="aj-news" class="grid"></div>
+      </section>
+      <section class="sources" id="aj-sources" aria-labelledby="aj-sources-title">
+        <p class="kicker">How picks are determined</p>
+        <h2 id="aj-sources-title">Sources &amp; Methodology</h2>
+        <p>Each category’s #1 pick is a curated ranking informed by independent public benchmarks and buyer reviews: SWE-bench, LiveBench, Arena, Artificial Analysis, and G2. It is paired with live checks of the public model catalog from <a href="https://openrouter.ai/models" target="_blank" rel="noreferrer">OpenRouter</a>.</p>
+        <p>Those external leaderboards are not scraped live in your browser, so the rankings change only when aijesko’s saved snapshot is refreshed. The streak counter tracks how many days in a row each #1 pick has held the top spot.</p>
+        <div class="sources-grid" id="aj-sources-grid"></div>
+        <p class="muted sources-foot">Source links open the original leaderboard or review pages in a new tab.</p>
       </section>
     </div>
   </div>
@@ -235,6 +256,17 @@
       });
       fill();
     }
+
+    function renderSources() {
+      const esc = (value) => String(value).replace(/[&<>"']/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch]));
+      const root = document.getElementById("aj-sources-grid");
+      if (!root) return;
+      root.innerHTML = DATA.categories.map((category) => "<div class='source-cat'><p class='kicker'>" + esc(category.name) + "</p><ul>"
+        + (category.benchmarks || []).map((b) => "<li><a href='" + esc(b.url) + "' target='_blank' rel='noreferrer'>" + esc(b.label) + "</a>"
+          + (b.note ? " <span class='muted'>· " + esc(b.note) + "</span>" : "") + "</li>").join("")
+        + "</ul></div>").join("");
+    }
+    renderSources();
 
     function renderNews() {
       const root = document.getElementById("aj-news");
