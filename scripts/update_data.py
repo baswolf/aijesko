@@ -39,7 +39,30 @@ BENCHMARKS = [
     ("livebench", "LiveBench", "https://livebench.ai/"),
     ("arena", "Arena", "https://arena.ai/"),
     ("artificialanalysis", "Artificial Analysis", "https://artificialanalysis.ai/"),
+    ("aider", "Aider Polyglot", "https://aider.chat/docs/leaderboards/"),
+    ("bigcodebench", "BigCodeBench", "https://bigcode-bench.github.io/"),
+    ("scaleseal", "Scale SEAL", "https://scale.com/leaderboard"),
+    ("helm", "Stanford HELM", "https://crfm.stanford.edu/helm/"),
+    ("openllm", "HF Open LLM Leaderboard", "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard"),
+    ("vbench", "VBench", "https://huggingface.co/spaces/Vchitect/VBench_Leaderboard"),
+    ("valsai", "Vals AI", "https://www.vals.ai/"),
+    ("spider2", "Spider 2.0", "https://spider2-sql.github.io/"),
 ]
+
+AIDER_DATA_URL = "https://raw.githubusercontent.com/Aider-AI/aider/main/aider/website/_data/polyglot_leaderboard.yml"
+
+WHY_CACHED = {
+    "livebench": "page loads, but scores are rendered by JavaScript and no public data file was found",
+    "arena": "page loads, but leaderboard data pages block automated requests and no public data file was found",
+    "artificialanalysis": "page loads, but scores are embedded in page scripts without a stable public data file",
+    "bigcodebench": "leaderboard page loads, but scores are rendered by JavaScript and no public data file was found",
+    "scaleseal": "leaderboard page loads, but scores are rendered by JavaScript and no public data file was found",
+    "helm": "leaderboard site loads, but results are rendered by JavaScript and no stable public data file was checked",
+    "openllm": "Hugging Face Space loads, but results sit behind the Space app and no public data file was used",
+    "vbench": "Hugging Face Space loads, but results sit behind the Space app and no public data file was used",
+    "valsai": "site loads, but scores are rendered by JavaScript and no public data file was found",
+    "spider2": "leaderboard page loads, but scores are rendered by JavaScript and no public data file was found",
+}
 
 RSS_FEEDS = [
     ("OpenAI News", "https://openai.com/news/rss.xml"),
@@ -151,6 +174,43 @@ def parse_swebench(body):
             "top": [{"name": r.get("name"), "model": r.get("model_display"), "resolved": r.get("resolved")} for r in rows[:5]]}
 
 
+def parse_aider_yaml(text):
+    """Minimal parser for Aider's polyglot_leaderboard.yml (list of flat mappings)."""
+    rows, cur = [], None
+    for line in text.splitlines():
+        if line.startswith("- "):
+            cur = {}
+            rows.append(cur)
+            line = "  " + line[2:]
+        if cur is None:
+            continue
+        m = re.match(r"^\s+([A-Za-z0-9_\-]+):\s*(.*)$", line)
+        if m:
+            key, val = m.group(1), m.group(2).strip().strip('"').strip("'")
+            cur[key] = val
+    out = []
+    for r in rows:
+        try:
+            score = float(r.get("pass_rate_2", ""))
+        except ValueError:
+            continue
+        out.append({"model": r.get("model"), "pass_rate_2": score, "date": r.get("date"), "edit_format": r.get("edit_format")})
+    out.sort(key=lambda r: -r["pass_rate_2"])
+    return out
+
+
+def fetch_aider(now_iso):
+    code, body = fetch(AIDER_DATA_URL)
+    if code != 200:
+        return None, "HTTP %s" % code
+    rows = parse_aider_yaml(body.decode("utf-8", "replace"))
+    if not rows:
+        return None, "no rows parsed"
+    dates = sorted(r["date"] for r in rows if r.get("date"))
+    return {"source": AIDER_DATA_URL, "entries": len(rows), "latestEntryDate": dates[-1] if dates else None,
+            "top": rows[:5]}, None
+
+
 def update_benchmarks(now_iso, prev):
     prev_status = {s.get("id"): s for s in prev.get("sourceStatuses", [])}
     prev_bench = prev.get("benchmarks", {})
@@ -161,22 +221,31 @@ def update_benchmarks(now_iso, prev):
             code, body = fetch(url)
             entry["httpStatus"] = code
             parsed = parse_swebench(body) if sid == "swebench" and code == 200 else None
+            if sid == "aider" and code == 200:
+                try:
+                    adata, aerr = fetch_aider(now_iso)
+                except Exception as exc:
+                    adata, aerr = None, err_text(exc)
+                if adata:
+                    parsed = adata
+                else:
+                    entry["dataError"] = aerr
             if parsed:
                 entry["status"] = "live"
-                entry["detail"] = "Parsed %s leaderboard (%d entries); top: %s" % (
-                    parsed["board"], parsed["entries"], parsed["top"][0]["name"] if parsed["top"] else "n/a")
+                if sid == "aider":
+                    entry["detail"] = "Parsed public polyglot leaderboard data (%d entries, newest dated %s); top: %s (%s%%)" % (
+                        parsed["entries"], parsed.get("latestEntryDate"), parsed["top"][0]["model"], parsed["top"][0]["pass_rate_2"])
+                    entry["dataUrl"] = AIDER_DATA_URL
+                else:
+                    entry["detail"] = "Parsed %s leaderboard (%d entries); top: %s" % (
+                        parsed["board"], parsed["entries"], parsed["top"][0]["name"] if parsed["top"] else "n/a")
                 results[sid] = parsed
             else:
                 entry["status"] = "cached"
                 entry["reachable"] = code == 200
-                if sid == "livebench":
-                    why = "page loads, but scores are rendered by JavaScript and no public data file was found"
-                elif sid == "arena":
-                    why = "page loads, but leaderboard data pages block automated requests and no public data file was found"
-                elif sid == "artificialanalysis":
-                    why = "page loads, but scores are embedded in page scripts without a stable public data file"
-                else:
-                    why = "leaderboard data not found in the page"
+                why = WHY_CACHED.get(sid, "leaderboard data not found in the page")
+                if sid == "aider":
+                    why = "leaderboard page loads, but its public data file could not be read (%s)" % entry.get("dataError", "unknown")
                 entry["detail"] = "Reachable (HTTP %s); %s. Rankings keep aijesko's curated snapshot." % (code, why) if code == 200 \
                     else "HTTP %s. Rankings keep aijesko's curated snapshot." % code
                 if sid in prev_bench:
