@@ -1,7 +1,7 @@
 {
-  "lastUpdatedIso": "2026-12-21T14:30:01Z",
-  "lastUpdatedMt": "Dec 21, 2026 · 7:30 AM MT",
-  "streakDate": "2026-12-21",
+  "lastUpdatedIso": "2026-12-22T13:40:03Z",
+  "lastUpdatedMt": "Dec 22, 2026 · 6:40 AM MT",
+  "streakDate": "2026-12-22",
   "categories": [
     {
       "id": "coding",
@@ -9,12 +9,12 @@
       "leaderId": "cursor",
       "leaderName": "Cursor",
       "leaderVendor": "Anysphere",
-      "streakCount": 15,
+      "streakCount": 16,
       "startedOn": "2026-12-07",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-21",
-      "lastUpdatedLabel": "Dec 21, 2026"
+      "lastUpdated": "2026-12-22",
+      "lastUpdatedLabel": "Dec 22, 2026"
     },
     {
       "id": "research",
@@ -22,12 +22,12 @@
       "leaderId": "perplexity",
       "leaderName": "Perplexity",
       "leaderVendor": "Perplexity",
-      "streakCount": 18,
+      "streakCount": 19,
       "startedOn": "2026-12-04",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-21",
-      "lastUpdatedLabel": "Dec 21, 2026"
+      "lastUpdated": "2026-12-22",
+      "lastUpdatedLabel": "Dec 22, 2026"
     },
     {
       "id": "writing",
@@ -35,12 +35,12 @@
       "leaderId": "chatgpt",
       "leaderName": "ChatGPT",
       "leaderVendor": "OpenAI",
-      "streakCount": 2,
+      "streakCount": 3,
       "startedOn": "2026-12-20",
       "previousLeader": "Claude",
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-21",
-      "lastUpdatedLabel": "Dec 21, 2026"
+      "lastUpdated": "2026-12-22",
+      "lastUpdatedLabel": "Dec 22, 2026"
     },
     {
       "id": "photos",
@@ -48,12 +48,12 @@
       "leaderId": "midjourney",
       "leaderName": "Midjourney",
       "leaderVendor": "Midjourney",
-      "streakCount": 13,
+      "streakCount": 14,
       "startedOn": "2026-12-09",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-21",
-      "lastUpdatedLabel": "Dec 21, 2026"
+      "lastUpdated": "2026-12-22",
+      "lastUpdatedLabel": "Dec 22, 2026"
     },
     {
       "id": "video",
@@ -61,12 +61,12 @@
       "leaderId": "runway",
       "leaderName": "Runway",
       "leaderVendor": "Runway",
-      "streakCount": 11,
+      "streakCount": 12,
       "startedOn": "2026-12-11",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-21",
-      "lastUpdatedLabel": "Dec 21, 2026"
+      "lastUpdated": "2026-12-22",
+      "lastUpdatedLabel": "Dec 22, 2026"
     },
     {
       "id": "data",
@@ -74,18 +74,38 @@
       "leaderId": "chatgpt-data",
       "leaderName": "ChatGPT",
       "leaderVendor": "OpenAI",
-      "streakCount": 16,
+      "streakCount": 17,
       "startedOn": "2026-12-06",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-21",
-      "lastUpdatedLabel": "Dec 21, 2026"
+      "lastUpdated": "2026-12-22",
+      "lastUpdatedLabel": "Dec 22, 2026"
     }
   ],
   "openrouter": {
-    "modelCount": 482,
-    "providerCount": 67,
+    "modelCount": 489,
+    "providerCount": 68,
     "newestModels": [
+      {
+        "id": "openai/gpt-6.2-cyber",
+        "name": "OpenAI: GPT-6.2 Cyber",
+        "created": "2026-12-21"
+      },
+      {
+        "id": "anthropic/claude-opus-5.6",
+        "name": "Anthropic: Claude Opus 5.6",
+        "created": "2026-12-21"
+      },
+      {
+        "id": "anthropic/claude-sonnet-5.6",
+        "name": "Anthropic: Claude Sonnet 5.6",
+        "created": "2026-12-21"
+      },
+      {
+        "id": "subquadratic/subq-savant-1.5",
+        "name": "Subquadratic: SubQ Savant 1.5",
+        "created": "2026-12-21"
+      },
       {
         "id": "prime-intellect/intellect-4",
         "name": "Prime Intellect: INTELLECT-4",
@@ -115,32 +135,12 @@
         "id": "google/gemini-helium:batch",
         "name": "Google: Gemini Helium (batch)",
         "created": "2026-12-18"
-      },
-      {
-        "id": "mistralai/mistral-5-flash",
-        "name": "Mistral: Mistral 5 Flash",
-        "created": "2026-12-17"
-      },
-      {
-        "id": "mistralai/mistral-5-nano",
-        "name": "Mistral: Mistral 5 Nano",
-        "created": "2026-12-17"
-      },
-      {
-        "id": "nex-agi/nex-ic",
-        "name": "Nex AGI: Nex-IC",
-        "created": "2026-12-17"
-      },
-      {
-        "id": "google/lyria-4",
-        "name": "Google: Lyria 4",
-        "created": "2026-12-15"
       }
     ],
     "topProviders": [
       {
         "provider": "openai",
-        "models": 92
+        "models": 93
       },
       {
         "provider": "google",
@@ -152,7 +152,7 @@
       },
       {
         "provider": "anthropic",
-        "models": 34
+        "models": 36
       },
       {
         "provider": "mistralai",
@@ -175,7 +175,7 @@
         "models": 10
       },
       {
-        "provider": "x-ai",
+        "provider": "moonshotai",
         "models": 9
       }
     ]
@@ -252,16 +252,37 @@
   },
   "news": [
     {
-      "title": "Introducing OpenAI Voyager",
-      "source": "OpenAI News",
-      "url": "https://openai.com/index/voyager",
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22, 2026"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22, 2026"
+    },
+    {
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "date": "2026-12-21",
       "dateLabel": "Dec 21, 2026"
     },
     {
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21, 2026"
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/voyager",
       "date": "2026-12-21",
       "dateLabel": "Dec 21, 2026"
     },
@@ -271,27 +292,6 @@
       "url": "https://openai.com/index/gpt-ada-physics",
       "date": "2026-12-20",
       "dateLabel": "Dec 20, 2026"
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "date": "2026-12-20",
-      "dateLabel": "Dec 20, 2026"
-    },
-    {
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "date": "2026-12-17",
-      "dateLabel": "Dec 17, 2026"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "date": "2026-12-16",
-      "dateLabel": "Dec 16, 2026"
     }
   ],
   "sourceStatuses": [
@@ -300,15 +300,15 @@
       "name": "OpenRouter model catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "status": "live",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
-      "detail": "482 models from 67 providers"
+      "detail": "489 models from 68 providers"
     },
     {
       "id": "swebench",
       "name": "SWE-bench",
       "url": "https://www.swebench.com/",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "Parsed Verified leaderboard (180 entries); top: Sonar Foundation Agent + Claude 4.5 Opus"
@@ -317,7 +317,7 @@
       "id": "livebench",
       "name": "LiveBench",
       "url": "https://livebench.ai/",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -327,7 +327,7 @@
       "id": "arena",
       "name": "Arena",
       "url": "https://arena.ai/",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -337,7 +337,7 @@
       "id": "artificialanalysis",
       "name": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -347,7 +347,7 @@
       "id": "aider",
       "name": "Aider Polyglot",
       "url": "https://aider.chat/docs/leaderboards/",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "Parsed public polyglot leaderboard data (69 entries, newest dated 2025-10-03); top: gpt-5 (high) (88.0%)",
@@ -357,7 +357,7 @@
       "id": "bigcodebench",
       "name": "BigCodeBench",
       "url": "https://bigcode-bench.github.io/",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -367,7 +367,7 @@
       "id": "scaleseal",
       "name": "Scale SEAL",
       "url": "https://scale.com/leaderboard",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -377,7 +377,7 @@
       "id": "helm",
       "name": "Stanford HELM",
       "url": "https://crfm.stanford.edu/helm/",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -387,7 +387,7 @@
       "id": "openllm",
       "name": "HF Open LLM Leaderboard",
       "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -397,7 +397,7 @@
       "id": "vbench",
       "name": "VBench",
       "url": "https://huggingface.co/spaces/Vchitect/VBench_Leaderboard",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -407,7 +407,7 @@
       "id": "valsai",
       "name": "Vals AI",
       "url": "https://www.vals.ai/",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -417,7 +417,7 @@
       "id": "spider2",
       "name": "Spider 2.0",
       "url": "https://spider2-sql.github.io/",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -427,46 +427,46 @@
       "id": "rss:OpenAI News",
       "name": "OpenAI News RSS",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "live",
-      "detail": "1484 items; newest: Introducing OpenAI Voyager"
+      "detail": "1487 items; newest: Introducing OpenAI Voyager"
     },
     {
       "id": "rss:Google DeepMind",
       "name": "Google DeepMind RSS",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checkedAt": "2026-12-21T14:30:01Z",
-      "httpStatus": 200,
-      "status": "live",
-      "detail": "100 items; newest: Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live"
+      "checkedAt": "2026-12-22T13:40:03Z",
+      "status": "cached",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0",
+      "detail": "Fetch failed (ParseError: not well-formed (invalid token): line 1, column 0)"
     },
     {
       "id": "rss:Hugging Face Blog",
       "name": "Hugging Face Blog RSS",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "live",
-      "detail": "100 items; newest: Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters"
+      "detail": "100 items; newest: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
     },
     {
       "id": "rss:TechCrunch AI",
       "name": "TechCrunch AI RSS",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "live",
-      "detail": "20 items; newest: In India, astrology apps have overtaken dating apps, with a boost from AI"
+      "detail": "20 items; newest: Indian nonprofit asks competition regulator to block Muse on WhatsApp unless riv"
     },
     {
       "id": "rss:The Verge AI",
       "name": "The Verge AI RSS",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "checkedAt": "2026-12-21T14:30:01Z",
+      "checkedAt": "2026-12-22T13:40:03Z",
       "httpStatus": 200,
       "status": "live",
-      "detail": "10 items; newest: Instinct is the first AI agent given access to Amazon listings"
+      "detail": "10 items; newest: Google admits AI search is making ‘far fewer people’ visit websites"
     }
   ],
   "notes": "Rankings are curated by aijesko from public benchmarks and reviews. The daily job refreshes live signals (OpenRouter catalog, reachable sources, news headlines), timestamps, and streak counters."
