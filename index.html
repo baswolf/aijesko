@@ -52,7 +52,13 @@
     #aijesko-portal .source-cat li { line-height: 1.4; }
     #aijesko-portal .source-cat li .muted { font-size: 13px; }
     #aijesko-portal .sources .sources-foot { margin: 16px 0 0; font-size: 13px; }
-    #aijesko-portal .card-updated { margin-top: auto; padding-top: 6px; text-align: right; font-size: 12px; color: #8a8275; }
+    #aijesko-portal .runners { margin-top: 4px; padding-top: 8px; border-top: 1px solid #ece5d7; }
+    #aijesko-portal .runners-title { margin: 0 0 4px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: #9a948a; }
+    #aijesko-portal .runners ol { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; }
+    #aijesko-portal .runners li { display: flex; align-items: baseline; gap: 8px; font-size: 15px; line-height: 1.35; color: #7d786e; }
+    #aijesko-portal .runners li .rk { flex: 0 0 1.6em; font-weight: 700; color: #9a948a; font-size: 13px; }
+    #aijesko-portal .runners li .rn { color: #6f6a61; font-weight: 600; }
+    #aijesko-portal .runners li .rv { color: #948f85; font-size: 13px; }
     #aijesko-portal .search-status { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: -4px 0 14px; padding: 8px 14px; border-radius: 999px; background: #e5f2f0; color: #0f5f59; font-size: 14px; }
     #aijesko-portal .search-status button { padding: 4px 10px; font-size: 13px; }
     #aijesko-portal .empty { margin: 8px 0; padding: 14px 16px; border: 1px dashed #ddd4c4; border-radius: 16px; color: #5e675f; background: rgba(255, 253, 248, 0.5); }
@@ -281,6 +287,16 @@
       return textHas([platformText(platform)]);
     }
 
+    function runnersHtml(category, leader) {
+      const ranked = category.platforms;
+      const items = ranked.map((p, i) => ({ p, rank: i + 1 })).filter((item) => item.rank > 1 && item.rank <= 5 && item.p.id !== leader.id);
+      if (!items.length) return "";
+      return '<div class="runners"><p class="runners-title">Also in the top 5</p><ol>'
+        + items.map((item) => '<li><span class="rk">#' + item.rank + '</span><span class="rn">' + esc(item.p.name) + '</span>'
+          + (item.p.vendor && item.p.vendor !== item.p.name ? '<span class="rv">' + esc(item.p.vendor) + '</span>' : '') + '</li>').join("")
+        + '</ol></div>';
+    }
+
     function render() {
       const categories = rankedCategories();
       const streaks = syncStreaks(categories);
@@ -308,14 +324,11 @@
           + '<p class="muted">' + leader.vendor + '</p>'
           + '<p>' + leader.reason + '</p>'
           + (filtered
-            ? '<div class="streak"><strong>#1 remains ' + official.name + '</strong><span>' + streak.streak + '-day streak</span><span class="muted">' + streak.streak + (streak.streak === 1 ? ' day' : ' days') + ' in a row at #1</span></div>'
-            : '<div class="streak"><strong>' + streak.streak + '-day streak</strong><span>' + streak.streak + (streak.streak === 1 ? ' day' : ' days') + ' in a row at #1</span><span class="muted">Since ' + streak.startedOn + '</span>'
-              + (streak.previous ? '<span class="muted">Replaced ' + streak.previous + '</span>' : '')
-              + '</div>')
+            ? '<div class="streak"><strong>#1 remains ' + official.name + '</strong><span>' + streak.streak + '-day streak</span></div>'
+            : '<div class="streak"><strong>' + streak.streak + '-day streak</strong></div>')
+          + runnersHtml(category, leader)
           + '<div class="actions"><a href="' + leader.url + '" target="_blank" rel="noreferrer">Open ' + leader.name + '</a>'
           + '<button data-open="' + category.id + '">Runner-ups</button></div>';
-        const dc = dailyCategory(category.id);
-        card.innerHTML += '<p class="card-updated">Updated ' + esc(dc ? dc.lastUpdatedLabel : "with the saved snapshot") + '</p>';
         grid.appendChild(card);
       }
       const oldEmpty = document.getElementById("aj-grid-empty");

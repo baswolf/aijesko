@@ -14,7 +14,39 @@
       "previousLeader": null,
       "leaderChangedToday": false,
       "lastUpdated": "2026-12-22",
-      "lastUpdatedLabel": "Dec 22, 2026"
+      "lastUpdatedLabel": "Dec 22, 2026",
+      "topFive": [
+        {
+          "rank": 1,
+          "id": "cursor",
+          "name": "Cursor",
+          "vendor": "Anysphere"
+        },
+        {
+          "rank": 2,
+          "id": "github-copilot",
+          "name": "GitHub Copilot",
+          "vendor": "GitHub"
+        },
+        {
+          "rank": 3,
+          "id": "claude-code",
+          "name": "Claude Code",
+          "vendor": "Anthropic"
+        },
+        {
+          "rank": 4,
+          "id": "openai-codex",
+          "name": "OpenAI Codex",
+          "vendor": "OpenAI"
+        },
+        {
+          "rank": 5,
+          "id": "windsurf",
+          "name": "Windsurf",
+          "vendor": "Windsurf"
+        }
+      ]
     },
     {
       "id": "research",
@@ -27,7 +59,39 @@
       "previousLeader": null,
       "leaderChangedToday": false,
       "lastUpdated": "2026-12-22",
-      "lastUpdatedLabel": "Dec 22, 2026"
+      "lastUpdatedLabel": "Dec 22, 2026",
+      "topFive": [
+        {
+          "rank": 1,
+          "id": "perplexity",
+          "name": "Perplexity",
+          "vendor": "Perplexity"
+        },
+        {
+          "rank": 2,
+          "id": "notebooklm",
+          "name": "NotebookLM",
+          "vendor": "Google"
+        },
+        {
+          "rank": 3,
+          "id": "elicit",
+          "name": "Elicit",
+          "vendor": "Elicit"
+        },
+        {
+          "rank": 4,
+          "id": "consensus",
+          "name": "Consensus",
+          "vendor": "Consensus"
+        },
+        {
+          "rank": 5,
+          "id": "gemini-research",
+          "name": "Gemini",
+          "vendor": "Google"
+        }
+      ]
     },
     {
       "id": "writing",
@@ -40,7 +104,39 @@
       "previousLeader": "Claude",
       "leaderChangedToday": false,
       "lastUpdated": "2026-12-22",
-      "lastUpdatedLabel": "Dec 22, 2026"
+      "lastUpdatedLabel": "Dec 22, 2026",
+      "topFive": [
+        {
+          "rank": 1,
+          "id": "chatgpt",
+          "name": "ChatGPT",
+          "vendor": "OpenAI"
+        },
+        {
+          "rank": 2,
+          "id": "claude",
+          "name": "Claude",
+          "vendor": "Anthropic"
+        },
+        {
+          "rank": 3,
+          "id": "gemini-writing",
+          "name": "Gemini",
+          "vendor": "Google"
+        },
+        {
+          "rank": 4,
+          "id": "writer",
+          "name": "Writer",
+          "vendor": "Writer"
+        },
+        {
+          "rank": 5,
+          "id": "copilot-m365",
+          "name": "Microsoft 365 Copilot",
+          "vendor": "Microsoft"
+        }
+      ]
     },
     {
       "id": "photos",
@@ -53,7 +149,39 @@
       "previousLeader": null,
       "leaderChangedToday": false,
       "lastUpdated": "2026-12-22",
-      "lastUpdatedLabel": "Dec 22, 2026"
+      "lastUpdatedLabel": "Dec 22, 2026",
+      "topFive": [
+        {
+          "rank": 1,
+          "id": "midjourney",
+          "name": "Midjourney",
+          "vendor": "Midjourney"
+        },
+        {
+          "rank": 2,
+          "id": "firefly",
+          "name": "Adobe Firefly",
+          "vendor": "Adobe"
+        },
+        {
+          "rank": 3,
+          "id": "gpt-image",
+          "name": "ChatGPT image generation",
+          "vendor": "OpenAI"
+        },
+        {
+          "rank": 4,
+          "id": "ideogram",
+          "name": "Ideogram",
+          "vendor": "Ideogram"
+        },
+        {
+          "rank": 5,
+          "id": "flux",
+          "name": "FLUX",
+          "vendor": "Black Forest Labs"
+        }
+      ]
     },
     {
       "id": "video",
@@ -66,7 +194,39 @@
       "previousLeader": null,
       "leaderChangedToday": false,
       "lastUpdated": "2026-12-22",
-      "lastUpdatedLabel": "Dec 22, 2026"
+      "lastUpdatedLabel": "Dec 22, 2026",
+      "topFive": [
+        {
+          "rank": 1,
+          "id": "runway",
+          "name": "Runway",
+          "vendor": "Runway"
+        },
+        {
+          "rank": 2,
+          "id": "veo",
+          "name": "Google Veo",
+          "vendor": "Google"
+        },
+        {
+          "rank": 3,
+          "id": "descript",
+          "name": "Descript",
+          "vendor": "Descript"
+        },
+        {
+          "rank": 4,
+          "id": "synthesia",
+          "name": "Synthesia",
+          "vendor": "Synthesia"
+        },
+        {
+          "rank": 5,
+          "id": "heygen",
+          "name": "HeyGen",
+          "vendor": "HeyGen"
+        }
+      ]
     },
     {
       "id": "data",
@@ -79,7 +239,39 @@
       "previousLeader": null,
       "leaderChangedToday": false,
       "lastUpdated": "2026-12-22",
-      "lastUpdatedLabel": "Dec 22, 2026"
+      "lastUpdatedLabel": "Dec 22, 2026",
+      "topFive": [
+        {
+          "rank": 1,
+          "id": "chatgpt-data",
+          "name": "ChatGPT",
+          "vendor": "OpenAI"
+        },
+        {
+          "rank": 2,
+          "id": "julius",
+          "name": "Julius",
+          "vendor": "Julius AI"
+        },
+        {
+          "rank": 3,
+          "id": "hex",
+          "name": "Hex",
+          "vendor": "Hex"
+        },
+        {
+          "rank": 4,
+          "id": "powerbi-copilot",
+          "name": "Power BI Copilot",
+          "vendor": "Microsoft"
+        },
+        {
+          "rank": 5,
+          "id": "tableau-ai",
+          "name": "Tableau AI",
+          "vendor": "Salesforce"
+        }
+      ]
     }
   ],
   "openrouter": {

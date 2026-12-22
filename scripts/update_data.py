@@ -5,6 +5,8 @@ Fetches public data, records honestly what succeeded, updates streaks,
 and writes data.json next to index.html. Rankings themselves stay curated
 (see index.html DATA.exportedOrder); this script refreshes live signals,
 news, source statuses, timestamps, and the daily streak counters.
+Each category entry also carries "topFive" (ranks #1-#5 from the curated
+order) so the runners-up listed under #1 on the site stay intact.
 """
 import json
 import os
@@ -376,9 +378,20 @@ def update_streaks(site, prev, today):
             changed = False
         streak = max(1, days_between(started, today) + 1)
         d = datetime.strptime(today, "%Y-%m-%d")
+        # Top 5 (the #1 leader plus runners-up #2-#5) shown on each category card.
+        # Taken from the curated order in index.html so daily refreshes keep it intact.
+        by_id = {p["id"]: p for p in cat["platforms"]}
+        ranked_ids = [pid for pid in order if pid in by_id] or [
+            p["id"] for p in sorted(cat["platforms"], key=lambda p: p["rank"])]
+        for p in sorted(cat["platforms"], key=lambda p: p["rank"]):
+            if p["id"] not in ranked_ids:
+                ranked_ids.append(p["id"])
+        top_five = [{"rank": i + 1, "id": pid, "name": by_id[pid]["name"], "vendor": by_id[pid].get("vendor")}
+                    for i, pid in enumerate(ranked_ids[:5])]
         out.append({
             "id": cid, "name": cname,
             "leaderId": leader_id, "leaderName": leader["name"], "leaderVendor": leader.get("vendor"),
+            "topFive": top_five,
             "streakCount": streak, "startedOn": started, "previousLeader": previous,
             "leaderChangedToday": changed,
             "lastUpdated": today, "lastUpdatedLabel": fmt_day(d),
