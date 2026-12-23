@@ -1,7 +1,7 @@
 {
-  "lastUpdatedIso": "2026-12-22T13:40:03Z",
-  "lastUpdatedMt": "Dec 22, 2026 · 6:40 AM MT",
-  "streakDate": "2026-12-22",
+  "lastUpdatedIso": "2026-12-23T13:34:19Z",
+  "lastUpdatedMt": "Dec 23, 2026 · 6:34 AM MT",
+  "streakDate": "2026-12-23",
   "categories": [
     {
       "id": "coding",
@@ -9,12 +9,6 @@
       "leaderId": "cursor",
       "leaderName": "Cursor",
       "leaderVendor": "Anysphere",
-      "streakCount": 16,
-      "startedOn": "2026-12-07",
-      "previousLeader": null,
-      "leaderChangedToday": false,
-      "lastUpdated": "2026-12-22",
-      "lastUpdatedLabel": "Dec 22, 2026",
       "topFive": [
         {
           "rank": 1,
@@ -46,7 +40,13 @@
           "name": "Windsurf",
           "vendor": "Windsurf"
         }
-      ]
+      ],
+      "streakCount": 17,
+      "startedOn": "2026-12-07",
+      "previousLeader": null,
+      "leaderChangedToday": false,
+      "lastUpdated": "2026-12-23",
+      "lastUpdatedLabel": "Dec 23, 2026"
     },
     {
       "id": "research",
@@ -54,12 +54,6 @@
       "leaderId": "perplexity",
       "leaderName": "Perplexity",
       "leaderVendor": "Perplexity",
-      "streakCount": 19,
-      "startedOn": "2026-12-04",
-      "previousLeader": null,
-      "leaderChangedToday": false,
-      "lastUpdated": "2026-12-22",
-      "lastUpdatedLabel": "Dec 22, 2026",
       "topFive": [
         {
           "rank": 1,
@@ -91,7 +85,13 @@
           "name": "Gemini",
           "vendor": "Google"
         }
-      ]
+      ],
+      "streakCount": 20,
+      "startedOn": "2026-12-04",
+      "previousLeader": null,
+      "leaderChangedToday": false,
+      "lastUpdated": "2026-12-23",
+      "lastUpdatedLabel": "Dec 23, 2026"
     },
     {
       "id": "writing",
@@ -99,12 +99,6 @@
       "leaderId": "chatgpt",
       "leaderName": "ChatGPT",
       "leaderVendor": "OpenAI",
-      "streakCount": 3,
-      "startedOn": "2026-12-20",
-      "previousLeader": "Claude",
-      "leaderChangedToday": false,
-      "lastUpdated": "2026-12-22",
-      "lastUpdatedLabel": "Dec 22, 2026",
       "topFive": [
         {
           "rank": 1,
@@ -136,7 +130,13 @@
           "name": "Microsoft 365 Copilot",
           "vendor": "Microsoft"
         }
-      ]
+      ],
+      "streakCount": 4,
+      "startedOn": "2026-12-20",
+      "previousLeader": "Claude",
+      "leaderChangedToday": false,
+      "lastUpdated": "2026-12-23",
+      "lastUpdatedLabel": "Dec 23, 2026"
     },
     {
       "id": "photos",
@@ -144,12 +144,6 @@
       "leaderId": "midjourney",
       "leaderName": "Midjourney",
       "leaderVendor": "Midjourney",
-      "streakCount": 14,
-      "startedOn": "2026-12-09",
-      "previousLeader": null,
-      "leaderChangedToday": false,
-      "lastUpdated": "2026-12-22",
-      "lastUpdatedLabel": "Dec 22, 2026",
       "topFive": [
         {
           "rank": 1,
@@ -181,7 +175,13 @@
           "name": "FLUX",
           "vendor": "Black Forest Labs"
         }
-      ]
+      ],
+      "streakCount": 15,
+      "startedOn": "2026-12-09",
+      "previousLeader": null,
+      "leaderChangedToday": false,
+      "lastUpdated": "2026-12-23",
+      "lastUpdatedLabel": "Dec 23, 2026"
     },
     {
       "id": "video",
@@ -189,12 +189,6 @@
       "leaderId": "runway",
       "leaderName": "Runway",
       "leaderVendor": "Runway",
-      "streakCount": 12,
-      "startedOn": "2026-12-11",
-      "previousLeader": null,
-      "leaderChangedToday": false,
-      "lastUpdated": "2026-12-22",
-      "lastUpdatedLabel": "Dec 22, 2026",
       "topFive": [
         {
           "rank": 1,
@@ -226,7 +220,13 @@
           "name": "HeyGen",
           "vendor": "HeyGen"
         }
-      ]
+      ],
+      "streakCount": 13,
+      "startedOn": "2026-12-11",
+      "previousLeader": null,
+      "leaderChangedToday": false,
+      "lastUpdated": "2026-12-23",
+      "lastUpdatedLabel": "Dec 23, 2026"
     },
     {
       "id": "data",
@@ -234,12 +234,6 @@
       "leaderId": "chatgpt-data",
       "leaderName": "ChatGPT",
       "leaderVendor": "OpenAI",
-      "streakCount": 17,
-      "startedOn": "2026-12-06",
-      "previousLeader": null,
-      "leaderChangedToday": false,
-      "lastUpdated": "2026-12-22",
-      "lastUpdatedLabel": "Dec 22, 2026",
       "topFive": [
         {
           "rank": 1,
@@ -271,12 +265,18 @@
           "name": "Tableau AI",
           "vendor": "Salesforce"
         }
-      ]
+      ],
+      "streakCount": 18,
+      "startedOn": "2026-12-06",
+      "previousLeader": null,
+      "leaderChangedToday": false,
+      "lastUpdated": "2026-12-23",
+      "lastUpdatedLabel": "Dec 23, 2026"
     }
   ],
   "openrouter": {
-    "modelCount": 489,
-    "providerCount": 68,
+    "modelCount": 488,
+    "providerCount": 67,
     "newestModels": [
       {
         "id": "openai/gpt-6.2-cyber",
@@ -289,8 +289,18 @@
         "created": "2026-12-21"
       },
       {
+        "id": "anthropic/claude-opus-5.6:batch",
+        "name": "Anthropic: Claude Opus 5.6 (batch)",
+        "created": "2026-12-21"
+      },
+      {
         "id": "anthropic/claude-sonnet-5.6",
         "name": "Anthropic: Claude Sonnet 5.6",
+        "created": "2026-12-21"
+      },
+      {
+        "id": "anthropic/claude-sonnet-5.6:batch",
+        "name": "Anthropic: Claude Sonnet 5.6 (batch)",
         "created": "2026-12-21"
       },
       {
@@ -317,16 +327,6 @@
         "id": "~google/gemini-helium-latest",
         "name": "Google: Gemini Helium Latest",
         "created": "2026-12-18"
-      },
-      {
-        "id": "google/gemini-helium",
-        "name": "Google: Gemini Helium",
-        "created": "2026-12-18"
-      },
-      {
-        "id": "google/gemini-helium:batch",
-        "name": "Google: Gemini Helium (batch)",
-        "created": "2026-12-18"
       }
     ],
     "topProviders": [
@@ -336,7 +336,7 @@
       },
       {
         "provider": "google",
-        "models": 55
+        "models": 56
       },
       {
         "provider": "qwen",
@@ -344,7 +344,7 @@
       },
       {
         "provider": "anthropic",
-        "models": 36
+        "models": 38
       },
       {
         "provider": "mistralai",
@@ -363,11 +363,11 @@
         "models": 10
       },
       {
-        "provider": "nvidia",
-        "models": 10
+        "provider": "moonshotai",
+        "models": 9
       },
       {
-        "provider": "moonshotai",
+        "provider": "nvidia",
         "models": 9
       }
     ]
@@ -444,16 +444,30 @@
   },
   "news": [
     {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "source": "The Verge AI",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "date": "2026-12-23",
+      "dateLabel": "Dec 23, 2026"
+    },
+    {
+      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
       "date": "2026-12-22",
       "dateLabel": "Dec 22, 2026"
     },
     {
-      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-      "source": "The Verge AI",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22, 2026"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "OpenAI News",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "date": "2026-12-22",
       "dateLabel": "Dec 22, 2026"
     },
@@ -470,20 +484,6 @@
       "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "date": "2026-12-21",
       "dateLabel": "Dec 21, 2026"
-    },
-    {
-      "title": "Introducing OpenAI Voyager",
-      "source": "OpenAI News",
-      "url": "https://openai.com/index/voyager",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21, 2026"
-    },
-    {
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "source": "OpenAI News",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "date": "2026-12-20",
-      "dateLabel": "Dec 20, 2026"
     }
   ],
   "sourceStatuses": [
@@ -492,15 +492,15 @@
       "name": "OpenRouter model catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "status": "live",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
-      "detail": "489 models from 68 providers"
+      "detail": "488 models from 67 providers"
     },
     {
       "id": "swebench",
       "name": "SWE-bench",
       "url": "https://www.swebench.com/",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "Parsed Verified leaderboard (180 entries); top: Sonar Foundation Agent + Claude 4.5 Opus"
@@ -509,7 +509,7 @@
       "id": "livebench",
       "name": "LiveBench",
       "url": "https://livebench.ai/",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -519,7 +519,7 @@
       "id": "arena",
       "name": "Arena",
       "url": "https://arena.ai/",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -529,7 +529,7 @@
       "id": "artificialanalysis",
       "name": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -539,7 +539,7 @@
       "id": "aider",
       "name": "Aider Polyglot",
       "url": "https://aider.chat/docs/leaderboards/",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "Parsed public polyglot leaderboard data (69 entries, newest dated 2025-10-03); top: gpt-5 (high) (88.0%)",
@@ -549,7 +549,7 @@
       "id": "bigcodebench",
       "name": "BigCodeBench",
       "url": "https://bigcode-bench.github.io/",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -559,7 +559,7 @@
       "id": "scaleseal",
       "name": "Scale SEAL",
       "url": "https://scale.com/leaderboard",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -569,7 +569,7 @@
       "id": "helm",
       "name": "Stanford HELM",
       "url": "https://crfm.stanford.edu/helm/",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -579,7 +579,7 @@
       "id": "openllm",
       "name": "HF Open LLM Leaderboard",
       "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -589,7 +589,7 @@
       "id": "vbench",
       "name": "VBench",
       "url": "https://huggingface.co/spaces/Vchitect/VBench_Leaderboard",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -599,7 +599,7 @@
       "id": "valsai",
       "name": "Vals AI",
       "url": "https://www.vals.ai/",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -609,7 +609,7 @@
       "id": "spider2",
       "name": "Spider 2.0",
       "url": "https://spider2-sql.github.io/",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -619,16 +619,16 @@
       "id": "rss:OpenAI News",
       "name": "OpenAI News RSS",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "live",
-      "detail": "1487 items; newest: Introducing OpenAI Voyager"
+      "detail": "1490 items; newest: The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra"
     },
     {
       "id": "rss:Google DeepMind",
       "name": "Google DeepMind RSS",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "status": "cached",
       "error": "ParseError: not well-formed (invalid token): line 1, column 0",
       "detail": "Fetch failed (ParseError: not well-formed (invalid token): line 1, column 0)"
@@ -637,7 +637,7 @@
       "id": "rss:Hugging Face Blog",
       "name": "Hugging Face Blog RSS",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "100 items; newest: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
@@ -646,19 +646,19 @@
       "id": "rss:TechCrunch AI",
       "name": "TechCrunch AI RSS",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "live",
-      "detail": "20 items; newest: Indian nonprofit asks competition regulator to block Muse on WhatsApp unless riv"
+      "detail": "20 items; newest: Friend’s AI pendant now does errands — for a whopping $999 a month"
     },
     {
       "id": "rss:The Verge AI",
       "name": "The Verge AI RSS",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "checkedAt": "2026-12-22T13:40:03Z",
+      "checkedAt": "2026-12-23T13:34:19Z",
       "httpStatus": 200,
       "status": "live",
-      "detail": "10 items; newest: Google admits AI search is making ‘far fewer people’ visit websites"
+      "detail": "10 items; newest: Meta is glasslighting me on smart glasses privacy"
     }
   ],
   "notes": "Rankings are curated by aijesko from public benchmarks and reviews. The daily job refreshes live signals (OpenRouter catalog, reachable sources, news headlines), timestamps, and streak counters."
