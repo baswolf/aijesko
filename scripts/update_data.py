@@ -422,6 +422,11 @@ def main():
         "sourceStatuses": [or_status] + bench_status + rss_status,
         "notes": "Rankings are curated by aijesko from public benchmarks and reviews. The daily job refreshes live signals (OpenRouter catalog, reachable sources, news headlines), timestamps, and streak counters.",
     }
+    # Keep hand-maintained sections (Latest Releases strip and the prompt database)
+    # so the daily refresh never wipes them.
+    for key in ("latest_releases", "prompts"):
+        if key in prev:
+            data[key] = prev[key]
     with open(DATA_PATH, "w", encoding="utf-8") as fh:
         json.dump(data, fh, indent=2, ensure_ascii=False)
         fh.write("\n")

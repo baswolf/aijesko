@@ -661,5 +661,498 @@
       "detail": "10 items; newest: Meta is glasslighting me on smart glasses privacy"
     }
   ],
-  "notes": "Rankings are curated by aijesko from public benchmarks and reviews. The daily job refreshes live signals (OpenRouter catalog, reachable sources, news headlines), timestamps, and streak counters."
+  "notes": "Rankings are curated by aijesko from public benchmarks and reviews. The daily job refreshes live signals (OpenRouter catalog, reachable sources, news headlines), timestamps, and streak counters.",
+  "latest_releases": [
+    {
+      "name": "Claude Opus 5.6 & Sonnet 5.6",
+      "maker": "Anthropic",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21, 2026",
+      "category": "Coding · Writing",
+      "summary": "Smarter models for coding and professional work.",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "name": "Devin for iPhone & iPad",
+      "maker": "Cognition",
+      "date": "2026-12-22",
+      "dateLabel": "Dec 22, 2026",
+      "category": "Coding",
+      "summary": "Cognition's AI coding agent is now on iPhone and iPad.",
+      "url": "https://tech.yahoo.com/ai/copilot/articles/cognition-brings-ai-coding-agent-164150853.html"
+    },
+    {
+      "name": "Gemini Helium",
+      "maker": "Google",
+      "date": "2026-12-18",
+      "dateLabel": "Dec 18, 2026",
+      "category": "Research · Everyday",
+      "summary": "Fast, lower-cost Gemini model in the Gemini app and AI Mode.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "name": "GPT-6.3 Astra",
+      "maker": "OpenAI",
+      "date": "2026-12-11",
+      "dateLabel": "Dec 11, 2026",
+      "category": "Coding · Analysis",
+      "summary": "OpenAI flagship that understands audio and video directly.",
+      "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+    }
+  ],
+  "prompts": [
+    {
+      "category": "coding",
+      "title": "Explain unfamiliar code",
+      "description": "Understand a file or function you didn't write.",
+      "tags": [
+        "explain",
+        "onboarding"
+      ],
+      "body": "Explain the code below as if I am a developer who is new to this codebase.\n\nLanguage: [language]\n\nGive me:\n1. A plain-English summary of what it does\n2. A step-by-step walkthrough of the important parts\n3. Inputs, outputs, and side effects\n4. Anything confusing, risky, or outdated\n\nCode:\n[paste code]"
+    },
+    {
+      "category": "coding",
+      "title": "Find and fix a bug",
+      "description": "Track down the cause of an error and suggest a fix.",
+      "tags": [
+        "debugging",
+        "errors"
+      ],
+      "body": "I'm getting a bug in my [language] code.\n\nWhat I expected: [expected behavior]\nWhat actually happens: [actual behavior]\nError message (if any):\n[paste error]\n\nCode:\n[paste code]\n\nFind the most likely cause, explain why it happens, and give me a corrected version with the changed lines clearly marked."
+    },
+    {
+      "category": "coding",
+      "title": "Write unit tests",
+      "description": "Generate tests that cover normal cases and edge cases.",
+      "tags": [
+        "testing",
+        "quality"
+      ],
+      "body": "Write unit tests for the code below using [testing framework].\n\nCover:\n- Normal, expected inputs\n- Edge cases (empty, null, very large, negative)\n- Error handling\n\nName each test clearly so it reads like a sentence, and list any cases you could not test without mocking.\n\nCode:\n[paste code]"
+    },
+    {
+      "category": "coding",
+      "title": "Refactor for readability",
+      "description": "Clean up working code without changing what it does.",
+      "tags": [
+        "refactor",
+        "clean code"
+      ],
+      "body": "Refactor the code below to make it easier to read and maintain without changing its behavior.\n\nPriorities: clear names, smaller functions, less duplication, and simple logic.\n\nReturn the refactored code, then a short bullet list of what you changed and why.\n\nCode:\n[paste code]"
+    },
+    {
+      "category": "coding",
+      "title": "Review a pull request",
+      "description": "Get a careful second opinion before merging.",
+      "tags": [
+        "code review",
+        "pull request"
+      ],
+      "body": "Review this pull request as a senior engineer.\n\nWhat the change is supposed to do: [goal]\n\nDiff:\n[paste diff]\n\nCheck for bugs, security issues, performance problems, missing tests, and unclear naming. Sort your comments into Must fix, Should fix, and Nice to have, and end with an overall recommendation: approve, approve with changes, or request changes."
+    },
+    {
+      "category": "coding",
+      "title": "Convert code to another language",
+      "description": "Port a snippet while keeping the same behavior.",
+      "tags": [
+        "conversion",
+        "migration"
+      ],
+      "body": "Convert the code below from [source language] to [target language].\n\nKeep the same behavior and use idiomatic style and standard libraries in the target language. Point out anything that doesn't translate directly and how you handled it.\n\nCode:\n[paste code]"
+    },
+    {
+      "category": "coding",
+      "title": "Write a regular expression",
+      "description": "Build and explain a regex for a pattern.",
+      "tags": [
+        "regex",
+        "text"
+      ],
+      "body": "Write a regular expression that matches [describe the pattern, e.g. US phone numbers].\n\nIt should match:\n[examples that should match]\n\nIt should NOT match:\n[examples that should not match]\n\nFlavor: [JavaScript / Python / PCRE]\n\nGive me the regex, explain each part in plain English, and include a short code example that uses it."
+    },
+    {
+      "category": "coding",
+      "title": "Plan a new feature",
+      "description": "Break a feature idea into clear, buildable steps.",
+      "tags": [
+        "planning",
+        "architecture"
+      ],
+      "body": "Help me plan a new feature before I write any code.\n\nApp: [what the app does and tech stack]\nFeature: [describe the feature]\nConstraints: [time, team, platform]\n\nGive me: a short technical design, the files or components to add or change, data that needs to be stored, edge cases to handle, a step-by-step implementation order, and a test plan."
+    },
+    {
+      "category": "research",
+      "title": "Summarize a research paper",
+      "description": "Get the question, method, findings, and limits quickly.",
+      "tags": [
+        "papers",
+        "summary"
+      ],
+      "body": "Summarize the research paper below for a [student / professional / general] reader.\n\nInclude:\n1. The research question\n2. How the study was done\n3. The main findings\n4. Limitations the authors mention\n5. Why it matters\n\nKeep it under 300 words and don't add claims that aren't in the paper.\n\nPaper:\n[paste or attach paper]"
+    },
+    {
+      "category": "research",
+      "title": "Compare sources on a topic",
+      "description": "See where sources agree, disagree, and why.",
+      "tags": [
+        "sources",
+        "comparison"
+      ],
+      "body": "Compare these sources on [topic]:\n\nSource 1: [paste or link]\nSource 2: [paste or link]\nSource 3: [paste or link]\n\nMake a table showing each source's main claim, evidence, and possible bias. Then explain where they agree, where they disagree, and which claims are best supported."
+    },
+    {
+      "category": "research",
+      "title": "Build a literature review outline",
+      "description": "Organize what is known about a question.",
+      "tags": [
+        "literature review",
+        "outline"
+      ],
+      "body": "Help me outline a literature review on [research question].\n\nField: [field]\nScope: [years, regions, or types of studies]\n\nSuggest 4-6 themes to organize the review, the key debates within each theme, and what kinds of sources to look for. List gaps where more research seems needed. Mark anything I should verify against original sources."
+    },
+    {
+      "category": "research",
+      "title": "Fact-check a claim",
+      "description": "Check a statement and see what the evidence says.",
+      "tags": [
+        "fact-check",
+        "verification"
+      ],
+      "body": "Fact-check this claim: \"[claim]\"\n\nTell me whether it is supported, partly supported, or unsupported by reliable evidence. Explain the reasoning, name the kinds of sources that would confirm it (official data, peer-reviewed studies, primary documents), and list any important context that changes how the claim should be understood. Include links or citations if you can."
+    },
+    {
+      "category": "research",
+      "title": "Create interview questions",
+      "description": "Prepare thoughtful questions for an expert or user interview.",
+      "tags": [
+        "interviews",
+        "qualitative"
+      ],
+      "body": "Create an interview guide for talking with [type of person, e.g. small business owners] about [topic].\n\nGoal of the research: [goal]\nLength of interview: [minutes]\n\nWrite 10-12 open-ended questions in a natural order, add 2-3 follow-up probes for the most important questions, and avoid leading questions."
+    },
+    {
+      "category": "research",
+      "title": "Explain a complex topic simply",
+      "description": "Learn something new with clear explanations and examples.",
+      "tags": [
+        "learning",
+        "explain"
+      ],
+      "body": "Explain [topic] to me as if I am [a beginner / a high school student / new to this field].\n\nStart with a one-paragraph overview, then break it into the 3-5 most important ideas with a simple example or analogy for each. End with 3 questions I can use to check my understanding and 3 good next things to learn."
+    },
+    {
+      "category": "research",
+      "title": "Turn notes into a briefing",
+      "description": "Condense scattered research into a one-page brief.",
+      "tags": [
+        "briefing",
+        "notes"
+      ],
+      "body": "Turn my research notes below into a one-page briefing for [audience, e.g. my manager].\n\nInclude: the question, key findings (bullets), what is uncertain, and recommended next steps. Keep it skimmable and under 400 words.\n\nNotes:\n[paste notes]"
+    },
+    {
+      "category": "writing",
+      "title": "Rewrite for clarity",
+      "description": "Make a draft easier to read without losing your meaning.",
+      "tags": [
+        "editing",
+        "clarity"
+      ],
+      "body": "Rewrite the text below so it is clearer and easier to read for [audience].\n\nKeep my meaning and my voice. Shorten long sentences, remove filler, and fix awkward phrasing. Then list the 3 biggest changes you made.\n\nText:\n[paste text]"
+    },
+    {
+      "category": "writing",
+      "title": "Match a tone of voice",
+      "description": "Adjust writing to sound formal, friendly, confident, or warm.",
+      "tags": [
+        "tone",
+        "style"
+      ],
+      "body": "Rewrite the text below in a [formal / friendly / confident / warm / professional] tone for [audience].\n\nKeep all the facts the same and keep it about the same length. If any sentence could be read the wrong way, point it out.\n\nText:\n[paste text]"
+    },
+    {
+      "category": "writing",
+      "title": "Draft a professional email",
+      "description": "Write a clear email that gets to the point.",
+      "tags": [
+        "email",
+        "professional"
+      ],
+      "body": "Write a professional email.\n\nWho it's to: [recipient and relationship]\nPurpose: [what I need]\nKey details: [dates, facts, links]\nTone: [friendly / formal]\nDesired action: [what I want them to do]\n\nGive me a subject line and an email under 150 words."
+    },
+    {
+      "category": "writing",
+      "title": "Proofread without rewriting",
+      "description": "Catch mistakes while keeping your own wording.",
+      "tags": [
+        "proofreading",
+        "grammar"
+      ],
+      "body": "Proofread the text below. Fix only spelling, grammar, punctuation, and typos. Do not rewrite sentences or change my style.\n\nReturn the corrected text, then a short list of each correction and why.\n\nText:\n[paste text]"
+    },
+    {
+      "category": "writing",
+      "title": "Outline a blog post or essay",
+      "description": "Plan the structure before you start writing.",
+      "tags": [
+        "outline",
+        "blog",
+        "essay"
+      ],
+      "body": "Create an outline for a [blog post / essay / article] about [topic] for [audience].\n\nGoal: [inform / persuade / entertain]\nLength: [word count]\nKey points I want to include: [points]\n\nGive me a working title, 3 alternative titles, and section headings with 2-3 bullet points under each. Suggest a strong opening and a closing takeaway."
+    },
+    {
+      "category": "writing",
+      "title": "Write social media captions",
+      "description": "Get several caption options for one post.",
+      "tags": [
+        "social media",
+        "captions"
+      ],
+      "body": "Write 5 caption options for a [platform] post.\n\nWhat the post shows: [describe image or video]\nAudience: [audience]\nGoal: [inform / invite / celebrate / promote]\nTone: [tone]\n\nKeep each caption under [number] characters, vary the style, and suggest 3-5 relevant hashtags."
+    },
+    {
+      "category": "writing",
+      "title": "Give feedback on my draft",
+      "description": "Get specific, constructive suggestions.",
+      "tags": [
+        "feedback",
+        "revision"
+      ],
+      "body": "Give me feedback on the draft below as a helpful writing coach.\n\nAudience: [audience]\nPurpose: [purpose]\n\nTell me what works well, then the 3 most important improvements for clarity, structure, and flow. Quote specific lines and suggest revisions. Don't rewrite the whole piece.\n\nDraft:\n[paste draft]"
+    },
+    {
+      "category": "writing",
+      "title": "Shorten text to a word limit",
+      "description": "Cut length while keeping the key message.",
+      "tags": [
+        "editing",
+        "concise"
+      ],
+      "body": "Shorten the text below to about [number] words.\n\nKeep the main message, key facts, and tone. Remove repetition and less important details. After the shortened version, list anything important you had to leave out.\n\nText:\n[paste text]"
+    },
+    {
+      "category": "photos",
+      "title": "Create a photorealistic image prompt",
+      "description": "Describe a scene in detail for image generators.",
+      "tags": [
+        "image generation",
+        "realistic"
+      ],
+      "body": "Create a detailed prompt for a photorealistic image.\n\nSubject: [subject]\nSetting: [location and time of day]\nMood: [mood]\nCamera: [e.g. 35mm, portrait lens, wide angle]\nLighting: [e.g. soft window light, golden hour]\n\nWrite one prompt under 80 words that covers subject, composition, lighting, colors, and camera details, then give 2 variations."
+    },
+    {
+      "category": "photos",
+      "title": "Design a logo concept",
+      "description": "Explore logo ideas and describe them clearly.",
+      "tags": [
+        "logo",
+        "branding"
+      ],
+      "body": "Help me design a logo for [business or project].\n\nWhat it does: [description]\nAudience: [audience]\nStyle: [minimal / playful / elegant / bold]\nColors: [preferred colors]\n\nSuggest 3 distinct logo concepts. For each, describe the symbol, typography, colors, and why it fits, and write an image-generation prompt I can use to visualize it."
+    },
+    {
+      "category": "photos",
+      "title": "Edit a photo with instructions",
+      "description": "Describe precise edits for an AI photo editor.",
+      "tags": [
+        "photo editing",
+        "retouching"
+      ],
+      "body": "I want to edit a photo using an AI photo editor. Write clear, step-by-step edit instructions.\n\nCurrent photo: [describe the photo]\nWhat I want changed: [e.g. remove background clutter, brighten faces, change sky]\nWhat must stay the same: [people, product, colors]\nFinal use: [social post / print / website]\n\nWrite the edit prompt, plus a shorter version and a note on how to check the result looks natural."
+    },
+    {
+      "category": "photos",
+      "title": "Plan a product photo",
+      "description": "Set up lighting, background, and angles for product shots.",
+      "tags": [
+        "product photography",
+        "ecommerce"
+      ],
+      "body": "Help me plan product photos for [product].\n\nWhere they'll be used: [online store / social media / ad]\nBrand style: [style]\nEquipment I have: [phone / camera / lights]\n\nSuggest 4 shots (hero, detail, lifestyle, scale), with background, lighting, angle, and props for each. Include a simple shot list I can follow."
+    },
+    {
+      "category": "photos",
+      "title": "Create an illustration style guide",
+      "description": "Keep a set of images visually consistent.",
+      "tags": [
+        "illustration",
+        "style"
+      ],
+      "body": "Create a visual style guide for a series of illustrations about [topic].\n\nMood: [mood]\nArt style: [e.g. flat vector, watercolor, pixel art]\nColor palette: [colors]\n\nDescribe line work, shading, characters, backgrounds, and composition rules. Then write 3 example image prompts that follow the guide."
+    },
+    {
+      "category": "photos",
+      "title": "Write alt text for images",
+      "description": "Describe images so everyone can understand them.",
+      "tags": [
+        "accessibility",
+        "alt text"
+      ],
+      "body": "Write alt text for the image described or attached below.\n\nWhere it appears: [website / social post / document]\nWhat matters most in context: [e.g. the product, the chart data]\n\nGive me concise alt text under 125 characters, and a longer description if the image contains important details or text.\n\nImage:\n[attach or describe image]"
+    },
+    {
+      "category": "photos",
+      "title": "Restore or colorize an old photo",
+      "description": "Plan how to repair and improve an old picture.",
+      "tags": [
+        "restoration",
+        "colorize"
+      ],
+      "body": "I have an old photo I want to [restore / colorize / sharpen].\n\nCondition: [faded, scratched, torn, blurry]\nPeople or objects: [describe]\nTime period: [decade]\n\nWrite instructions for an AI restoration tool, suggest realistic colors for clothing and background based on the time period, and list details I should check afterward so faces still look like the original people."
+    },
+    {
+      "category": "video",
+      "title": "Write a short video script",
+      "description": "Plan a 30-60 second video from hook to call to action.",
+      "tags": [
+        "script",
+        "short-form"
+      ],
+      "body": "Write a script for a [30 / 60]-second [TikTok / Instagram Reel / YouTube Short] about [topic].\n\nAudience: [audience]\nGoal: [teach / entertain / promote]\n\nInclude a strong hook in the first 3 seconds, the main points, on-screen text ideas, suggested visuals or B-roll, and a closing call to action."
+    },
+    {
+      "category": "video",
+      "title": "Create a text-to-video prompt",
+      "description": "Describe a clip for AI video generators.",
+      "tags": [
+        "text-to-video",
+        "generation"
+      ],
+      "body": "Write a prompt for an AI video generator.\n\nScene: [what happens]\nSubject: [who or what is in it]\nSetting: [location, time of day, weather]\nCamera movement: [e.g. slow push-in, drone shot, handheld]\nStyle: [cinematic / animated / documentary]\nLength: [seconds]\n\nWrite one vivid prompt under 100 words, then 2 variations with different camera moves."
+    },
+    {
+      "category": "video",
+      "title": "Turn a blog post into a video",
+      "description": "Adapt written content into a video plan.",
+      "tags": [
+        "repurpose",
+        "storyboard"
+      ],
+      "body": "Turn the blog post below into a [length]-minute video.\n\nAudience: [audience]\nFormat: [talking head / voiceover with visuals / animated]\n\nGive me a scene-by-scene plan with narration, visuals, and on-screen text. Keep the main message and cut details that won't work on screen.\n\nPost:\n[paste blog post]"
+    },
+    {
+      "category": "video",
+      "title": "Storyboard a scene",
+      "description": "Break a video idea into shots.",
+      "tags": [
+        "storyboard",
+        "planning"
+      ],
+      "body": "Create a storyboard for a [length] video about [topic or story].\n\nStyle: [style]\nKey message: [message]\n\nMake a table with shot number, shot type (wide, medium, close-up), what happens, camera movement, dialogue or narration, sound or music, and approximate duration."
+    },
+    {
+      "category": "video",
+      "title": "Write YouTube titles and descriptions",
+      "description": "Improve how a video is found and clicked.",
+      "tags": [
+        "youtube",
+        "titles",
+        "SEO"
+      ],
+      "body": "Suggest titles and a description for my YouTube video.\n\nVideo topic: [topic]\nAudience: [audience]\nKey moments: [list main points or timestamps]\n\nGive me 5 title options under 60 characters, a description with a strong first two lines and timestamps, and 5-8 relevant tags."
+    },
+    {
+      "category": "video",
+      "title": "Plan B-roll and cutaways",
+      "description": "Make an edit more interesting with extra footage.",
+      "tags": [
+        "editing",
+        "b-roll"
+      ],
+      "body": "Suggest B-roll and cutaway shots for my video.\n\nVideo topic: [topic]\nMain footage: [e.g. talking head interview]\nFootage I already have: [list]\nMood: [mood]\n\nList 10-15 B-roll ideas tied to specific moments in the script, and note which ones I can film easily with a phone."
+    },
+    {
+      "category": "video",
+      "title": "Clean up a video transcript",
+      "description": "Turn raw captions into readable text.",
+      "tags": [
+        "transcript",
+        "captions"
+      ],
+      "body": "Clean up the video transcript below.\n\nRemove filler words, false starts, and repeated phrases, fix punctuation, and add paragraph breaks and speaker labels if missing. Keep the speaker's words and meaning.\n\nThen give me a 3-sentence summary and 3 quotable lines.\n\nTranscript:\n[paste transcript]"
+    },
+    {
+      "category": "data",
+      "title": "Analyze a spreadsheet",
+      "description": "Find patterns, trends, and outliers in your data.",
+      "tags": [
+        "spreadsheet",
+        "analysis"
+      ],
+      "body": "Analyze the data below.\n\nWhat each column means: [explain columns]\nQuestion I want answered: [question]\n\nGive me: key totals and averages, notable trends, outliers or unusual values, and 3 insights in plain English. Suggest 2 charts that would show the findings best.\n\nData:\n[paste table or attach file]"
+    },
+    {
+      "category": "data",
+      "title": "Write a spreadsheet formula",
+      "description": "Get the right formula and understand how it works.",
+      "tags": [
+        "excel",
+        "google sheets",
+        "formulas"
+      ],
+      "body": "Write a [Excel / Google Sheets] formula that [describe what you want, e.g. sums sales for one region in one month].\n\nSheet layout:\n[describe columns and rows, e.g. A = date, B = region, C = sales]\n\nGive me the formula, explain each part, and show a simpler alternative if there is one."
+    },
+    {
+      "category": "data",
+      "title": "Write a SQL query",
+      "description": "Turn a question into a working query.",
+      "tags": [
+        "sql",
+        "database"
+      ],
+      "body": "Write a SQL query to answer this question: [question]\n\nDatabase type: [PostgreSQL / MySQL / SQLite / SQL Server]\nTables and columns:\n[describe tables]\n\nGive me the query, explain how it works step by step, and mention any assumptions about the data."
+    },
+    {
+      "category": "data",
+      "title": "Explain a chart",
+      "description": "Understand what a chart or graph is showing.",
+      "tags": [
+        "charts",
+        "visualization"
+      ],
+      "body": "Explain the chart below in plain English.\n\nChart:\n[attach or describe chart]\n\nTell me what is being measured, the main trend, any surprising points, and what conclusions are and aren't supported by the chart. Suggest whether a different chart type would show this more clearly."
+    },
+    {
+      "category": "data",
+      "title": "Clean messy data",
+      "description": "Fix inconsistent, missing, or duplicate entries.",
+      "tags": [
+        "data cleaning",
+        "preparation"
+      ],
+      "body": "Help me clean this messy dataset.\n\nProblems I notice: [missing values, duplicates, inconsistent formats, typos]\nTool: [Excel / Google Sheets / Python]\n\nData sample:\n[paste sample]\n\nList each problem, recommend how to fix it, and give step-by-step instructions or code. Warn me about any fixes that could change the meaning of the data."
+    },
+    {
+      "category": "data",
+      "title": "Summarize results for stakeholders",
+      "description": "Turn analysis into a clear summary for decision makers.",
+      "tags": [
+        "reporting",
+        "summary"
+      ],
+      "body": "Summarize these analysis results for [audience, e.g. executives / clients / teachers].\n\nResults:\n[paste results]\n\nWrite a short summary with the headline finding first, 3-5 supporting points with numbers, what it means for decisions, and any caveats. Keep it under 250 words and avoid jargon."
+    },
+    {
+      "category": "data",
+      "title": "Compare options with a scoring table",
+      "description": "Weigh choices against the criteria that matter.",
+      "tags": [
+        "comparison",
+        "decision"
+      ],
+      "body": "Help me compare these options: [option A], [option B], [option C].\n\nCriteria that matter to me, with importance (1-5): [e.g. cost 5, ease of use 3, support 4]\nWhat I know about each option: [details]\n\nBuild a weighted scoring table, explain the scores, point out close calls or missing information, and recommend an option."
+    },
+    {
+      "category": "data",
+      "title": "Build a survey and analyze answers",
+      "description": "Design good questions and plan how to read the results.",
+      "tags": [
+        "survey",
+        "analysis"
+      ],
+      "body": "Help me create a survey about [topic] for [audience].\n\nWhat I want to learn: [goals]\nLength: [number of questions]\n\nWrite clear, unbiased questions with a mix of rating scales and open-ended questions. Then explain how I should analyze the answers, including which charts to use and how to summarize open-ended responses."
+    }
+  ]
 }

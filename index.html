@@ -40,7 +40,7 @@
     #aijesko-portal .fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
     #aijesko-portal label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #5e675f; }
     #aijesko-portal input, #aijesko-portal textarea, #aijesko-portal select { border: 1px solid #ddd4c4; border-radius: 12px; padding: 8px 10px; }
-    #aijesko-portal .hidden { display: none; }
+    #aijesko-portal .hidden, #aijesko-portal .search-status.hidden { display: none; }
     #aijesko-portal .note { background: #f8ebe4; color: #9a4d2e; border-radius: 14px; padding: 10px 12px; }
     #aijesko-portal .sources { margin-top: 32px; background: rgba(255, 253, 248, 0.55); border: 1px solid #ddd4c4; border-radius: 22px; padding: 22px 22px 20px; }
     #aijesko-portal .sources h2 { font-size: 28px; margin: 6px 0 10px; color: #1c2430; }
@@ -86,6 +86,45 @@
     #aijesko-portal .feed-status li { font-size: 12px; border-radius: 999px; padding: 3px 10px; border: 1px solid #ddd4c4; background: #fffdf8; color: #5e675f; }
     #aijesko-portal .feed-status li.live { background: #e5f2f0; border-color: #c5dfdb; color: #0f5f59; }
     #aijesko-portal .feed-status li.cached { background: #f8ebe4; border-color: #ecd3c6; color: #9a4d2e; }
+
+    /* ----- aijesko v8 ----- */
+    #aijesko-portal .main-wrap { padding-top: 22px; }
+    #aijesko-portal .toolbar-top { margin-top: 0; }
+    #aijesko-portal .cat-title { margin: 0 0 2px; font-family: Georgia, serif; font-size: 25px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: #1c2430; line-height: 1.15; padding-bottom: 8px; border-bottom: 2px solid #e5dccd; }
+    #aijesko-portal .card .kicker + .leader-name, #aijesko-portal .cat-title + .kicker { margin-top: 4px; }
+    #aijesko-portal .leader-name { font-size: 28px; }
+    #aijesko-portal .leader-name a { color: #1c2430; text-decoration: none; text-decoration-thickness: 2px; text-underline-offset: 4px; transition: color .15s; }
+    #aijesko-portal .leader-name a:hover, #aijesko-portal .leader-name a:focus-visible { color: #0f5f59; text-decoration: underline; }
+    #aijesko-portal .runners li a.rn { color: #6f6a61; font-weight: 600; text-decoration: none; text-underline-offset: 3px; transition: color .15s; }
+    #aijesko-portal .runners li a.rn:hover, #aijesko-portal .runners li a.rn:focus-visible { color: #0f5f59; text-decoration: underline; }
+    #aijesko-portal .big-title { margin: 0 0 14px; font-family: Georgia, serif; font-size: 38px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: #1c2430; line-height: 1.1; }
+    #aijesko-portal .releases { margin-top: 32px; }
+    #aijesko-portal .releases-strip { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; background: #fffdf8; border: 1px solid #ddd4c4; border-radius: 20px; padding: 12px; }
+    #aijesko-portal .release { display: flex; flex-direction: column; gap: 4px; padding: 8px 12px; border-left: 3px solid #0f5f59; border-radius: 4px; min-width: 0; }
+    #aijesko-portal .release .rel-meta { margin: 0; font-size: 12px; color: #5e675f; letter-spacing: .02em; }
+    #aijesko-portal .release .rel-meta b { color: #9a4d2e; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: 11px; }
+    #aijesko-portal .release h3 { font-size: 17px; line-height: 1.25; }
+    #aijesko-portal .release h3 a { color: #1c2430; text-decoration: none; text-underline-offset: 3px; }
+    #aijesko-portal .release h3 a:hover, #aijesko-portal .release h3 a:focus-visible { color: #0f5f59; text-decoration: underline; }
+    #aijesko-portal .release .rel-sum { margin: 0; font-size: 13px; line-height: 1.4; color: #3d4742; display: -webkit-box; }
+    #aijesko-portal .prompt-group { margin-top: 18px; }
+    #aijesko-portal .prompt-group-title { margin: 0 0 8px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: #9a4d2e; }
+    #aijesko-portal .prompt-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+    #aijesko-portal .prompt-card .prompt { flex: 0 0 auto; }
+    #aijesko-portal .tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
+    #aijesko-portal .tag { font-size: 11px; border-radius: 999px; padding: 2px 9px; background: #e5f2f0; color: #0f5f59; border: 1px solid #c5dfdb; }
+    #aijesko-portal .search-more { cursor: pointer; text-align: center; align-items: center; justify-content: center; gap: 10px; border: 2px dashed #9fc4bf; background: #f1f7f5; color: #1c2430; font: inherit; border-radius: 22px; padding: 18px; min-height: 180px; transition: background .15s, border-color .15s; }
+    #aijesko-portal .search-more:hover, #aijesko-portal .search-more:focus-visible { background: #e5f2f0; border-color: #0f5f59; }
+    #aijesko-portal .search-more .sm-icon { width: 46px; height: 46px; border-radius: 50%; background: #0f5f59; color: #fff; display: flex; align-items: center; justify-content: center; }
+    #aijesko-portal .search-more .sm-title { font-family: Georgia, serif; font-size: 21px; color: #0f5f59; font-weight: 600; }
+    #aijesko-portal .search-more .sm-sub { font-size: 13px; color: #5e675f; }
+    #aijesko-portal .prompt-db { margin-top: 22px; background: rgba(255, 253, 248, 0.7); border: 1px solid #ddd4c4; border-radius: 22px; padding: 20px 22px; }
+    #aijesko-portal .prompt-db-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; }
+    #aijesko-portal .prompt-db-head h3 { font-size: 24px; }
+    #aijesko-portal .prompt-db .db-toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 14px 0 8px; }
+    #aijesko-portal .prompt-db .db-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 10px; }
+    #aijesko-portal .db-count { margin: 4px 0 12px; font-size: 14px; }
+    #aijesko-portal .db-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
     @media (max-width: 860px) {
       #aijesko-portal .nl-recs { grid-template-columns: 1fr; }
       #aijesko-portal .section-head h2 { font-size: 24px; }
@@ -102,6 +141,13 @@
       #aijesko-portal .lede { margin: 8px 0 0; font-size: 15px; }
       #aijesko-portal .toolbar, #aijesko-portal .tabs { margin: 10px 0; }
       #aijesko-portal .card { padding: 16px; }
+      #aijesko-portal .big-title { font-size: 28px; }
+      #aijesko-portal .cat-title { font-size: 22px; }
+      #aijesko-portal .releases-strip, #aijesko-portal .prompt-row, #aijesko-portal .db-grid { grid-template-columns: 1fr; }
+      #aijesko-portal .prompt-db { padding: 16px 14px; }
+    }
+    @media (min-width: 861px) and (max-width: 1040px) {
+      #aijesko-portal .releases-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
   </style>
 </head>
@@ -118,9 +164,8 @@
         </header>
       </div>
     </div>
-    <div class="wrap">
-      <p class="lede">The #1 AI for coding, research, writing, photos, video, and data, with a live streak for how long each pick has stayed on top.</p>
-      <div class="toolbar">
+    <div class="wrap main-wrap">
+      <div class="toolbar toolbar-top">
         <input class="search" id="aj-search" type="search" placeholder="Search AI tools, categories, prompts, updates..." aria-label="Search AI tools, categories, prompts, updates" />
         <button data-tier="all" aria-pressed="true">All tiers</button>
         <button data-tier="free" aria-pressed="false">Free tier available</button>
@@ -134,19 +179,31 @@
       <section id="aj-detail" class="hidden"></section>
       <p class="muted" id="aj-status">Loading today’s picks…</p>
       <div class="note hidden" id="aj-fallback"></div>
-      <section style="margin-top:32px" id="aj-prompts-section" aria-labelledby="aj-prompts-title">
-        <div class="section-head">
-          <div>
-            <p class="kicker">Ready-to-use prompts</p>
-            <h2 id="aj-prompts-title">Prompts</h2>
-          </div>
-        </div>
-        <div class="tabs" id="aj-prompt-tabs" aria-label="Prompt categories"></div>
-        <div id="aj-prompts" class="grid"></div>
-        <p class="empty hidden" id="aj-prompts-empty">No prompts match your search.</p>
+      <section class="releases" id="aj-releases-section" aria-labelledby="aj-releases-title">
+        <h2 class="big-title" id="aj-releases-title">Latest Releases</h2>
+        <div class="releases-strip" id="aj-releases"></div>
+        <p class="empty hidden" id="aj-releases-empty">No recent releases match your search.</p>
       </section>
-      <section style="margin-top:28px">
-        <p class="kicker">Live updates</p>
+      <section style="margin-top:36px" id="aj-prompts-section" aria-labelledby="aj-prompts-title">
+        <h2 class="big-title" id="aj-prompts-title">Ready-to-Use Prompts</h2>
+        <div id="aj-prompts"></div>
+        <p class="empty hidden" id="aj-prompts-empty">No prompts match your search.</p>
+        <div class="prompt-db hidden" id="aj-prompt-db" role="region" aria-labelledby="aj-prompt-db-title">
+          <div class="prompt-db-head">
+            <h3 id="aj-prompt-db-title">Prompt Database</h3>
+            <button id="aj-prompt-db-close" type="button">Close</button>
+          </div>
+          <div class="db-toolbar">
+            <input class="search" id="aj-prompt-db-search" type="search" placeholder="Search all prompts by keyword, task, or tag..." aria-label="Search the prompt database" />
+          </div>
+          <div class="db-chips" id="aj-prompt-db-chips" aria-label="Filter prompt database by category"></div>
+          <p class="muted db-count" id="aj-prompt-db-count" role="status" aria-live="polite"></p>
+          <div class="db-grid" id="aj-prompt-db-results"></div>
+          <p class="empty hidden" id="aj-prompt-db-empty">No prompts match. Try a different keyword or choose All Categories.</p>
+        </div>
+      </section>
+      <section style="margin-top:36px" aria-labelledby="aj-news-title">
+        <h2 class="big-title" id="aj-news-title">Live Updates</h2>
         <div id="aj-news" class="grid"></div>
         <p class="empty hidden" id="aj-news-empty">No live updates match your search.</p>
       </section>
@@ -196,7 +253,7 @@
       { title: "Artificial Analysis model comparisons", source: "Saved snapshot", url: "https://artificialanalysis.ai/" },
       { title: "Arena preference rankings", source: "Saved snapshot", url: "https://arena.ai/" }
     ];
-    const state = { query: "", tier: "all", view: "overview", models: [], news: FALLBACK_NEWS, modelCount: 0, live: false, promptCategory: "all" };
+    const state = { query: "", tier: "all", view: "overview", models: [], news: FALLBACK_NEWS, modelCount: 0, live: false, promptCategory: "all", dbOpen: false, dbCategory: "all", dbQuery: "" };
 
     function today() { return new Date().toISOString().slice(0, 10); }
     function daysBetween(a, b) { return Math.round((Date.parse(b + "T00:00:00Z") - Date.parse(a + "T00:00:00Z")) / 86400000); }
@@ -292,7 +349,7 @@
       const items = ranked.map((p, i) => ({ p, rank: i + 1 })).filter((item) => item.rank > 1 && item.rank <= 5 && item.p.id !== leader.id);
       if (!items.length) return "";
       return '<div class="runners"><p class="runners-title">Also in the top 5</p><ol>'
-        + items.map((item) => '<li><span class="rk">#' + item.rank + '</span><span class="rn">' + esc(item.p.name) + '</span>'
+        + items.map((item) => '<li><span class="rk">#' + item.rank + '</span>' + (item.p.url ? '<a class="rn" href="' + esc(item.p.url) + '" target="_blank" rel="noopener noreferrer" title="Visit ' + esc(item.p.name) + '">' + esc(item.p.name) + '</a>' : '<span class="rn">' + esc(item.p.name) + '</span>')
           + (item.p.vendor && item.p.vendor !== item.p.name ? '<span class="rv">' + esc(item.p.vendor) + '</span>' : '') + '</li>').join("")
         + '</ol></div>';
     }
@@ -318,17 +375,15 @@
         const filtered = leader.id !== official.id;
         const card = document.createElement("article");
         card.className = "card";
-        card.innerHTML = '<p class="kicker">' + category.name + '</p>'
+        card.innerHTML = '<p class="cat-title">' + esc(category.name) + '</p>'
           + '<p class="kicker">' + (filtered ? "Best match for this filter" : "#1 Best AI") + '</p>'
-          + '<h2>' + leader.name + '</h2>'
+          + '<h2 class="leader-name"><a href="' + esc(leader.url) + '" target="_blank" rel="noopener noreferrer" title="Visit ' + esc(leader.name) + '">' + esc(leader.name) + '</a></h2>'
           + '<p class="muted">' + leader.vendor + '</p>'
           + '<p>' + leader.reason + '</p>'
           + (filtered
             ? '<div class="streak"><strong>#1 remains ' + official.name + '</strong><span>' + streak.streak + '-day streak</span></div>'
             : '<div class="streak"><strong>' + streak.streak + '-day streak</strong></div>')
-          + runnersHtml(category, leader)
-          + '<div class="actions"><a href="' + leader.url + '" target="_blank" rel="noreferrer">Open ' + leader.name + '</a>'
-          + '<button data-open="' + category.id + '">Runner-ups</button></div>';
+          + runnersHtml(category, leader);
         grid.appendChild(card);
       }
       const oldEmpty = document.getElementById("aj-grid-empty");
@@ -350,6 +405,7 @@
             + category.platforms.filter(matches).map((platform) => "<article class='card' style='margin-top:10px'><h3>#" + (category.platforms.indexOf(platform) + 1) + " " + platform.name + "</h3><p class='muted'>" + platform.vendor + "</p><p>" + platform.strengths + "</p><p class='muted'>" + platform.privacy + "</p><a href='" + platform.url + "' target='_blank' rel='noreferrer'>Open platform</a></article>").join("");
         }
       }
+      const releaseCount = renderReleases();
       const promptCount = renderPrompts();
       const newsCount = renderNews();
       renderNewsletters();
@@ -357,6 +413,7 @@
         categories: shownCategories,
         prompts: promptCount,
         news: newsCount,
+        releases: releaseCount,
         newsletters: NEWSLETTER_CARDS.filter(newsletterMatches).length
       });
       document.getElementById("aj-status").textContent = (state.live ? "Live refresh" : "Daily snapshot")
@@ -364,38 +421,470 @@
         + (daily && daily.lastUpdatedMt ? " · Updated " + daily.lastUpdatedMt : "");
     }
 
-    // ----- aijesko v2 additions -----
+    // ----- aijesko v8: latest releases + prompt database (fallbacks; data.json overrides when present) -----
+    const FALLBACK_RELEASES = [{"name": "Claude Opus 5.6 & Sonnet 5.6", "maker": "Anthropic", "date": "2026-12-21", "dateLabel": "Dec 21, 2026", "category": "Coding · Writing", "summary": "Smarter models for coding and professional work.", "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"}, {"name": "Devin for iPhone & iPad", "maker": "Cognition", "date": "2026-12-22", "dateLabel": "Dec 22, 2026", "category": "Coding", "summary": "Cognition's AI coding agent is now on iPhone and iPad.", "url": "https://tech.yahoo.com/ai/copilot/articles/cognition-brings-ai-coding-agent-164150853.html"}, {"name": "Gemini Helium", "maker": "Google", "date": "2026-12-18", "dateLabel": "Dec 18, 2026", "category": "Research · Everyday", "summary": "Fast, lower-cost Gemini model in the Gemini app and AI Mode.", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"}, {"name": "GPT-6.3 Astra", "maker": "OpenAI", "date": "2026-12-11", "dateLabel": "Dec 11, 2026", "category": "Coding · Analysis", "summary": "OpenAI flagship that understands audio and video directly.", "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"}];
     const PROMPT_CATEGORIES = [
-      { id: "productivity", name: "Productivity" },
-      { id: "creativity", name: "Creativity" },
-      { id: "finances", name: "Finances" },
-      { id: "fun", name: "Fun" }
+      { id: "coding", name: "Coding" },
+      { id: "research", name: "Research" },
+      { id: "writing", name: "Writing" },
+      { id: "photos", name: "Photos" },
+      { id: "video", name: "Video" },
+      { id: "data", name: "Data & Analysis" }
     ];
-    const PROMPTS = [
-      { category: "productivity", title: "Plan my week in 10 minutes", description: "Turn a messy task list into a realistic weekly plan.",
-        body: "Here is everything I need to get done this week:\n[task list]\n\nMy fixed commitments are: [meetings and deadlines]\nI can realistically focus for about [hours] hours.\n\nSort the tasks by impact and urgency, then build a day-by-day plan with time blocks. Flag anything I should delegate, delay, or drop, and end with my top 3 priorities for Monday." },
-      { category: "productivity", title: "Summarize a long email thread", description: "Get the decisions, owners, and open questions fast.",
-        body: "Summarize the email thread below for [my role].\n\nGive me:\n1. A 2-sentence summary\n2. Decisions already made\n3. Action items with owner and due date (if stated)\n4. Open questions that still need an answer\n5. A short draft reply I could send\n\nThread:\n[paste email thread]" },
-      { category: "productivity", title: "Turn meeting notes into action items", description: "Convert rough notes into a clean follow-up.",
-        body: "Turn these rough meeting notes into a clear follow-up for [team or audience].\n\nInclude: key decisions, action items (owner + due date), risks or blockers, and the next meeting's agenda. Keep it under 250 words and use bullet points.\n\nNotes:\n[paste meeting notes]" },
-      { category: "creativity", title: "Brainstorm 20 fresh ideas", description: "Break out of obvious ideas with a range of directions.",
-        body: "I'm working on [project or problem] for [audience]. Brainstorm 20 ideas.\n\nMake the first 5 safe and practical, the next 10 more surprising, and the last 5 bold or unusual. For each idea, add one sentence on why it could work. Then pick the 3 strongest and explain how to test each one cheaply." },
-      { category: "creativity", title: "Write a short story opening", description: "Draft an engaging first page in a chosen style.",
-        body: "Write the opening page (about 300 words) of a short story.\n\nGenre: [genre]\nMain character: [character]\nSetting: [place and time]\nTone: [tone, e.g. wry, suspenseful, warm]\n\nStart in the middle of a moment, use vivid sensory detail, and end the page with a question that makes the reader want to continue." },
-      { category: "creativity", title: "Create an image-generation brief", description: "Turn a rough idea into a detailed visual prompt.",
-        body: "Turn this idea into a detailed image-generation prompt: [rough idea]\n\nDescribe the subject, setting, composition, lighting, color palette, camera angle or lens, art style, and mood. Give me 3 variations: one photorealistic, one illustrated, and one bold/graphic. Keep each under 80 words." },
-      { category: "finances", title: "Build a monthly budget", description: "Organize income and spending into a simple budget.",
-        body: "Help me build a monthly budget.\n\nMonthly take-home income: [income]\nFixed bills: [rent, utilities, insurance, etc.]\nTypical variable spending: [groceries, gas, dining, subscriptions]\nSavings goals: [goals]\n\nCreate a budget table using a simple framework (for example needs / wants / savings), point out spending that looks high, and suggest 3 realistic changes. Note that this is general education, not personal financial advice." },
-      { category: "finances", title: "Explain a financial concept simply", description: "Understand money topics in plain language.",
-        body: "Explain [financial concept, e.g. compound interest, Roth IRA, credit score] in plain language for a [beginner / teen / small business owner].\n\nUse a simple real-life example with numbers, list common mistakes people make, and finish with 3 questions I should ask before making a decision. Keep it general and educational, not personal financial advice." },
-      { category: "finances", title: "Compare a big purchase", description: "Weigh options by total cost, not just sticker price.",
-        body: "Help me compare options for buying [item, e.g. a car, laptop, appliance].\n\nOptions:\n[option A with price and details]\n[option B with price and details]\n[option C with price and details]\n\nWhat matters most to me: [priorities and budget]\n\nCompare total cost of ownership, pros and cons, and hidden costs. Put it in a table and recommend which fits my priorities best, and why." },
-      { category: "fun", title: "Plan a themed game night", description: "Get a ready-made evening of games, snacks, and challenges.",
-        body: "Plan a game night for [number] people, ages [age range].\n\nTheme: [theme]\nTime available: [hours]\nSupplies on hand: [supplies]\n\nSuggest 4 games or activities in order (warm-up to finale), simple rules for any game we might not know, a snack and drink menu, and one funny challenge or prize idea." },
-      { category: "fun", title: "Create a trivia quiz", description: "Make a custom quiz for friends, family, or a party.",
-        body: "Create a trivia quiz with [number] questions about [topic].\n\nDifficulty: [easy / medium / hard / mixed]\nAudience: [who is playing]\n\nInclude multiple-choice and a few open-ended questions, put the answers at the end, and add one bonus lightning round." },
-      { category: "fun", title: "Write a funny poem or song", description: "Make a personalized poem, roast, or song parody.",
-        body: "Write a [funny poem / song parody / light-hearted roast] about [person or occasion].\n\nDetails to include: [inside jokes, hobbies, quirks]\nStyle: [limerick, rap, country song, etc.]\nLength: [short / medium]\n\nKeep it good-natured and fun, and make it rhyme." }
+    const FALLBACK_PROMPTS = [
+      {
+        "category": "coding",
+        "title": "Explain unfamiliar code",
+        "description": "Understand a file or function you didn't write.",
+        "tags": [
+          "explain",
+          "onboarding"
+        ],
+        "body": "Explain the code below as if I am a developer who is new to this codebase.\n\nLanguage: [language]\n\nGive me:\n1. A plain-English summary of what it does\n2. A step-by-step walkthrough of the important parts\n3. Inputs, outputs, and side effects\n4. Anything confusing, risky, or outdated\n\nCode:\n[paste code]"
+      },
+      {
+        "category": "coding",
+        "title": "Find and fix a bug",
+        "description": "Track down the cause of an error and suggest a fix.",
+        "tags": [
+          "debugging",
+          "errors"
+        ],
+        "body": "I'm getting a bug in my [language] code.\n\nWhat I expected: [expected behavior]\nWhat actually happens: [actual behavior]\nError message (if any):\n[paste error]\n\nCode:\n[paste code]\n\nFind the most likely cause, explain why it happens, and give me a corrected version with the changed lines clearly marked."
+      },
+      {
+        "category": "coding",
+        "title": "Write unit tests",
+        "description": "Generate tests that cover normal cases and edge cases.",
+        "tags": [
+          "testing",
+          "quality"
+        ],
+        "body": "Write unit tests for the code below using [testing framework].\n\nCover:\n- Normal, expected inputs\n- Edge cases (empty, null, very large, negative)\n- Error handling\n\nName each test clearly so it reads like a sentence, and list any cases you could not test without mocking.\n\nCode:\n[paste code]"
+      },
+      {
+        "category": "coding",
+        "title": "Refactor for readability",
+        "description": "Clean up working code without changing what it does.",
+        "tags": [
+          "refactor",
+          "clean code"
+        ],
+        "body": "Refactor the code below to make it easier to read and maintain without changing its behavior.\n\nPriorities: clear names, smaller functions, less duplication, and simple logic.\n\nReturn the refactored code, then a short bullet list of what you changed and why.\n\nCode:\n[paste code]"
+      },
+      {
+        "category": "coding",
+        "title": "Review a pull request",
+        "description": "Get a careful second opinion before merging.",
+        "tags": [
+          "code review",
+          "pull request"
+        ],
+        "body": "Review this pull request as a senior engineer.\n\nWhat the change is supposed to do: [goal]\n\nDiff:\n[paste diff]\n\nCheck for bugs, security issues, performance problems, missing tests, and unclear naming. Sort your comments into Must fix, Should fix, and Nice to have, and end with an overall recommendation: approve, approve with changes, or request changes."
+      },
+      {
+        "category": "coding",
+        "title": "Convert code to another language",
+        "description": "Port a snippet while keeping the same behavior.",
+        "tags": [
+          "conversion",
+          "migration"
+        ],
+        "body": "Convert the code below from [source language] to [target language].\n\nKeep the same behavior and use idiomatic style and standard libraries in the target language. Point out anything that doesn't translate directly and how you handled it.\n\nCode:\n[paste code]"
+      },
+      {
+        "category": "coding",
+        "title": "Write a regular expression",
+        "description": "Build and explain a regex for a pattern.",
+        "tags": [
+          "regex",
+          "text"
+        ],
+        "body": "Write a regular expression that matches [describe the pattern, e.g. US phone numbers].\n\nIt should match:\n[examples that should match]\n\nIt should NOT match:\n[examples that should not match]\n\nFlavor: [JavaScript / Python / PCRE]\n\nGive me the regex, explain each part in plain English, and include a short code example that uses it."
+      },
+      {
+        "category": "coding",
+        "title": "Plan a new feature",
+        "description": "Break a feature idea into clear, buildable steps.",
+        "tags": [
+          "planning",
+          "architecture"
+        ],
+        "body": "Help me plan a new feature before I write any code.\n\nApp: [what the app does and tech stack]\nFeature: [describe the feature]\nConstraints: [time, team, platform]\n\nGive me: a short technical design, the files or components to add or change, data that needs to be stored, edge cases to handle, a step-by-step implementation order, and a test plan."
+      },
+      {
+        "category": "research",
+        "title": "Summarize a research paper",
+        "description": "Get the question, method, findings, and limits quickly.",
+        "tags": [
+          "papers",
+          "summary"
+        ],
+        "body": "Summarize the research paper below for a [student / professional / general] reader.\n\nInclude:\n1. The research question\n2. How the study was done\n3. The main findings\n4. Limitations the authors mention\n5. Why it matters\n\nKeep it under 300 words and don't add claims that aren't in the paper.\n\nPaper:\n[paste or attach paper]"
+      },
+      {
+        "category": "research",
+        "title": "Compare sources on a topic",
+        "description": "See where sources agree, disagree, and why.",
+        "tags": [
+          "sources",
+          "comparison"
+        ],
+        "body": "Compare these sources on [topic]:\n\nSource 1: [paste or link]\nSource 2: [paste or link]\nSource 3: [paste or link]\n\nMake a table showing each source's main claim, evidence, and possible bias. Then explain where they agree, where they disagree, and which claims are best supported."
+      },
+      {
+        "category": "research",
+        "title": "Build a literature review outline",
+        "description": "Organize what is known about a question.",
+        "tags": [
+          "literature review",
+          "outline"
+        ],
+        "body": "Help me outline a literature review on [research question].\n\nField: [field]\nScope: [years, regions, or types of studies]\n\nSuggest 4-6 themes to organize the review, the key debates within each theme, and what kinds of sources to look for. List gaps where more research seems needed. Mark anything I should verify against original sources."
+      },
+      {
+        "category": "research",
+        "title": "Fact-check a claim",
+        "description": "Check a statement and see what the evidence says.",
+        "tags": [
+          "fact-check",
+          "verification"
+        ],
+        "body": "Fact-check this claim: \"[claim]\"\n\nTell me whether it is supported, partly supported, or unsupported by reliable evidence. Explain the reasoning, name the kinds of sources that would confirm it (official data, peer-reviewed studies, primary documents), and list any important context that changes how the claim should be understood. Include links or citations if you can."
+      },
+      {
+        "category": "research",
+        "title": "Create interview questions",
+        "description": "Prepare thoughtful questions for an expert or user interview.",
+        "tags": [
+          "interviews",
+          "qualitative"
+        ],
+        "body": "Create an interview guide for talking with [type of person, e.g. small business owners] about [topic].\n\nGoal of the research: [goal]\nLength of interview: [minutes]\n\nWrite 10-12 open-ended questions in a natural order, add 2-3 follow-up probes for the most important questions, and avoid leading questions."
+      },
+      {
+        "category": "research",
+        "title": "Explain a complex topic simply",
+        "description": "Learn something new with clear explanations and examples.",
+        "tags": [
+          "learning",
+          "explain"
+        ],
+        "body": "Explain [topic] to me as if I am [a beginner / a high school student / new to this field].\n\nStart with a one-paragraph overview, then break it into the 3-5 most important ideas with a simple example or analogy for each. End with 3 questions I can use to check my understanding and 3 good next things to learn."
+      },
+      {
+        "category": "research",
+        "title": "Turn notes into a briefing",
+        "description": "Condense scattered research into a one-page brief.",
+        "tags": [
+          "briefing",
+          "notes"
+        ],
+        "body": "Turn my research notes below into a one-page briefing for [audience, e.g. my manager].\n\nInclude: the question, key findings (bullets), what is uncertain, and recommended next steps. Keep it skimmable and under 400 words.\n\nNotes:\n[paste notes]"
+      },
+      {
+        "category": "writing",
+        "title": "Rewrite for clarity",
+        "description": "Make a draft easier to read without losing your meaning.",
+        "tags": [
+          "editing",
+          "clarity"
+        ],
+        "body": "Rewrite the text below so it is clearer and easier to read for [audience].\n\nKeep my meaning and my voice. Shorten long sentences, remove filler, and fix awkward phrasing. Then list the 3 biggest changes you made.\n\nText:\n[paste text]"
+      },
+      {
+        "category": "writing",
+        "title": "Match a tone of voice",
+        "description": "Adjust writing to sound formal, friendly, confident, or warm.",
+        "tags": [
+          "tone",
+          "style"
+        ],
+        "body": "Rewrite the text below in a [formal / friendly / confident / warm / professional] tone for [audience].\n\nKeep all the facts the same and keep it about the same length. If any sentence could be read the wrong way, point it out.\n\nText:\n[paste text]"
+      },
+      {
+        "category": "writing",
+        "title": "Draft a professional email",
+        "description": "Write a clear email that gets to the point.",
+        "tags": [
+          "email",
+          "professional"
+        ],
+        "body": "Write a professional email.\n\nWho it's to: [recipient and relationship]\nPurpose: [what I need]\nKey details: [dates, facts, links]\nTone: [friendly / formal]\nDesired action: [what I want them to do]\n\nGive me a subject line and an email under 150 words."
+      },
+      {
+        "category": "writing",
+        "title": "Proofread without rewriting",
+        "description": "Catch mistakes while keeping your own wording.",
+        "tags": [
+          "proofreading",
+          "grammar"
+        ],
+        "body": "Proofread the text below. Fix only spelling, grammar, punctuation, and typos. Do not rewrite sentences or change my style.\n\nReturn the corrected text, then a short list of each correction and why.\n\nText:\n[paste text]"
+      },
+      {
+        "category": "writing",
+        "title": "Outline a blog post or essay",
+        "description": "Plan the structure before you start writing.",
+        "tags": [
+          "outline",
+          "blog",
+          "essay"
+        ],
+        "body": "Create an outline for a [blog post / essay / article] about [topic] for [audience].\n\nGoal: [inform / persuade / entertain]\nLength: [word count]\nKey points I want to include: [points]\n\nGive me a working title, 3 alternative titles, and section headings with 2-3 bullet points under each. Suggest a strong opening and a closing takeaway."
+      },
+      {
+        "category": "writing",
+        "title": "Write social media captions",
+        "description": "Get several caption options for one post.",
+        "tags": [
+          "social media",
+          "captions"
+        ],
+        "body": "Write 5 caption options for a [platform] post.\n\nWhat the post shows: [describe image or video]\nAudience: [audience]\nGoal: [inform / invite / celebrate / promote]\nTone: [tone]\n\nKeep each caption under [number] characters, vary the style, and suggest 3-5 relevant hashtags."
+      },
+      {
+        "category": "writing",
+        "title": "Give feedback on my draft",
+        "description": "Get specific, constructive suggestions.",
+        "tags": [
+          "feedback",
+          "revision"
+        ],
+        "body": "Give me feedback on the draft below as a helpful writing coach.\n\nAudience: [audience]\nPurpose: [purpose]\n\nTell me what works well, then the 3 most important improvements for clarity, structure, and flow. Quote specific lines and suggest revisions. Don't rewrite the whole piece.\n\nDraft:\n[paste draft]"
+      },
+      {
+        "category": "writing",
+        "title": "Shorten text to a word limit",
+        "description": "Cut length while keeping the key message.",
+        "tags": [
+          "editing",
+          "concise"
+        ],
+        "body": "Shorten the text below to about [number] words.\n\nKeep the main message, key facts, and tone. Remove repetition and less important details. After the shortened version, list anything important you had to leave out.\n\nText:\n[paste text]"
+      },
+      {
+        "category": "photos",
+        "title": "Create a photorealistic image prompt",
+        "description": "Describe a scene in detail for image generators.",
+        "tags": [
+          "image generation",
+          "realistic"
+        ],
+        "body": "Create a detailed prompt for a photorealistic image.\n\nSubject: [subject]\nSetting: [location and time of day]\nMood: [mood]\nCamera: [e.g. 35mm, portrait lens, wide angle]\nLighting: [e.g. soft window light, golden hour]\n\nWrite one prompt under 80 words that covers subject, composition, lighting, colors, and camera details, then give 2 variations."
+      },
+      {
+        "category": "photos",
+        "title": "Design a logo concept",
+        "description": "Explore logo ideas and describe them clearly.",
+        "tags": [
+          "logo",
+          "branding"
+        ],
+        "body": "Help me design a logo for [business or project].\n\nWhat it does: [description]\nAudience: [audience]\nStyle: [minimal / playful / elegant / bold]\nColors: [preferred colors]\n\nSuggest 3 distinct logo concepts. For each, describe the symbol, typography, colors, and why it fits, and write an image-generation prompt I can use to visualize it."
+      },
+      {
+        "category": "photos",
+        "title": "Edit a photo with instructions",
+        "description": "Describe precise edits for an AI photo editor.",
+        "tags": [
+          "photo editing",
+          "retouching"
+        ],
+        "body": "I want to edit a photo using an AI photo editor. Write clear, step-by-step edit instructions.\n\nCurrent photo: [describe the photo]\nWhat I want changed: [e.g. remove background clutter, brighten faces, change sky]\nWhat must stay the same: [people, product, colors]\nFinal use: [social post / print / website]\n\nWrite the edit prompt, plus a shorter version and a note on how to check the result looks natural."
+      },
+      {
+        "category": "photos",
+        "title": "Plan a product photo",
+        "description": "Set up lighting, background, and angles for product shots.",
+        "tags": [
+          "product photography",
+          "ecommerce"
+        ],
+        "body": "Help me plan product photos for [product].\n\nWhere they'll be used: [online store / social media / ad]\nBrand style: [style]\nEquipment I have: [phone / camera / lights]\n\nSuggest 4 shots (hero, detail, lifestyle, scale), with background, lighting, angle, and props for each. Include a simple shot list I can follow."
+      },
+      {
+        "category": "photos",
+        "title": "Create an illustration style guide",
+        "description": "Keep a set of images visually consistent.",
+        "tags": [
+          "illustration",
+          "style"
+        ],
+        "body": "Create a visual style guide for a series of illustrations about [topic].\n\nMood: [mood]\nArt style: [e.g. flat vector, watercolor, pixel art]\nColor palette: [colors]\n\nDescribe line work, shading, characters, backgrounds, and composition rules. Then write 3 example image prompts that follow the guide."
+      },
+      {
+        "category": "photos",
+        "title": "Write alt text for images",
+        "description": "Describe images so everyone can understand them.",
+        "tags": [
+          "accessibility",
+          "alt text"
+        ],
+        "body": "Write alt text for the image described or attached below.\n\nWhere it appears: [website / social post / document]\nWhat matters most in context: [e.g. the product, the chart data]\n\nGive me concise alt text under 125 characters, and a longer description if the image contains important details or text.\n\nImage:\n[attach or describe image]"
+      },
+      {
+        "category": "photos",
+        "title": "Restore or colorize an old photo",
+        "description": "Plan how to repair and improve an old picture.",
+        "tags": [
+          "restoration",
+          "colorize"
+        ],
+        "body": "I have an old photo I want to [restore / colorize / sharpen].\n\nCondition: [faded, scratched, torn, blurry]\nPeople or objects: [describe]\nTime period: [decade]\n\nWrite instructions for an AI restoration tool, suggest realistic colors for clothing and background based on the time period, and list details I should check afterward so faces still look like the original people."
+      },
+      {
+        "category": "video",
+        "title": "Write a short video script",
+        "description": "Plan a 30-60 second video from hook to call to action.",
+        "tags": [
+          "script",
+          "short-form"
+        ],
+        "body": "Write a script for a [30 / 60]-second [TikTok / Instagram Reel / YouTube Short] about [topic].\n\nAudience: [audience]\nGoal: [teach / entertain / promote]\n\nInclude a strong hook in the first 3 seconds, the main points, on-screen text ideas, suggested visuals or B-roll, and a closing call to action."
+      },
+      {
+        "category": "video",
+        "title": "Create a text-to-video prompt",
+        "description": "Describe a clip for AI video generators.",
+        "tags": [
+          "text-to-video",
+          "generation"
+        ],
+        "body": "Write a prompt for an AI video generator.\n\nScene: [what happens]\nSubject: [who or what is in it]\nSetting: [location, time of day, weather]\nCamera movement: [e.g. slow push-in, drone shot, handheld]\nStyle: [cinematic / animated / documentary]\nLength: [seconds]\n\nWrite one vivid prompt under 100 words, then 2 variations with different camera moves."
+      },
+      {
+        "category": "video",
+        "title": "Turn a blog post into a video",
+        "description": "Adapt written content into a video plan.",
+        "tags": [
+          "repurpose",
+          "storyboard"
+        ],
+        "body": "Turn the blog post below into a [length]-minute video.\n\nAudience: [audience]\nFormat: [talking head / voiceover with visuals / animated]\n\nGive me a scene-by-scene plan with narration, visuals, and on-screen text. Keep the main message and cut details that won't work on screen.\n\nPost:\n[paste blog post]"
+      },
+      {
+        "category": "video",
+        "title": "Storyboard a scene",
+        "description": "Break a video idea into shots.",
+        "tags": [
+          "storyboard",
+          "planning"
+        ],
+        "body": "Create a storyboard for a [length] video about [topic or story].\n\nStyle: [style]\nKey message: [message]\n\nMake a table with shot number, shot type (wide, medium, close-up), what happens, camera movement, dialogue or narration, sound or music, and approximate duration."
+      },
+      {
+        "category": "video",
+        "title": "Write YouTube titles and descriptions",
+        "description": "Improve how a video is found and clicked.",
+        "tags": [
+          "youtube",
+          "titles",
+          "SEO"
+        ],
+        "body": "Suggest titles and a description for my YouTube video.\n\nVideo topic: [topic]\nAudience: [audience]\nKey moments: [list main points or timestamps]\n\nGive me 5 title options under 60 characters, a description with a strong first two lines and timestamps, and 5-8 relevant tags."
+      },
+      {
+        "category": "video",
+        "title": "Plan B-roll and cutaways",
+        "description": "Make an edit more interesting with extra footage.",
+        "tags": [
+          "editing",
+          "b-roll"
+        ],
+        "body": "Suggest B-roll and cutaway shots for my video.\n\nVideo topic: [topic]\nMain footage: [e.g. talking head interview]\nFootage I already have: [list]\nMood: [mood]\n\nList 10-15 B-roll ideas tied to specific moments in the script, and note which ones I can film easily with a phone."
+      },
+      {
+        "category": "video",
+        "title": "Clean up a video transcript",
+        "description": "Turn raw captions into readable text.",
+        "tags": [
+          "transcript",
+          "captions"
+        ],
+        "body": "Clean up the video transcript below.\n\nRemove filler words, false starts, and repeated phrases, fix punctuation, and add paragraph breaks and speaker labels if missing. Keep the speaker's words and meaning.\n\nThen give me a 3-sentence summary and 3 quotable lines.\n\nTranscript:\n[paste transcript]"
+      },
+      {
+        "category": "data",
+        "title": "Analyze a spreadsheet",
+        "description": "Find patterns, trends, and outliers in your data.",
+        "tags": [
+          "spreadsheet",
+          "analysis"
+        ],
+        "body": "Analyze the data below.\n\nWhat each column means: [explain columns]\nQuestion I want answered: [question]\n\nGive me: key totals and averages, notable trends, outliers or unusual values, and 3 insights in plain English. Suggest 2 charts that would show the findings best.\n\nData:\n[paste table or attach file]"
+      },
+      {
+        "category": "data",
+        "title": "Write a spreadsheet formula",
+        "description": "Get the right formula and understand how it works.",
+        "tags": [
+          "excel",
+          "google sheets",
+          "formulas"
+        ],
+        "body": "Write a [Excel / Google Sheets] formula that [describe what you want, e.g. sums sales for one region in one month].\n\nSheet layout:\n[describe columns and rows, e.g. A = date, B = region, C = sales]\n\nGive me the formula, explain each part, and show a simpler alternative if there is one."
+      },
+      {
+        "category": "data",
+        "title": "Write a SQL query",
+        "description": "Turn a question into a working query.",
+        "tags": [
+          "sql",
+          "database"
+        ],
+        "body": "Write a SQL query to answer this question: [question]\n\nDatabase type: [PostgreSQL / MySQL / SQLite / SQL Server]\nTables and columns:\n[describe tables]\n\nGive me the query, explain how it works step by step, and mention any assumptions about the data."
+      },
+      {
+        "category": "data",
+        "title": "Explain a chart",
+        "description": "Understand what a chart or graph is showing.",
+        "tags": [
+          "charts",
+          "visualization"
+        ],
+        "body": "Explain the chart below in plain English.\n\nChart:\n[attach or describe chart]\n\nTell me what is being measured, the main trend, any surprising points, and what conclusions are and aren't supported by the chart. Suggest whether a different chart type would show this more clearly."
+      },
+      {
+        "category": "data",
+        "title": "Clean messy data",
+        "description": "Fix inconsistent, missing, or duplicate entries.",
+        "tags": [
+          "data cleaning",
+          "preparation"
+        ],
+        "body": "Help me clean this messy dataset.\n\nProblems I notice: [missing values, duplicates, inconsistent formats, typos]\nTool: [Excel / Google Sheets / Python]\n\nData sample:\n[paste sample]\n\nList each problem, recommend how to fix it, and give step-by-step instructions or code. Warn me about any fixes that could change the meaning of the data."
+      },
+      {
+        "category": "data",
+        "title": "Summarize results for stakeholders",
+        "description": "Turn analysis into a clear summary for decision makers.",
+        "tags": [
+          "reporting",
+          "summary"
+        ],
+        "body": "Summarize these analysis results for [audience, e.g. executives / clients / teachers].\n\nResults:\n[paste results]\n\nWrite a short summary with the headline finding first, 3-5 supporting points with numbers, what it means for decisions, and any caveats. Keep it under 250 words and avoid jargon."
+      },
+      {
+        "category": "data",
+        "title": "Compare options with a scoring table",
+        "description": "Weigh choices against the criteria that matter.",
+        "tags": [
+          "comparison",
+          "decision"
+        ],
+        "body": "Help me compare these options: [option A], [option B], [option C].\n\nCriteria that matter to me, with importance (1-5): [e.g. cost 5, ease of use 3, support 4]\nWhat I know about each option: [details]\n\nBuild a weighted scoring table, explain the scores, point out close calls or missing information, and recommend an option."
+      },
+      {
+        "category": "data",
+        "title": "Build a survey and analyze answers",
+        "description": "Design good questions and plan how to read the results.",
+        "tags": [
+          "survey",
+          "analysis"
+        ],
+        "body": "Help me create a survey about [topic] for [audience].\n\nWhat I want to learn: [goals]\nLength: [number of questions]\n\nWrite clear, unbiased questions with a mix of rating scales and open-ended questions. Then explain how I should analyze the answers, including which charts to use and how to summarize open-ended responses."
+      }
     ];
 
     let daily = null; // contents of data.json written by the daily GitHub Action
@@ -425,6 +914,7 @@
       }
       if (daily && Array.isArray(daily.news) && daily.news.length) state.news = daily.news;
       if (daily && daily.openrouter && daily.openrouter.modelCount && !state.live) state.modelCount = daily.openrouter.modelCount;
+      renderReleases();
       renderSources();
       renderDailyMeta();
       render();
@@ -447,32 +937,131 @@
       }).join("");
     }
 
-    function promptMatches(prompt) {
-      if (state.promptCategory !== "all" && prompt.category !== state.promptCategory) return false;
-      const cat = PROMPT_CATEGORIES.find((c) => c.id === prompt.category);
-      return textHas([prompt.title, prompt.description, prompt.body, cat ? cat.name : prompt.category]);
+    // ----- Latest Releases + Prompt Database (v8) -----
+    function allPrompts() {
+      return (daily && Array.isArray(daily.prompts) && daily.prompts.length) ? daily.prompts : FALLBACK_PROMPTS;
+    }
+    function allReleases() {
+      const list = (daily && Array.isArray(daily.latest_releases) && daily.latest_releases.length) ? daily.latest_releases : FALLBACK_RELEASES;
+      return list.slice().sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
+    }
+    function catName(id) {
+      const c = PROMPT_CATEGORIES.find((x) => x.id === id);
+      return c ? c.name : id;
+    }
+    function promptTextMatch(prompt, query) {
+      if (!query) return true;
+      const hay = [prompt.title, prompt.description, prompt.body, catName(prompt.category), (prompt.tags || []).join(" ")].join(" ").toLowerCase();
+      return query.split(/\s+/).every((word) => hay.includes(word));
+    }
+    function promptMatchesTop(prompt) {
+      return textHas([prompt.title, prompt.description, prompt.body, catName(prompt.category), (prompt.tags || []).join(" ")]);
     }
 
-    function renderPromptTabs() {
-      const root = document.getElementById("aj-prompt-tabs");
-      root.innerHTML = [{ id: "all", name: "All" }, ...PROMPT_CATEGORIES].map((c) =>
-        "<button data-prompt-cat='" + c.id + "' aria-pressed='" + (state.promptCategory === c.id) + "'>" + c.name + "</button>").join("");
+    function promptCardHtml(prompt, index) {
+      return "<article class='card prompt-card'><p class='kicker'>" + esc(catName(prompt.category)) + "</p>"
+        + "<h3>" + esc(prompt.title) + "</h3><p class='muted'>" + esc(prompt.description) + "</p>"
+        + "<p class='prompt'>" + esc(prompt.body) + "</p>"
+        + ((prompt.tags && prompt.tags.length) ? "<div class='tag-row'>" + prompt.tags.map((t) => "<span class='tag'>" + esc(t) + "</span>").join("") + "</div>" : "")
+        + "<div class='actions'><button class='primary' data-copy-prompt='" + index + "'>Copy Prompt</button></div></article>";
+    }
+
+    const SEARCH_ICON = "<svg width='22' height='22' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2.4' stroke-linecap='round' aria-hidden='true'><circle cx='11' cy='11' r='7'></circle><line x1='16.5' y1='16.5' x2='21' y2='21'></line></svg>";
+
+    function searchMoreCardHtml(categoryId, count) {
+      const label = categoryId === "all" ? "across all categories" : "in " + catName(categoryId);
+      return "<button type='button' class='card search-more' data-open-db='" + categoryId + "' aria-controls='aj-prompt-db'>"
+        + "<span class='sm-icon'>" + SEARCH_ICON + "</span>"
+        + "<span class='sm-title'>Search for more prompts</span>"
+        + "<span class='sm-sub'>" + plural(count, "prompt") + " " + esc(label) + " in the prompt database</span></button>";
     }
 
     function renderPrompts() {
       const root = document.getElementById("aj-prompts");
       const empty = document.getElementById("aj-prompts-empty");
-      const list = PROMPTS.filter(promptMatches);
-      root.innerHTML = list.map((prompt) => {
-        const index = PROMPTS.indexOf(prompt);
-        const cat = PROMPT_CATEGORIES.find((c) => c.id === prompt.category);
-        return "<article class='card prompt-card'><p class='kicker'>" + esc(cat ? cat.name : prompt.category) + "</p>"
-          + "<h3>" + esc(prompt.title) + "</h3><p class='muted'>" + esc(prompt.description) + "</p>"
-          + "<p class='prompt'>" + esc(prompt.body) + "</p>"
-          + "<div class='actions'><button class='primary' data-copy-prompt='" + index + "'>Copy Prompt</button></div></article>";
-      }).join("");
-      empty.classList.toggle("hidden", list.length > 0);
+      const prompts = allPrompts();
+      const searching = !!q();
+      let groups = PROMPT_CATEGORIES;
+      if (state.view !== "overview" && PROMPT_CATEGORIES.some((c) => c.id === state.view)) groups = groups.filter((c) => c.id === state.view);
+      let html = "";
+      let shown = 0;
+      for (const group of groups) {
+        const inCat = prompts.map((p, i) => ({ p, i })).filter((x) => x.p.category === group.id);
+        const matching = inCat.filter((x) => promptMatchesTop(x.p));
+        if (searching && matching.length === 0) continue;
+        const featured = (searching ? matching : inCat).slice(0, 2);
+        shown += matching.length;
+        html += "<div class='prompt-group'><p class='prompt-group-title'>" + esc(group.name) + "</p><div class='prompt-row'>"
+          + featured.map((x) => promptCardHtml(x.p, x.i)).join("")
+          + searchMoreCardHtml(group.id, inCat.length)
+          + "</div></div>";
+      }
+      root.innerHTML = html;
+      empty.classList.toggle("hidden", html !== "");
+      renderPromptDb();
+      return searching ? allPrompts().filter(promptMatchesTop).length : shown;
+    }
+
+    function renderPromptDb() {
+      const panel = document.getElementById("aj-prompt-db");
+      if (!panel) return;
+      panel.classList.toggle("hidden", !state.dbOpen);
+      if (!state.dbOpen) return;
+      const prompts = allPrompts();
+      const chips = document.getElementById("aj-prompt-db-chips");
+      chips.innerHTML = [{ id: "all", name: "All Categories" }, ...PROMPT_CATEGORIES].map((c) =>
+        "<button type='button' data-db-cat='" + c.id + "' aria-pressed='" + (state.dbCategory === c.id) + "'>" + esc(c.name) + "</button>").join("");
+      const query = state.dbQuery.trim().toLowerCase();
+      const list = prompts.map((p, i) => ({ p, i }))
+        .filter((x) => state.dbCategory === "all" || x.p.category === state.dbCategory)
+        .filter((x) => promptTextMatch(x.p, query));
+      document.getElementById("aj-prompt-db-results").innerHTML = list.map((x) => promptCardHtml(x.p, x.i)).join("");
+      document.getElementById("aj-prompt-db-empty").classList.toggle("hidden", list.length > 0);
+      const scope = state.dbCategory === "all" ? "all categories" : catName(state.dbCategory);
+      document.getElementById("aj-prompt-db-count").textContent = "Showing " + plural(list.length, "prompt") + " in " + scope
+        + (query ? " for “" + state.dbQuery.trim() + "”" : "") + " · " + prompts.length + " prompts in the database";
+    }
+
+    function openPromptDb(categoryId) {
+      state.dbOpen = true;
+      state.dbCategory = categoryId || "all";
+      renderPromptDb();
+      const panel = document.getElementById("aj-prompt-db");
+      panel.scrollIntoView({ behavior: "smooth", block: "start" });
+      setTimeout(() => document.getElementById("aj-prompt-db-search").focus({ preventScroll: true }), 350);
+    }
+
+    function releaseMatches(r) {
+      return textHas([r.name, r.maker, r.summary, r.category, r.dateLabel]);
+    }
+    function renderReleases() {
+      const root = document.getElementById("aj-releases");
+      if (!root) return 0;
+      const list = allReleases().filter(releaseMatches);
+      root.innerHTML = list.map((r) => "<article class='release'>"
+        + "<p class='rel-meta'><b>" + esc(r.maker || "") + "</b>" + (r.dateLabel ? " · " + esc(r.dateLabel) : "") + (r.category ? " · " + esc(r.category) : "") + "</p>"
+        + "<h3>" + (r.url ? "<a href='" + esc(r.url) + "' target='_blank' rel='noopener noreferrer'>" + esc(r.name) + "</a>" : esc(r.name)) + "</h3>"
+        + "<p class='rel-sum'>" + esc(r.summary || "") + "</p></article>").join("");
+      root.classList.toggle("hidden", list.length === 0);
+      document.getElementById("aj-releases-empty").classList.toggle("hidden", list.length > 0);
       return list.length;
+    }
+
+    async function copyPromptText(button) {
+      const prompt = allPrompts()[Number(button.dataset.copyPrompt)];
+      if (!prompt) return;
+      try {
+        await navigator.clipboard.writeText(prompt.body);
+      } catch {
+        const area = document.createElement("textarea");
+        area.value = prompt.body;
+        document.body.appendChild(area);
+        area.select();
+        document.execCommand("copy");
+        area.remove();
+      }
+      button.textContent = "Copied!";
+      setTimeout(() => { button.textContent = "Copy Prompt"; }, 1800);
     }
 
     function newsMatches(item) {
@@ -501,6 +1090,7 @@
       bar.classList.remove("hidden");
       const cats = counts.categories + (counts.categories === 1 ? " category" : " categories");
       bar.innerHTML = "<span>Found " + cats + " · " + plural(counts.prompts, "prompt")
+        + " · " + plural(counts.releases, "release")
         + " · " + plural(counts.news, "update")
         + " · " + plural(counts.newsletters, "newsletter") + "</span>"
         + "<button id='aj-clear-search'>Clear</button>";
@@ -592,29 +1182,30 @@
       state.view = button.dataset.open;
       render();
     });
-    document.getElementById("aj-prompt-tabs").addEventListener("click", (event) => {
-      const button = event.target.closest("button[data-prompt-cat]");
-      if (!button) return;
-      state.promptCategory = button.dataset.promptCat;
-      renderPromptTabs();
-      render();
+    document.getElementById("aj-prompts").addEventListener("click", (event) => {
+      const copy = event.target.closest("button[data-copy-prompt]");
+      if (copy) { copyPromptText(copy); return; }
+      const more = event.target.closest("[data-open-db]");
+      if (more) openPromptDb(more.dataset.openDb);
     });
-    document.getElementById("aj-prompts").addEventListener("click", async (event) => {
-      const button = event.target.closest("button[data-copy-prompt]");
-      if (!button) return;
-      const prompt = PROMPTS[Number(button.dataset.copyPrompt)];
-      try {
-        await navigator.clipboard.writeText(prompt.body);
-      } catch {
-        const area = document.createElement("textarea");
-        area.value = prompt.body;
-        document.body.appendChild(area);
-        area.select();
-        document.execCommand("copy");
-        area.remove();
-      }
-      button.textContent = "Copied!";
-      setTimeout(() => { button.textContent = "Copy Prompt"; }, 1800);
+    document.getElementById("aj-prompt-db-results").addEventListener("click", (event) => {
+      const copy = event.target.closest("button[data-copy-prompt]");
+      if (copy) copyPromptText(copy);
+    });
+    document.getElementById("aj-prompt-db-chips").addEventListener("click", (event) => {
+      const chip = event.target.closest("button[data-db-cat]");
+      if (!chip) return;
+      state.dbCategory = chip.dataset.dbCat;
+      renderPromptDb();
+    });
+    document.getElementById("aj-prompt-db-search").addEventListener("input", (event) => {
+      state.dbQuery = event.target.value;
+      renderPromptDb();
+    });
+    document.getElementById("aj-prompt-db-close").addEventListener("click", () => {
+      state.dbOpen = false;
+      renderPromptDb();
+      document.getElementById("aj-prompts-section").scrollIntoView({ behavior: "smooth", block: "start" });
     });
     document.getElementById("aj-search-status").addEventListener("click", (event) => {
       if (!event.target.closest("#aj-clear-search")) return;
@@ -622,7 +1213,7 @@
       document.getElementById("aj-search").value = "";
       render();
     });
-    renderPromptTabs();
+    renderReleases();
     renderSources();
     renderDailyMeta();
     render();
