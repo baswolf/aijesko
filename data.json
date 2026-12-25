@@ -1,7 +1,7 @@
 {
-  "lastUpdatedIso": "2026-12-24T13:31:16Z",
-  "lastUpdatedMt": "Dec 24, 2026 · 6:31 AM MT",
-  "streakDate": "2026-12-24",
+  "lastUpdatedIso": "2026-12-25T13:38:04Z",
+  "lastUpdatedMt": "Dec 25, 2026 · 6:38 AM MT",
+  "streakDate": "2026-12-25",
   "categories": [
     {
       "id": "coding",
@@ -41,12 +41,12 @@
           "vendor": "Windsurf"
         }
       ],
-      "streakCount": 18,
+      "streakCount": 19,
       "startedOn": "2026-12-07",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-24",
-      "lastUpdatedLabel": "Dec 24, 2026"
+      "lastUpdated": "2026-12-25",
+      "lastUpdatedLabel": "Dec 25, 2026"
     },
     {
       "id": "research",
@@ -86,12 +86,12 @@
           "vendor": "Google"
         }
       ],
-      "streakCount": 21,
+      "streakCount": 22,
       "startedOn": "2026-12-04",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-24",
-      "lastUpdatedLabel": "Dec 24, 2026"
+      "lastUpdated": "2026-12-25",
+      "lastUpdatedLabel": "Dec 25, 2026"
     },
     {
       "id": "writing",
@@ -131,12 +131,12 @@
           "vendor": "Microsoft"
         }
       ],
-      "streakCount": 5,
+      "streakCount": 6,
       "startedOn": "2026-12-20",
       "previousLeader": "Claude",
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-24",
-      "lastUpdatedLabel": "Dec 24, 2026"
+      "lastUpdated": "2026-12-25",
+      "lastUpdatedLabel": "Dec 25, 2026"
     },
     {
       "id": "photos",
@@ -176,12 +176,12 @@
           "vendor": "Black Forest Labs"
         }
       ],
-      "streakCount": 16,
+      "streakCount": 17,
       "startedOn": "2026-12-09",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-24",
-      "lastUpdatedLabel": "Dec 24, 2026"
+      "lastUpdated": "2026-12-25",
+      "lastUpdatedLabel": "Dec 25, 2026"
     },
     {
       "id": "video",
@@ -221,12 +221,12 @@
           "vendor": "HeyGen"
         }
       ],
-      "streakCount": 14,
+      "streakCount": 15,
       "startedOn": "2026-12-11",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-24",
-      "lastUpdatedLabel": "Dec 24, 2026"
+      "lastUpdated": "2026-12-25",
+      "lastUpdatedLabel": "Dec 25, 2026"
     },
     {
       "id": "data",
@@ -266,12 +266,12 @@
           "vendor": "Salesforce"
         }
       ],
-      "streakCount": 19,
+      "streakCount": 20,
       "startedOn": "2026-12-06",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-24",
-      "lastUpdatedLabel": "Dec 24, 2026"
+      "lastUpdated": "2026-12-25",
+      "lastUpdatedLabel": "Dec 25, 2026"
     }
   ],
   "openrouter": {
@@ -444,18 +444,18 @@
   },
   "news": [
     {
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "title": "Jensen Huang and the dark side of the founder myth",
       "source": "The Verge AI",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "date": "2026-12-24",
-      "dateLabel": "Dec 24, 2026"
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "date": "2026-12-25",
+      "dateLabel": "Dec 25, 2026"
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "date": "2026-12-23",
-      "dateLabel": "Dec 23, 2026"
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "date": "2026-12-24",
+      "dateLabel": "Dec 24, 2026"
     },
     {
       "title": "Animating worlds",
@@ -472,16 +472,16 @@
       "dateLabel": "Dec 22, 2026"
     },
     {
-      "title": "Bringing real-time security oversight to AI agents",
-      "source": "Google DeepMind",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "date": "2026-12-22",
-      "dateLabel": "Dec 22, 2026"
-    },
-    {
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "source": "Hugging Face Blog",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "date": "2026-12-21",
+      "dateLabel": "Dec 21, 2026"
+    },
+    {
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "date": "2026-12-21",
       "dateLabel": "Dec 21, 2026"
     }
@@ -492,7 +492,7 @@
       "name": "OpenRouter model catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "status": "live",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "detail": "489 models from 67 providers"
     },
@@ -500,7 +500,7 @@
       "id": "swebench",
       "name": "SWE-bench",
       "url": "https://www.swebench.com/",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "Parsed Verified leaderboard (180 entries); top: Sonar Foundation Agent + Claude 4.5 Opus"
@@ -509,7 +509,7 @@
       "id": "livebench",
       "name": "LiveBench",
       "url": "https://livebench.ai/",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -519,7 +519,7 @@
       "id": "arena",
       "name": "Arena",
       "url": "https://arena.ai/",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -529,7 +529,7 @@
       "id": "artificialanalysis",
       "name": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -539,7 +539,7 @@
       "id": "aider",
       "name": "Aider Polyglot",
       "url": "https://aider.chat/docs/leaderboards/",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "Parsed public polyglot leaderboard data (69 entries, newest dated 2025-10-03); top: gpt-5 (high) (88.0%)",
@@ -549,7 +549,7 @@
       "id": "bigcodebench",
       "name": "BigCodeBench",
       "url": "https://bigcode-bench.github.io/",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -559,7 +559,7 @@
       "id": "scaleseal",
       "name": "Scale SEAL",
       "url": "https://scale.com/leaderboard",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -569,7 +569,7 @@
       "id": "helm",
       "name": "Stanford HELM",
       "url": "https://crfm.stanford.edu/helm/",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -579,7 +579,7 @@
       "id": "openllm",
       "name": "HF Open LLM Leaderboard",
       "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -589,7 +589,7 @@
       "id": "vbench",
       "name": "VBench",
       "url": "https://huggingface.co/spaces/Vchitect/VBench_Leaderboard",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -599,7 +599,7 @@
       "id": "valsai",
       "name": "Vals AI",
       "url": "https://www.vals.ai/",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -609,7 +609,7 @@
       "id": "spider2",
       "name": "Spider 2.0",
       "url": "https://spider2-sql.github.io/",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -619,7 +619,7 @@
       "id": "rss:OpenAI News",
       "name": "OpenAI News RSS",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "1492 items; newest: Animating worlds"
@@ -628,16 +628,16 @@
       "id": "rss:Google DeepMind",
       "name": "Google DeepMind RSS",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checkedAt": "2026-12-24T13:31:16Z",
-      "httpStatus": 200,
-      "status": "live",
-      "detail": "100 items; newest: Bringing real-time security oversight to AI agents"
+      "checkedAt": "2026-12-25T13:38:04Z",
+      "status": "cached",
+      "error": "ParseError: not well-formed (invalid token): line 1, column 0",
+      "detail": "Fetch failed (ParseError: not well-formed (invalid token): line 1, column 0)"
     },
     {
       "id": "rss:Hugging Face Blog",
       "name": "Hugging Face Blog RSS",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "100 items; newest: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
@@ -646,19 +646,19 @@
       "id": "rss:TechCrunch AI",
       "name": "TechCrunch AI RSS",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "live",
-      "detail": "20 items; newest: Sam Altman proposes a new federal agency, says AI safety ‘requires the attention"
+      "detail": "20 items; newest: In defense of OpenAI’s anti-capitalist poet AI agents"
     },
     {
       "id": "rss:The Verge AI",
       "name": "The Verge AI RSS",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "checkedAt": "2026-12-24T13:31:16Z",
+      "checkedAt": "2026-12-25T13:38:04Z",
       "httpStatus": 200,
       "status": "live",
-      "detail": "10 items; newest: Meta employees knew AI answers might ‘drive traffic away from publishers’"
+      "detail": "10 items; newest: Jensen Huang and the dark side of the founder myth"
     }
   ],
   "notes": "Rankings are curated by aijesko from public benchmarks and reviews. The daily job refreshes live signals (OpenRouter catalog, reachable sources, news headlines), timestamps, and streak counters.",
