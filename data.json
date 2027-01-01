@@ -1,7 +1,7 @@
 {
-  "lastUpdatedIso": "2026-12-31T13:33:03Z",
-  "lastUpdatedMt": "Dec 31, 2026 · 6:33 AM MT",
-  "streakDate": "2026-12-31",
+  "lastUpdatedIso": "2027-01-01T13:39:29Z",
+  "lastUpdatedMt": "Jan 1, 2027 · 6:39 AM MT",
+  "streakDate": "2027-01-01",
   "categories": [
     {
       "id": "coding",
@@ -41,12 +41,12 @@
           "vendor": "Windsurf"
         }
       ],
-      "streakCount": 25,
+      "streakCount": 26,
       "startedOn": "2026-12-07",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-31",
-      "lastUpdatedLabel": "Dec 31, 2026"
+      "lastUpdated": "2027-01-01",
+      "lastUpdatedLabel": "Jan 1, 2027"
     },
     {
       "id": "research",
@@ -86,12 +86,12 @@
           "vendor": "Google"
         }
       ],
-      "streakCount": 28,
+      "streakCount": 29,
       "startedOn": "2026-12-04",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-31",
-      "lastUpdatedLabel": "Dec 31, 2026"
+      "lastUpdated": "2027-01-01",
+      "lastUpdatedLabel": "Jan 1, 2027"
     },
     {
       "id": "writing",
@@ -131,12 +131,12 @@
           "vendor": "Microsoft"
         }
       ],
-      "streakCount": 12,
+      "streakCount": 13,
       "startedOn": "2026-12-20",
       "previousLeader": "Claude",
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-31",
-      "lastUpdatedLabel": "Dec 31, 2026"
+      "lastUpdated": "2027-01-01",
+      "lastUpdatedLabel": "Jan 1, 2027"
     },
     {
       "id": "photos",
@@ -176,12 +176,12 @@
           "vendor": "Black Forest Labs"
         }
       ],
-      "streakCount": 23,
+      "streakCount": 24,
       "startedOn": "2026-12-09",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-31",
-      "lastUpdatedLabel": "Dec 31, 2026"
+      "lastUpdated": "2027-01-01",
+      "lastUpdatedLabel": "Jan 1, 2027"
     },
     {
       "id": "video",
@@ -221,12 +221,12 @@
           "vendor": "HeyGen"
         }
       ],
-      "streakCount": 21,
+      "streakCount": 22,
       "startedOn": "2026-12-11",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-31",
-      "lastUpdatedLabel": "Dec 31, 2026"
+      "lastUpdated": "2027-01-01",
+      "lastUpdatedLabel": "Jan 1, 2027"
     },
     {
       "id": "data",
@@ -266,16 +266,16 @@
           "vendor": "Salesforce"
         }
       ],
-      "streakCount": 26,
+      "streakCount": 27,
       "startedOn": "2026-12-06",
       "previousLeader": null,
       "leaderChangedToday": false,
-      "lastUpdated": "2026-12-31",
-      "lastUpdatedLabel": "Dec 31, 2026"
+      "lastUpdated": "2027-01-01",
+      "lastUpdatedLabel": "Jan 1, 2027"
     }
   ],
   "openrouter": {
-    "modelCount": 488,
+    "modelCount": 489,
     "providerCount": 66,
     "newestModels": [
       {
@@ -352,7 +352,7 @@
       },
       {
         "provider": "z-ai",
-        "models": 21
+        "models": 22
       },
       {
         "provider": "mistralai",
@@ -444,18 +444,25 @@
   },
   "news": [
     {
-      "title": "2026’s biggest power play",
+      "title": "Meet the new tech laws of 2027",
       "source": "The Verge AI",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "date": "2027-01-01",
+      "dateLabel": "Jan 1, 2027"
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "source": "TechCrunch AI",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "date": "2026-12-31",
       "dateLabel": "Dec 31, 2026"
     },
     {
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "source": "TechCrunch AI",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "date": "2026-12-30",
-      "dateLabel": "Dec 30, 2026"
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "Hugging Face Blog",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "date": "2026-12-29",
+      "dateLabel": "Dec 29, 2026"
     },
     {
       "title": "Dedicated cryptanalysis safeguards for Gemini",
@@ -477,13 +484,6 @@
       "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "date": "2026-12-22",
       "dateLabel": "Dec 22, 2026"
-    },
-    {
-      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-      "source": "Hugging Face Blog",
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "date": "2026-12-21",
-      "dateLabel": "Dec 21, 2026"
     }
   ],
   "sourceStatuses": [
@@ -492,15 +492,15 @@
       "name": "OpenRouter model catalog",
       "url": "https://openrouter.ai/api/v1/models",
       "status": "live",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
-      "detail": "488 models from 66 providers"
+      "detail": "489 models from 66 providers"
     },
     {
       "id": "swebench",
       "name": "SWE-bench",
       "url": "https://www.swebench.com/",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "Parsed Verified leaderboard (177 entries); top: Lingxi v2.0 x Minimax-m2.5"
@@ -509,7 +509,7 @@
       "id": "livebench",
       "name": "LiveBench",
       "url": "https://livebench.ai/",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -519,7 +519,7 @@
       "id": "arena",
       "name": "Arena",
       "url": "https://arena.ai/",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -529,7 +529,7 @@
       "id": "artificialanalysis",
       "name": "Artificial Analysis",
       "url": "https://artificialanalysis.ai/",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -539,7 +539,7 @@
       "id": "aider",
       "name": "Aider Polyglot",
       "url": "https://aider.chat/docs/leaderboards/",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "Parsed public polyglot leaderboard data (69 entries, newest dated 2025-10-03); top: gpt-5 (high) (88.0%)",
@@ -549,7 +549,7 @@
       "id": "bigcodebench",
       "name": "BigCodeBench",
       "url": "https://bigcode-bench.github.io/",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -559,7 +559,7 @@
       "id": "scaleseal",
       "name": "Scale SEAL",
       "url": "https://scale.com/leaderboard",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -569,7 +569,7 @@
       "id": "helm",
       "name": "Stanford HELM",
       "url": "https://crfm.stanford.edu/helm/",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -579,7 +579,7 @@
       "id": "openllm",
       "name": "HF Open LLM Leaderboard",
       "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -589,7 +589,7 @@
       "id": "vbench",
       "name": "VBench",
       "url": "https://huggingface.co/spaces/Vchitect/VBench_Leaderboard",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -599,7 +599,7 @@
       "id": "valsai",
       "name": "Vals AI",
       "url": "https://www.vals.ai/",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -609,7 +609,7 @@
       "id": "spider2",
       "name": "Spider 2.0",
       "url": "https://spider2-sql.github.io/",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "cached",
       "reachable": true,
@@ -619,7 +619,7 @@
       "id": "rss:OpenAI News",
       "name": "OpenAI News RSS",
       "url": "https://openai.com/news/rss.xml",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "1492 items; newest: Animating worlds"
@@ -628,7 +628,7 @@
       "id": "rss:Google DeepMind",
       "name": "Google DeepMind RSS",
       "url": "https://deepmind.google/blog/rss.xml",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "live",
       "detail": "100 items; newest: Dedicated cryptanalysis safeguards for Gemini"
@@ -637,28 +637,28 @@
       "id": "rss:Hugging Face Blog",
       "name": "Hugging Face Blog RSS",
       "url": "https://huggingface.co/blog/feed.xml",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "live",
-      "detail": "100 items; newest: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters"
+      "detail": "100 items; newest: Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open"
     },
     {
       "id": "rss:TechCrunch AI",
       "name": "TechCrunch AI RSS",
       "url": "https://techcrunch.com/category/artificial-intelligence/feed/",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "live",
-      "detail": "20 items; newest: How to get the AI pop-ups in your Google Docs to go away"
+      "detail": "20 items; newest: AI is coming up with math that even experts find strange"
     },
     {
       "id": "rss:The Verge AI",
       "name": "The Verge AI RSS",
       "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
-      "checkedAt": "2026-12-31T13:33:03Z",
+      "checkedAt": "2027-01-01T13:39:29Z",
       "httpStatus": 200,
       "status": "live",
-      "detail": "10 items; newest: 2026’s biggest power play"
+      "detail": "10 items; newest: Meet the new tech laws of 2027"
     }
   ],
   "notes": "Rankings are curated by aijesko from public benchmarks and reviews. The daily job refreshes live signals (OpenRouter catalog, reachable sources, news headlines), timestamps, and streak counters.",
